@@ -1,3 +1,12 @@
+## 2.3.384（2026-12-23）
+
+- 新增 NO CLAUDE 专有许可 1.0（`LICENSE` / `LICENSE.zh-CN.md`）：闭源专有、保留所有权利，禁止抄袭、复制、修改、换皮、重新打包、镜像、转售；明确排除 Anthropic / Claude 及其关联方、代理、爬虫、模型与训练/评测管线；明确 GitHub Releases、官方 QQ 群等官方渠道可分发原版 DMG。
+- `Info.plist` 版权声明更新为完整版权行；设置页「关于本应用」底部新增版权行与「NO CLAUDE 专有许可 1.0」「官方仓库」入口。
+- 自更新安全升级：下载仅接受 HTTPS 与官方 GitHub Release 资产；SHA-256 强制校验，API 缺摘要时读取 `SHA256.txt`，仍缺失则拒绝下载；打开 DMG 前新增 `UpdatePackageVerifier` 验签（`codesign --verify --deep --strict`、bundle ID、`MacButler Signing`、官方证书叶指纹、版本号），失败删除安装包且不打开。
+- 新增 `UpdateSecurityPolicy` 与 `UpdateSecurityPolicyTests`（16 项通过）；全量单测 33 组通过。
+- GitHub 新增繁体中文 / 日语 / 韩语 README，并补齐语言切换入口。
+- App 2.3.384 / build 532；传感器驱动保持 5.9.8；正式通用二进制构建、签名与 DMG 校验通过。
+
 ## 2.3.383（2026-12-23）
 
 - 机型识别新增领先余量规则：领先第二名 ≥20 分直接采信；10–19 分保留第一名但置信度降一级并记录分差证据；<10 分或同分按多候选未决保持 UNKNOWN / 只读。评分增加内建屏尺寸硬约束，M15R6 15.6″ 不再被 X17R1 以 15 分差拖成降级。

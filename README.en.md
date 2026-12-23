@@ -8,16 +8,16 @@
 
 System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Connection
 
-![version](https://img.shields.io/badge/version-2.3.383-green)
+![version](https://img.shields.io/badge/version-2.3.384-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
 ![OpenCore](https://img.shields.io/badge/OpenCore-Hackintosh-777)
 ![License](https://img.shields.io/badge/license-NO%20CLAUDE%20%C2%B7%20All%20Rights%20Reserved-red)
 
-[简体中文](README.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
+[简体中文](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ Download 2.3.383**](https://github.com/yimaochem/MacButler/releases/download/v2.3.383/MacButler-2.3.383.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.383) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ Download 2.3.384**](https://github.com/yimaochem/MacButler/releases/download/v2.3.384/MacButler-2.3.384.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.384) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,11 +63,12 @@ It is more than a UI shell: fans, sensors, keyboard backlights, battery and GPU 
 
 > **Data note**: GPU utilization / VRAM / encode-decode metrics depend on the corresponding driver channel and system IOAccelerator statistics. When unavailable, the UI marks "Unavailable / No reading" with the reason instead of showing invented numbers.
 
-## What's new in 2.3.383
+## What's new in 2.3.384
 
-- **Steadier model identification**: adds a leading-margin rule (≥20 points ahead is accepted, 10–19 keeps the top match with confidence downgraded one level, <10 or tie stays unresolved/read-only) and a built-in screen-size hard constraint. The diagnostic bundle now reports leading margin, verdict, and hard-evidence coverage.
-- **Unified metric catalog and snapshot**: `MetricCatalog + MetricResolver` define units, TTL, zero rules and load-liveness rules for 25 metrics. Missing metrics become `unavailable/noSource`; illegal zeros, zero-under-load, constant-under-load and stale readings never show fake values, while raw values remain available for diagnostics.
-- **Fan safety fix**: the safety watchdog now distinguishes unreadable RPM (nil) from a real zero, so missing channels no longer trigger false stall handling. Single-readable-channel machines can still fall back when the known fan is slow and temperatures are high; fully unknown readings leave control untouched.
+- **Copyright & license**: added the NO CLAUDE proprietary license 1.0 (closed source, all rights reserved; no copying, cloning, repackaging, resale, or access/training/evaluation rights for Anthropic / Claude); GitHub Releases, the official QQ group and other official channels are explicitly allowed to distribute the unmodified DMG.
+- **About card identity**: the Settings → About card now shows the full copyright line plus "NO CLAUDE Proprietary License 1.0" and "Official repository" links.
+- **Hardened self-update**: downloads require HTTPS and the official GitHub Release asset; SHA-256 is mandatory and falls back to `SHA256.txt` when the API digest is missing; before opening a DMG, the app verifies code signature, bundle ID, official certificate fingerprint and version, deleting and rejecting anything that fails.
+- **Multilingual README**: added Traditional Chinese, Japanese and Korean introductions with language navigation.
 
 ## Feature guide
 
@@ -278,7 +279,7 @@ See [`docs/操作说明书.en.md`](docs/操作说明书.en.md) (English) or [`do
 
 This repository and its releases are **proprietary, closed-source works. All rights reserved.** They are not open source. See [LICENSE](LICENSE) for the full terms; SPDX: `LicenseRef-MacButler-NoClaude-1.0`.
 
-- **Anti-plagiarism**: without the author's prior written permission, you may not copy, clone, modify, reverse engineer, create derivative works or ports, imitate the UI/icons/copy/documentation, rename, white-label, repackage, mirror, rent, sell, sublicense or use the work commercially. You may only download official, unmodified release binaries for personal, non-commercial use on your own devices, or share a link to the official release page.
+- **Anti-plagiarism**: without the author's prior written permission, you may not copy, clone, modify, reverse engineer, create derivative works or ports, imitate the UI/icons/copy/documentation, rename, white-label, repackage, mirror, rent, sell, sublicense or use the work commercially. You may only obtain official, unmodified release binaries through GitHub Releases, the official QQ group or other official channels designated by the author, for personal, non-commercial use on your own devices, or share a link to the official release page or forward the unmodified DMG within those official channels.
 - **NO CLAUDE**: no rights are granted to Anthropic, PBC, its affiliates or agents, or to Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai or any crawler, model, product, training or evaluation pipeline operated for their benefit, to access, copy, crawl, scrape, train on, fine-tune, distill from, evaluate, benchmark or generate synthetic data from the work. Passing the work to an excluded party to circumvent these terms is prohibited.
 - Unauthorized copying, white-labeling, attribution removal or redistribution is copyright infringement, and the author reserves all legal remedies.
 

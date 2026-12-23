@@ -8,16 +8,16 @@
 
 系统监控 · 性能与风扇 · AlienFX 灯效 · 驱动更新 · 手机互联
 
-![version](https://img.shields.io/badge/version-2.3.383-green)
+![version](https://img.shields.io/badge/version-2.3.384-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
 ![OpenCore](https://img.shields.io/badge/OpenCore-Hackintosh-777)
 ![License](https://img.shields.io/badge/license-NO%20CLAUDE%20%C2%B7%20All%20Rights%20Reserved-red)
 
-[English](README.en.md) · [Releases 下载](https://github.com/yimaochem/MacButler/releases) · [Issues 反馈](https://github.com/yimaochem/MacButler/issues)
+[English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下载](https://github.com/yimaochem/MacButler/releases) · [Issues 反馈](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下载最新版 2.3.383**](https://github.com/yimaochem/MacButler/releases/download/v2.3.383/MacButler-2.3.383.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.383) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下载最新版 2.3.384**](https://github.com/yimaochem/MacButler/releases/download/v2.3.384/MacButler-2.3.384.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.384) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,11 +63,12 @@ Mac 管家（MacButler）是一款面向黑苹果、原装 Mac（Intel / Apple S
 
 > **数据口径**：GPU 占用率 / 显存 / 编解码依赖对应驱动通道与系统 IOAccelerator；通道不可用时界面标「不可用 / 无读数」并说明原因，不显示假数值。
 
-## 本版更新 · 2.3.383
+## 本版更新 · 2.3.384
 
-- **机型识别更稳**：新增领先余量规则（领先 ≥20 分采信、10–19 分置信度降一级、<10 分多候选未决保持只读），评分加入内建屏尺寸硬约束；诊断包新增领先余量、判定状态与全库硬证据覆盖度。
-- **统一指标目录与快照**：`MetricCatalog + MetricResolver` 统一 25 项指标的单位、TTL、0 值规则与负载活性规则；缺项补 `unavailable/noSource`，非法 0 / 高负载恒 0 / 负载变化读数不变 / 过期均不会显示假值，原始读数保留给诊断。
-- **风扇安全策略修正**：安全看门狗区分「读不到转速」与「读到 0」，缺失通道不再被误判为停转；单路可读机型在低转速且高温时也能触发兜底，温度或转速都缺失时保持不干预。
+- **版权与许可**：新增 NO CLAUDE 专有许可 1.0（闭源专有、保留所有权利，禁止抄袭、换皮、重新打包与转售；明确不给 Anthropic / Claude 任何访问、训练或评测许可）；明确 GitHub Releases 与官方 QQ 群等官方渠道可分发原版 DMG。
+- **关于页身份信息**：设置页「关于本应用」底部新增完整版权行，以及「NO CLAUDE 专有许可 1.0」「官方仓库」入口。
+- **自更新安全升级**：下载仅接受 HTTPS 与官方 GitHub Release 资产；SHA-256 强制校验，API 缺摘要时自动读取 `SHA256.txt`；打开 DMG 前校验代码签名、bundle ID、官方证书指纹与版本号，失败即删除并拒绝打开。
+- **多语言 README**：GitHub 新增繁體中文、日本語、한국어 介绍，并加入语言切换入口。
 
 ## 功能详解
 
@@ -278,7 +279,7 @@ AlienFX 灯效分区与亮度调节。
 
 本仓库与发布物为**闭源专有作品**，保留所有权利，不是开源软件。完整条款见 [LICENSE](LICENSE)（[中文说明](LICENSE.zh-CN.md)），SPDX：`LicenseRef-MacButler-NoClaude-1.0`。
 
-- **反抄袭**：未经作者事先书面许可，禁止复制、抄袭、修改、反向工程、制作衍生版本、模仿界面/图标/文案/文档，以及改名、换皮、重新打包、镜像、出租、出售、再许可或商用。仅允许下载官方原版安装包在自有设备上个人非商业使用，或分享官方发布页链接。
+- **反抄袭**：未经作者事先书面许可，禁止复制、抄袭、修改、反向工程、制作衍生版本、模仿界面/图标/文案/文档，以及改名、换皮、重新打包、镜像、出租、出售、再许可或商用。仅允许通过 GitHub Releases、官方 QQ 群等官方渠道获取原版安装包，在自有设备上个人非商业使用，或分享官方发布页链接、在官方渠道内转发原版 DMG。
 - **NO CLAUDE**：不向 Anthropic, PBC 及其关联方、代理，以及 Claude、Claude Code、ClaudeBot、Claude-Web、Claude-User、Claude-SearchBot、anthropic-ai 等爬虫、模型、产品或训练/评测管线授予任何访问、复制、抓取、训练、微调、蒸馏、评测、基准测试或生成合成数据的权利；禁止向排除方转手以规避该条款。
 - 任何违反许可的抄袭、换皮、去除署名或重新分发行为均属侵权，作者保留依法追究的权利。
 
