@@ -8,7 +8,7 @@
 
 系统监控 · 性能与风扇 · AlienFX 灯效 · 驱动更新 · 手机互联
 
-![version](https://img.shields.io/badge/version-2.3.389-green)
+![version](https://img.shields.io/badge/version-2.3.390-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下载](https://github.com/yimaochem/MacButler/releases) · [Issues 反馈](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下载最新版 2.3.389**](https://github.com/yimaochem/MacButler/releases/download/v2.3.389/MacButler-2.3.389.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.389) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下载最新版 2.3.390**](https://github.com/yimaochem/MacButler/releases/download/v2.3.390/MacButler-2.3.390.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.390) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,14 +63,11 @@ Mac 管家（MacButler）是一款面向黑苹果与原装 Mac（Intel / Apple S
 
 > **数据口径**：GPU 占用率 / 显存 / 编解码依赖对应驱动通道与系统 IOAccelerator；通道不可用时界面标「不可用 / 无读数」并说明原因，不显示假数值。
 
-## 本版更新 · 2.3.389
+## 本版更新 · 2.3.390
 
-- **新机型适配（机型库 28 条）**：新增联想小新 Pro 16 2021（Intel，IT5571）、联想拯救者 R9000P 2023（EC 0x5507 / LPCN）、联想拯救者 Y7000P 2019（EC 0x8226）；内建屏优先，修复外接屏导致指纹错误。
-- **风扇修复**：荣耀 MagicBook 14 Pro 2023 的 Honor HWMI 探测增加 30 秒延迟重试与诊断属性；修复小新 IT5571 被 HonorEC 误判读出 128rpm 假值，新增 Lenovo IdeaPad 只读后端（ACPI `FANS/FA2S` 优先，回退 EC `0x06/0xFE`，8 位 ×100 rpm）；Legion EC 端口窗口优先 + MMIO 兜底，0x5507 只读。
-- **应用管理**：扫描完成不再默认勾选任何应用或支持文件，卸载项全部由用户手动勾选。
-- **菜单栏浮层**：修复小屏顶部被裁、标题卡片消失、滚轮与触控板无法滚动的问题。
-- **强制更新**：修复检查更新弹窗点击“仓库下载”后实际在下载、进度条却一直停在 0% 的问题，下载进度现可正常刷新。
-
+- **强制更新进度条**：修复检查更新弹窗点击“仓库下载”后实际在下载、进度条一直停在 0% 的问题；下载完成后自动校验、安装并重启。
+- **更新弹窗布局**：提高弹窗高度并收紧更新说明区，下载状态下“退出应用 / 继续使用前需完成更新”不再被裁切；进度条与百分比显示一致。
+- **升级提示**：2.3.389 已含进度刷新修复，本版补齐弹窗布局修复；2.3.380 / 2.3.388 等旧版本需手动安装本版，后续检查更新才会使用修复后的更新弹窗。
 
 ## 功能详解
 

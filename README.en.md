@@ -8,7 +8,7 @@
 
 System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Connection
 
-![version](https://img.shields.io/badge/version-2.3.389-green)
+![version](https://img.shields.io/badge/version-2.3.390-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ Download 2.3.389**](https://github.com/yimaochem/MacButler/releases/download/v2.3.389/MacButler-2.3.389.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.389) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ Download 2.3.390**](https://github.com/yimaochem/MacButler/releases/download/v2.3.390/MacButler-2.3.390.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.390) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,14 +63,11 @@ Readings come from real hardware channels wherever the machine supports them: fa
 
 > **Data note**: GPU utilization / VRAM / encode-decode metrics depend on the corresponding driver channel and system IOAccelerator statistics. When unavailable, the UI marks "Unavailable / No reading" with the reason instead of showing invented numbers.
 
-## What's new in 2.3.389
+## What's new in 2.3.390
 
-- **New model profiles (now 28)**: Lenovo XiaoXin Pro 16 2021 (Intel, IT5571), Lenovo Legion R9000P 2023 (EC 0x5507 / LPCN) and Y7000P 2019 (EC 0x8226); built-in display is preferred for fingerprinting.
-- **Fan fixes**: Honor MagicBook 14 Pro 2023 HWMI probing gains a 30-second delayed retry and diagnostics; fixes the XiaoXin IT5571 being misdetected as HonorEC with a fake 128 rpm reading and adds a read-only Lenovo IdeaPad backend (ACPI `FANS/FA2S`, falling back to EC `0x06/0xFE`, 8-bit ×100 rpm); Legion EC prefers port window with MMIO fallback, 0x5507 is read-only.
-- **App manager**: scanning no longer pre-selects any apps or support files; every uninstall item must be checked manually.
-- **Menu bar panel**: fixes top clipping, missing header card and non-working mouse/trackpad scrolling on small screens.
-- **Forced update**: fixes the update dialog staying at 0% while the DMG downloads in the background; the progress bar now advances normally.
-
+- **Update progress**: fixes the update dialog staying at 0% while the DMG downloads in the background; after download it verifies, installs and relaunches automatically.
+- **Update dialog layout**: taller dialog and tighter release-notes box so the bottom "Quit" button and footer are no longer clipped during download; progress bar and percentage now match.
+- **Upgrade note**: 2.3.389 already includes the progress refresh fix; this release also fixes the dialog layout. Users on 2.3.380 / 2.3.388 must install this build manually before later updates use the fixed dialog.
 
 ## Feature guide
 

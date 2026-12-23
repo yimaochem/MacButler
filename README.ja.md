@@ -8,7 +8,7 @@
 
 システム監視 · パフォーマンスとファン · AlienFX ライティング · ドライバー更新 · スマートフォン連携
 
-![version](https://img.shields.io/badge/version-2.3.389-green)
+![version](https://img.shields.io/badge/version-2.3.390-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 最新版 2.3.389 をダウンロード**](https://github.com/yimaochem/MacButler/releases/download/v2.3.389/MacButler-2.3.389.dmg) · [更新情報](https://github.com/yimaochem/MacButler/releases/tag/v2.3.389) · [変更履歴](CHANGELOG.md) · [QQ グループからダウンロード](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 最新版 2.3.390 をダウンロード**](https://github.com/yimaochem/MacButler/releases/download/v2.3.390/MacButler-2.3.390.dmg) · [更新情報](https://github.com/yimaochem/MacButler/releases/tag/v2.3.390) · [変更履歴](CHANGELOG.md) · [QQ グループからダウンロード](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,14 +63,11 @@ Mac管家（MacButler）は、Hackintosh と純正 Mac（Intel / Apple Silicon�
 
 > **データ方針**：GPU 使用率 / VRAM / エンコード・デコードは対応するドライバーチャネルとシステム IOAccelerator の統計に依存します。利用不可の場合は「利用不可 / 読み取りなし」と理由を表示し、偽の数値は表示しません。
 
-## バージョン 2.3.389 の更新内容
+## バージョン 2.3.390 の更新内容
 
-- **新機種対応（機種データ 28 件）**：Lenovo XiaoXin Pro 16 2021（Intel、IT5571）、Lenovo Legion R9000P 2023（EC 0x5507 / LPCN）、Y7000P 2019（EC 0x8226）を追加。内蔵ディスプレイを優先して指紋を取得します。
-- **ファン修正**：HONOR MagicBook 14 Pro 2023 の HWMI 検出に 30 秒の遅延リトライと診断属性を追加。XiaoXin の IT5571 が HonorEC と誤判定され 128rpm の偽値を読む問題を修正し、Lenovo IdeaPad 読み取り専用バックエンドを追加（ACPI `FANS/FA2S` 優先、EC `0x06/0xFE` フォールバック、8 ビット ×100 rpm）。Legion EC はポートウィンドウ優先＋MMIO フォールバック、0x5507 は読み取り専用。
-- **アプリ管理**：スキャン完了後にアプリやサポートファイルを自動選択せず、すべて手動チェックに変更。
-- **メニューバーパネル**：小型画面での上部切れ、ヘッダーカード消失、ホイール／トラックパッドでスクロールできない問題を修正。
-- **強制アップデート**：更新ダイアログで「倉庫からダウンロード」を押すと実際にはダウンロード中でも 0% のままになる問題を修正し、進捗が正常に更新されるようにしました。
-
+- **強制アップデート進捗**：更新ダイアログで「倉庫からダウンロード」を押すと実際にはダウンロード中でも 0% のままになる問題を修正。ダウンロード後は自動で検証・インストール・再起動します。
+- **更新ダイアログのレイアウト**：ダイアログの高さを増やし更新説明欄を調整。ダウンロード中でも下部の「終了」ボタンと注記が切れずに表示されます。進捗バーとパーセント表示も一致します。
+- **アップグレード注意**：2.3.389 に進捗更新の修正は含まれています。本バージョンでダイアログのレイアウト修正を追加。2.3.380 / 2.3.388 などの旧バージョンは本バージョンを手動インストールした後、次回以降の更新で修正済みダイアログが使われます。
 
 ## 機能ガイド
 
