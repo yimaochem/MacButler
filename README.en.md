@@ -8,7 +8,7 @@
 
 System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Connection
 
-![version](https://img.shields.io/badge/version-2.3.386-green)
+![version](https://img.shields.io/badge/version-2.3.387-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ Download 2.3.386**](https://github.com/yimaochem/MacButler/releases/download/v2.3.386/MacButler-2.3.386.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.386) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ Download 2.3.387**](https://github.com/yimaochem/MacButler/releases/download/v2.3.387/MacButler-2.3.387.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.387) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -25,9 +25,9 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 MacButler is a native macOS system management and hardware control toolkit for Hackintosh and genuine Macs (Intel / Apple Silicon). Fourteen focused pages bring **real-time monitoring, performance modes and fan control, AlienFX lighting, driver updates, one-click diagnosis, EFI backup and phone mirroring** into one SwiftUI app with a customizable sidebar.
 
-Readings come from real hardware channels wherever the machine supports them: fans, sensors, keyboard backlight, battery and GPU telemetry. What began as hands-on tuning on Alienware laptops now covers **24 model profiles** (Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, genuine Macs and desktops). Capabilities differ by model — supported readings are shown as-is, and unavailable items are labelled "Unavailable / Not applicable" with the reason instead of invented values. One-click diagnostic bundles from other models are welcome to extend coverage.
+Readings come from real hardware channels wherever the machine supports them: fans, sensors, keyboard backlight, battery and GPU telemetry. What began as hands-on tuning on Alienware laptops now covers **25 model profiles** (Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, genuine Macs and desktops). Capabilities differ by model — supported readings are shown as-is, and unavailable items are labelled "Unavailable / Not applicable" with the reason instead of invented values. One-click diagnostic bundles from other models are welcome to extend coverage.
 
-**14** feature pages · **24** model profiles · **x86_64 + arm64** universal binary · full unit test suite passing
+**14** feature pages · **25** model profiles · **x86_64 + arm64** universal binary · full unit test suite passing
 
 > **Install tip**: if Gatekeeper blocks the first launch, right-click `Mac管家.app` → Open. The build is developer self-signed and not notarized. Full steps are in "Installation & first run" below.
 
@@ -63,11 +63,14 @@ Readings come from real hardware channels wherever the machine supports them: fa
 
 > **Data note**: GPU utilization / VRAM / encode-decode metrics depend on the corresponding driver channel and system IOAccelerator statistics. When unavailable, the UI marks "Unavailable / No reading" with the reason instead of showing invented numbers.
 
-## What's new in 2.3.386
+## What's new in 2.3.387
 
-- **Fixed speed & custom curve fixes**: the quick buttons now match the five tiers (Quiet / Cool / Balanced / Performance / Full Speed) and clamp to the local range; selecting "Fixed speed" or "Custom curve" only opens the editor, and nothing is written until "Apply" is pressed; the curve chart supports dragging nodes, click-to-insert, a coordinate badge and node counter.
-- **Per-fan manual control & read-back**: EC machines with two real PWM channels get a per-fan manual card; after writing, each channel is read back and compared, and mirrored or rejected channels fail and return control to firmware; NCT multi-channel keeps its existing per-channel card.
-- **Full model adaptation audit**: reviewed Dell / Alienware EC, NCT6686D/6687D/6791D, Uniwill, MSI, Legion, ASUS, HONOR, ThinkPad, Dell SMM, standard AppleSMC (white Macs / T5810) and read-only EC; non-PWM backends never show the per-fan PWM card, and Uniwill's minimum is aligned to 25%.
+- **Redesigned App Manager**: entering shows a cover first, with three columns of real local app icons flowing on the left (middle column downward, outer columns upward; 64 pt in the middle, 52 pt on the sides, fading at top and bottom) and an added "App Updates" feature line on the right. Clicking the button plays a rotating scan overlay before opening the two-pane manager. Support files in the right pane are grouped into Containers / Scripts / Caches / Preferences / Other Data with real icons; embedded `.appex` and helper app Info.plist files are read to collect related Bundle IDs, expanding QQ's support files from 2 to 9 items.
+- **Redesigned Junk Cleaner**: entering shows an original photorealistic trash-bin cover illustration with copy, feature lines and "New Scan" / "Show 26 items" buttons on the right; either button plays a scanning animation before entering the existing cleaner list, which now scrolls in place.
+- **Memory type and frequency**: the overview memory pill now shows values like `DDR4 3200MHz 32GB`; when `system_profiler` omits fields it falls back to SMBIOS Type17 parsing and omits them honestly if still unavailable.
+- **New 25th model profile**: added ASUS B760M-AYW WIFI D4 desktop (i5-12400F / RX 6600 / NCT679BD five-channel PWM); fixed the hard-conflict miss caused by `1043:8882` being shared with the B760-F by weighting CPU / GPU / screen size / subsystem ID.
+- **Fan and driver fixes**: ASUS NCT6791D Quiet mode is clamped to the hardware 20% minimum; AMD GPU temperature source is relabeled from NVIDIA to AMD IOAccel; Dell SMM now clears stale `FanError` after a successful write or return to auto. Sensor driver updated to 5.9.9.
+
 
 ## Feature guide
 

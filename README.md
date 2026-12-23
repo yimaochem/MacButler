@@ -8,7 +8,7 @@
 
 系统监控 · 性能与风扇 · AlienFX 灯效 · 驱动更新 · 手机互联
 
-![version](https://img.shields.io/badge/version-2.3.386-green)
+![version](https://img.shields.io/badge/version-2.3.387-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下载](https://github.com/yimaochem/MacButler/releases) · [Issues 反馈](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下载最新版 2.3.386**](https://github.com/yimaochem/MacButler/releases/download/v2.3.386/MacButler-2.3.386.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.386) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下载最新版 2.3.387**](https://github.com/yimaochem/MacButler/releases/download/v2.3.387/MacButler-2.3.387.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.387) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -25,9 +25,9 @@
 
 Mac 管家（MacButler）是一款面向黑苹果与原装 Mac（Intel / Apple Silicon）的 macOS 系统管理与硬件控制工具。它把常用系统能力收进一个原生 SwiftUI 应用：**实时监控、性能模式与风扇调速、灯光控制、驱动更新、一键诊断、EFI 备份、手机互联**，共 14 个功能页，侧栏可自定义显隐。
 
-各项读数尽量直连真实硬件通道：风扇、传感器、键盘背光、电池与显卡遥测均按机型能力提供。项目从 Alienware 实机调校起步，现已覆盖 **24 个机型档案**（Alienware、联想拯救者、戴尔、荣耀、华硕天选、原装 Mac 及台式机）。不同机型能力不同——能读就如实显示，读不到就标「不可用 / 不适用」并说明原因，不伪装、不填假数据。欢迎其他机型用户通过「一键诊断」导出诊断包，一起把适配做全。
+各项读数尽量直连真实硬件通道：风扇、传感器、键盘背光、电池与显卡遥测均按机型能力提供。项目从 Alienware 实机调校起步，现已覆盖 **25 个机型档案**（Alienware、联想拯救者、戴尔、荣耀、华硕天选、原装 Mac 及台式机）。不同机型能力不同——能读就如实显示，读不到就标「不可用 / 不适用」并说明原因，不伪装、不填假数据。欢迎其他机型用户通过「一键诊断」导出诊断包，一起把适配做全。
 
-**14** 个功能页 · **24** 个机型档案 · **x86_64 + arm64** 通用二进制 · 全量单元测试通过
+**14** 个功能页 · **25** 个机型档案 · **x86_64 + arm64** 通用二进制 · 全量单元测试通过
 
 > **安装提示**：首次打开若被 Gatekeeper 拦截，右键 `Mac管家.app` →「打开」即可；安装包为开发者自签名、未公证。详细步骤见下方「安装与首次使用」。
 
@@ -63,11 +63,14 @@ Mac 管家（MacButler）是一款面向黑苹果与原装 Mac（Intel / Apple S
 
 > **数据口径**：GPU 占用率 / 显存 / 编解码依赖对应驱动通道与系统 IOAccelerator；通道不可用时界面标「不可用 / 无读数」并说明原因，不显示假数值。
 
-## 本版更新 · 2.3.386
+## 本版更新 · 2.3.387
 
-- **固定转速与自定义曲线修复**：快捷按钮补齐静音 / 冷静 / 均衡 / 性能 / 全速五档并按本机范围钳制；点击「固定转速」「自定义曲线」只切编辑页，点「应用」才写入；曲线支持拖拽节点、点空白插入、坐标浮标与节点计数。
-- **逐风扇手动与回读校验**：真实双路 PWM 的 EC 机型新增逐风扇手动卡，写入后逐路回读比对，通道被镜像或拒绝会判失败并交还固件；NCT 多通道保留原逐路控制。
-- **全机型适配审计**：逐一核对 Dell / Alienware EC、NCT6686D/6687D/6791D、Uniwill、MSI、Legion、ASUS、HONOR、ThinkPad、Dell SMM、标准 AppleSMC（白苹果 / T5810）与只读 EC；非 PWM 后端不显示逐风扇 PWM 卡，Uniwill 下限对齐 25%。
+- **应用管理改版**：进入先显示封面，左侧为本机真实应用图标三列流动（中列向下、两侧向上，中列 64pt、两侧 52pt，上下渐隐留白），右侧说明新增「应用更新」；点击按钮先播放旋转扫描动效再进入双栏管理。右栏支持文件按容器 / 脚本 / 缓存 / 偏好设置 / 其他数据分组并显示真实图标，读取内嵌 `.appex` 与辅助 App 的 Info.plist 补齐关联 Bundle ID，QQ 支持文件由 2 项增至 9 项。
+- **清理垃圾改版**：进入先显示原创写实废纸篓插画封面，右侧为说明、功能点与「新建扫描」「显示 26 个清理项」按钮；点击后先播放扫描动效，再进入原有清理列表并支持页内滚动。
+- **内存显示类型与频率**：概览内存胶囊改为 `DDR4 3200MHz 32GB` 格式；`system_profiler` 缺字段时回退解析 SMBIOS Type17，仍读不到时如实省略。
+- **新增第 25 个机型档案**：收录华硕 B760M-AYW WIFI D4 台式机（i5-12400F / RX 6600 / NCT679BD 五路 PWM）；修复 `1043:8882` 与 B760-F 共用导致的硬冲突漏匹配，按 CPU / GPU / 屏幕尺寸与子系统 ID 加权消歧。
+- **风扇与驱动修复**：华硕 NCT6791D 静音档按硬件下限钳制为 20%；AMD 显卡温度来源由误标 NVIDIA 改为 AMD IOAccel；戴尔 SMM 写入成功或恢复自动后清除陈旧 `FanError`。传感器驱动升至 5.9.9。
+
 
 ## 功能详解
 

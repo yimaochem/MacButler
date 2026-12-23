@@ -8,7 +8,7 @@
 
 시스템 모니터링 · 성능 및 팬 · AlienFX 조명 · 드라이버 업데이트 · 휴대폰 연결
 
-![version](https://img.shields.io/badge/version-2.3.386-green)
+![version](https://img.shields.io/badge/version-2.3.387-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 최신 버전 2.3.386 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.386/MacButler-2.3.386.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.386) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 최신 버전 2.3.387 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.387/MacButler-2.3.387.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.387) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -25,9 +25,9 @@
 
 Mac管家(MacButler)는 Hackintosh와 정품 Mac(Intel / Apple Silicon)을 위한 macOS 시스템 관리 및 하드웨어 제어 도구입니다. **실시간 모니터링, 성능 모드와 팬 제어, 조명 제어, 드라이버 업데이트, 원클릭 진단, EFI 백업, 휴대폰 연결**을 하나의 네이티브 SwiftUI 앱에 담았습니다. 총 14개 기능 페이지이며 사이드바 항목은 자유롭게 표시/숨김할 수 있습니다.
 
-팬, 센서, 키보드 백라이트, 배터리, GPU 텔레메트리 등 읽기 값은 가능한 한 실제 하드웨어 채널에서 직접 가져오며 기종 지원 범위에 따라 제공됩니다. Alienware 실기 튜닝에서 출발해 현재 **24개 기종 프로필**(Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, 정품 Mac, 데스크톱)을 지원합니다. 기종마다 지원 범위가 다르며, 읽을 수 있는 값은 그대로 표시하고 읽을 수 없는 항목은 "사용 불가 / 해당 없음"과 이유를 표시하며 가짜 값으로 채우지 않습니다. 다른 기종 사용자는 "원클릭 진단"으로 진단 패키지를 보내 지원 범위 확장에 참여할 수 있습니다.
+팬, 센서, 키보드 백라이트, 배터리, GPU 텔레메트리 등 읽기 값은 가능한 한 실제 하드웨어 채널에서 직접 가져오며 기종 지원 범위에 따라 제공됩니다. Alienware 실기 튜닝에서 출발해 현재 **25개 기종 프로필**(Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, 정품 Mac, 데스크톱)을 지원합니다. 기종마다 지원 범위가 다르며, 읽을 수 있는 값은 그대로 표시하고 읽을 수 없는 항목은 "사용 불가 / 해당 없음"과 이유를 표시하며 가짜 값으로 채우지 않습니다. 다른 기종 사용자는 "원클릭 진단"으로 진단 패키지를 보내 지원 범위 확장에 참여할 수 있습니다.
 
-**14**개 기능 페이지 · **24**개 기종 프로필 · **x86_64 + arm64** 유니버설 바이너리 · 전체 단위 테스트 통과
+**14**개 기능 페이지 · **25**개 기종 프로필 · **x86_64 + arm64** 유니버설 바이너리 · 전체 단위 테스트 통과
 
 > **설치 팁**: 첫 실행 시 Gatekeeper에 의해 차단되면 `Mac管家.app`을 마우스 오른쪽 버튼으로 클릭 → "열기"를 선택하세요. 빌드는 개발자 자체 서명이며 공증되지 않았습니다. 자세한 단계는 아래 "설치 및 첫 실행"을 참고하세요.
 
@@ -63,11 +63,14 @@ Mac管家(MacButler)는 Hackintosh와 정품 Mac(Intel / Apple Silicon)을 위�
 
 > **데이터 기준**: GPU 사용률 / VRAM / 인코딩·디코딩은 해당 드라이버 채널과 시스템 IOAccelerator 통계에 의존합니다. 채널을 사용할 수 없으면 "사용 불가 / 읽기 없음"과 이유를 표시하며 가짜 수치를 보여주지 않습니다.
 
-## 버전 2.3.386 업데이트
+## 버전 2.3.387 업데이트
 
-- **고정 속도 및 사용자 곡선 수정**: 빠른 버튼을 조용 / 냉각 / 균형 / 성능 / 최고 속도 5단으로 맞추고 이 Mac 범위에 맞게 제한했습니다. 고정 속도·사용자 곡선을 눌러도 편집 화면만 열리고 적용을 눌러야 기록합니다. 곡선은 노드 드래그, 빈 곳 클릭으로 추가, 좌표 배지와 노드 수 표시를 지원합니다.
-- **팬별 수동 제어 및 읽기 검증**: 실제 2채널 PWM EC 기종에 팬별 수동 카드를 추가했습니다. 기록 후 각 채널을 읽어 비교하며 미러링·거부 시 실패로 처리하고 펌웨어에 제어를 반환합니다. NCT 다채널은 기존 팬별 카드를 유지합니다.
-- **전 기종 적응 점검**: Dell / Alienware EC, NCT6686D/6687D/6791D, Uniwill, MSI, Legion, ASUS, HONOR, ThinkPad, Dell SMM, 표준 AppleSMC(흰색 Mac / T5810), 읽기 전용 EC를 확인했습니다. 비 PWM 백엔드에는 팬별 PWM 카드를 표시하지 않으며 Uniwill 하한을 25%로 맞췄습니다.
+- **앱 관리 개편**: 진입 시 먼저 커버를 표시하며 왼쪽에 실제 로컬 앱 아이콘 3열이 흐릅니다(가운데 열은 아래로, 양쪽 열은 위로, 가운데 64pt·양쪽 52pt, 위아래 페이드). 오른쪽 설명에 "앱 업데이트"를 추가했습니다. 버튼을 누르면 회전 스캔 오버레이가 재생된 뒤 2분할 관리 화면으로 이동합니다. 오른쪽 지원 파일은 컨테이너 / 스크립트 / 캐시 / 환경설정 / 기타 데이터로 분류하고 실제 아이콘을 표시하며, 내장 `.appex`와 보조 앱 Info.plist에서 관련 Bundle ID를 수집해 QQ 지원 파일이 2개에서 9개로 늘었습니다.
+- **정리 도구 개편**: 진입 시 오리지널 실사풍 휴지통 일러스트 커버를 표시하고 오른쪽에 설명·기능 항목·"새 검사" "26개 항목 표시" 버튼을 배치했습니다. 누르면 스캔 애니메이션이 재생된 뒤 기존 정리 목록으로 이동하며, 목록은 페이지 내 스크롤을 지원합니다.
+- **메모리 종류와 주파수 표시**: 개요 메모리 칩을 `DDR4 3200MHz 32GB` 형식으로 변경했습니다. `system_profiler`에 필드가 없으면 SMBIOS Type17를 해석하고, 그래도 읽을 수 없으면 사실대로 생략합니다.
+- **25번째 기종 프로필 추가**: ASUS B760M-AYW WIFI D4 데스크톱(i5-12400F / RX 6600 / NCT679BD 5채널 PWM)을 수록했습니다. `1043:8882`가 B760-F와 공유되어 발생한 하드 충돌 미매칭을 CPU / GPU / 화면 크기 / 서브시스템 ID 가중치로 해결했습니다.
+- **팬 및 드라이버 수정**: ASUS NCT6791D 조용 모드를 하드웨어 하한 20%로 제한했습니다. AMD GPU 온도 소스를 잘못된 NVIDIA 표기에서 AMD IOAccel로 수정했습니다. Dell SMM은 쓰기 성공 또는 자동 복귀 후 오래된 `FanError`를 지웁니다. 센서 드라이버를 5.9.9로 업데이트했습니다.
+
 
 ## 기능 상세
 
