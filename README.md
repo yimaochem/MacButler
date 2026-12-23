@@ -8,7 +8,7 @@
 
 系统监控 · 性能与风扇 · AlienFX 灯效 · 驱动更新 · 手机互联
 
-![version](https://img.shields.io/badge/version-2.3.382-green)
+![version](https://img.shields.io/badge/version-2.3.383-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -16,7 +16,7 @@
 
 [English](README.en.md) · [Releases 下载](https://github.com/yimaochem/MacButler/releases) · [Issues 反馈](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下载最新版 2.3.382**](https://github.com/yimaochem/MacButler/releases/download/v2.3.382/MacButler-2.3.382.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.382) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下载最新版 2.3.383**](https://github.com/yimaochem/MacButler/releases/download/v2.3.383/MacButler-2.3.383.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.383) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -62,12 +62,11 @@ Mac 管家（MacButler）是一款面向黑苹果、原装 Mac（Intel / Apple S
 
 > **数据口径**：GPU 占用率 / 显存 / 编解码依赖对应驱动通道与系统 IOAccelerator；通道不可用时界面标「不可用 / 无读数」并说明原因，不显示假数值。
 
-## 本版更新 · 2.3.382
+## 本版更新 · 2.3.383
 
-- **新增 4 套主题（共 7 套）**：暖砂、青瓷为浅色主题，墨林、暮紫为深色主题；主题选择弹层改为 4 列网格，锁定浅色/深色主题会禁用冲突的外观按钮并显示提示，切换系统外观不再把主题重置为经典。
-- **文字对比度校准**：三级文字对卡片底色的对比度全部主题均 ≥ 4.5:1，经典浅色、暖砂、青瓷的三级文字色加深。
-- **功能页排版微调**：性能模式内页标题改为“档位与曲线”，五档副文案收为单行，卡片外框收紧至 128pt，脚注与状态行统一 13pt；实时监控修复频率趋势范围截断，范围列 96pt / 13pt；概览页 GPU 空闲 0% 改用常规次级文字色。
-- **适配数据层收口**：新增通道验证状态 `ChannelVerification`，既有 14 条可写档案显式标记 `legacyProvisional` 保留原能力，新/未知/不匹配机型缺省只读且确认不解锁；五档曲线支持档案级 `fanCurves` 断点覆盖并写入诊断包。
+- **机型识别更稳**：新增领先余量规则（领先 ≥20 分采信、10–19 分置信度降一级、<10 分多候选未决保持只读），评分加入内建屏尺寸硬约束；诊断包新增领先余量、判定状态与全库硬证据覆盖度。
+- **统一指标目录与快照**：`MetricCatalog + MetricResolver` 统一 25 项指标的单位、TTL、0 值规则与负载活性规则；缺项补 `unavailable/noSource`，非法 0 / 高负载恒 0 / 负载变化读数不变 / 过期均不会显示假值，原始读数保留给诊断。
+- **风扇安全策略修正**：安全看门狗区分「读不到转速」与「读到 0」，缺失通道不再被误判为停转；单路可读机型在低转速且高温时也能触发兜底，温度或转速都缺失时保持不干预。
 
 ## 功能详解
 

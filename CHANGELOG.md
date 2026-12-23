@@ -1,3 +1,13 @@
+## 2.3.383（2026-12-23）
+
+- 机型识别新增领先余量规则：领先第二名 ≥20 分直接采信；10–19 分保留第一名但置信度降一级并记录分差证据；<10 分或同分按多候选未决保持 UNKNOWN / 只读。评分增加内建屏尺寸硬约束，M15R6 15.6″ 不再被 X17R1 以 15 分差拖成降级。
+- 新增全库硬证据覆盖度统计（档案数、EC 前缀档案、子系统 ID 档案、硬证据档案、指纹字段、覆盖率），接入 `ModelDetection`，诊断包 `machine.json` 与 `00-反馈摘要.txt` 输出 `leadingMargin / marginVerdict / hardEvidenceCoverage`；本机实测 `verdict=clear`，24 条档案、EC 前缀 1、子系统 ID 6、覆盖率 29.2%。
+- 新增 `MetricCatalog + MetricResolver` 统一 25 项指标的单位、TTL/宽限、静态属性、0 值规则与负载活性规则；缺项自动补 `unavailable/noSource`，非法 0 判 `zeroInvalid`，高负载恒 0 判 `zeroUnderLoad`，负载变化读数不变判 `constantUnderLoad`，超 TTL 标 `stale`、超宽限清值转 `unavailable/staleExpired`；NullMoth 3.3 GPU 占用率 0% 判不可用。
+- `SensorMetric` 增加 `rawValue / rawUnit` 并随诊断输出；`SensorID` 新增 `gpu.vram.total`；`SensorReport.current()` 统一经 `MetricResolver` 输出 `MetricSnapshot`，实测诊断包 `35-指标快照.json` 25 项齐全（23 可用、2 不可用且带原因，无假 0）。
+- 修复风扇安全看门狗把「读不到转速」误判为「停转」：新增 `FanController.rpmReadings()` 返回可选值，`FanSafetyReading` 转速改为可选，停转判定只统计实际读到的通道；单路可读机型在已读通道均低于 200 RPM 且温度超过 70°C 时兜底，温度/转速缺失不误判。
+- 新增 `MetricCatalogTests` 62 项、`FanSafetyPolicyTests` 14 项并注册 `run_tests.sh`；`ModelMatcherTests` 173 项通过；全量单测 32 组通过。
+- App 2.3.383 / build 531；传感器驱动保持 5.9.8；正式 release 通用二进制构建与签名、DMG 校验通过。
+
 ## 2.3.382（2026-12-23）
 
 - 新增 4 套主题（暖砂、青瓷、墨林、暮紫），合计 7 套；主题弹层改为 4 列网格、宽 356pt，锁定浅色/深色的主题在冲突外观下给出提示并禁用切换按钮；锁定主题不再因切换系统外观被重置为经典。

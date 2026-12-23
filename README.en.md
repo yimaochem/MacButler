@@ -8,7 +8,7 @@
 
 System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Connection
 
-![version](https://img.shields.io/badge/version-2.3.382-green)
+![version](https://img.shields.io/badge/version-2.3.383-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -16,7 +16,7 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 [简体中文](README.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ Download 2.3.382**](https://github.com/yimaochem/MacButler/releases/download/v2.3.382/MacButler-2.3.382.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.382) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ Download 2.3.383**](https://github.com/yimaochem/MacButler/releases/download/v2.3.383/MacButler-2.3.383.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.383) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -62,12 +62,11 @@ It is more than a UI shell: fans, sensors, keyboard backlights, battery and GPU 
 
 > **Data note**: GPU utilization / VRAM / encode-decode metrics depend on the corresponding driver channel and system IOAccelerator statistics. When unavailable, the UI marks "Unavailable / No reading" with the reason instead of showing invented numbers.
 
-## What's new in 2.3.382
+## What's new in 2.3.383
 
-- **Four new themes (seven in total)**: Warm Sand and Celadon are light themes, Forest and Dusk are dark themes. The theme picker is now a 4-column grid; themes with a locked appearance disable conflicting appearance buttons with a hint, and switching system appearance no longer resets the theme to Classic.
-- **Text contrast calibration**: tertiary text on card surfaces now reaches at least 4.5:1 in every theme; tertiary colors in Classic Light, Warm Sand and Celadon were darkened.
-- **Feature-page typography refinements**: the Performance page section title is now "Modes & Curves", the five-mode subtitles are shortened to one line, cards are tightened to 128pt, and footnotes/status lines use 13pt. The Monitor page fixes truncated frequency-trend ranges with a 96pt / 13pt range column. Overview shows idle GPU 0% in the regular secondary color instead of an alert color.
-- **Adaptation data layer**: adds channel verification state (`ChannelVerification`); the 14 existing writable profiles are explicitly marked `legacyProvisional` to keep their current capabilities, while new/unknown/unmatched models default to read-only and confirmation no longer unlocks writes. Five-mode cooling policies accept per-profile `fanCurves` overrides and expose them in the diagnostic bundle.
+- **Steadier model identification**: adds a leading-margin rule (≥20 points ahead is accepted, 10–19 keeps the top match with confidence downgraded one level, <10 or tie stays unresolved/read-only) and a built-in screen-size hard constraint. The diagnostic bundle now reports leading margin, verdict, and hard-evidence coverage.
+- **Unified metric catalog and snapshot**: `MetricCatalog + MetricResolver` define units, TTL, zero rules and load-liveness rules for 25 metrics. Missing metrics become `unavailable/noSource`; illegal zeros, zero-under-load, constant-under-load and stale readings never show fake values, while raw values remain available for diagnostics.
+- **Fan safety fix**: the safety watchdog now distinguishes unreadable RPM (nil) from a real zero, so missing channels no longer trigger false stall handling. Single-readable-channel machines can still fall back when the known fan is slow and temperatures are high; fully unknown readings leave control untouched.
 
 ## Feature guide
 
