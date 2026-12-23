@@ -1,3 +1,11 @@
+## 2.3.388（2026-12-23）
+
+- 主题系统按 `ui-ux-pro-max` 规则修复：强调色拆为 `accent`（填充）与 `accentText`（文字）两档，主按钮前景改用 `onAccent` 自动选白字/深墨；修正浅色主题三级字、离线字、浅色数据色与语义色，以及深色主题离线字；106 处强调色文字前景改用 `accentText`，硬编码白字的强调色控件改用 `onAccent`。
+- 新增 3 套主题：冰川（浅色锁定，湖蓝强调）、陶土（浅色锁定，赭红强调）、曜黑（深色锁定，纯黑 OLED + 暖金强调）；主题包由 7 套增至 10 套。
+- 新增 `App/Sources/Domain/ThemeContrast.swift`（WCAG 2.x 对比度计算）与 `App/Tests/ThemeContrastTests.swift`（20 项）；新增 `tools/ui_theme_audit.py` 对比度门禁与 `tools/make_theme_board.py` 看板脚本。
+- 规范：`docs/产品规范/Mac管家-设计语言规范.md` 新增第 13 章，`docs/规范-现状核查与改动流程.md` 第 1 步要求 UI 改动先检索 `ui-ux-pro-max` 并跑对比度门禁。
+- App 2.3.388 / build 536；验证：`tools/ui_theme_audit.py` 22 个状态全部 PASS，`ThemeContrastTests` 20 项通过，完整测试套件通过，release 构建通过；未逐套主题做实机界面截图。
+
 ## 2.3.387（2026-12-23）
 
 - 应用管理改版：封面真实应用图标三列流动（中列向下、两侧向上，中列 64pt / 两侧 52pt，同列等大，上下留白渐隐）+ 旋转扫描浮层；右栏支持文件按容器 / 脚本 / 缓存 / 偏好设置 / 其他数据分组，读取内嵌 `.appex` / 辅助 App 的 Info.plist 补齐关联 Bundle ID，QQ 支持文件由 2 项增至 9 项；封面新增「应用更新」功能介绍。

@@ -8,7 +8,7 @@
 |---|---|
 | [`manuals/`](manuals/) | 操作说明书：[简体中文](manuals/操作说明书.md) · [English](manuals/操作说明书.en.md) |
 | [`images/`](images/) | 界面截图：README 预览与功能详解使用的 15 张真机截图，统一使用 `docs/images/<name>.png` 路径引用 |
-| [`releases/`](releases/) | 历史版本更新说明：`更新说明-2.3.*.md`，覆盖 2.3.299 至 2.3.387（共 53 份） |
+| [`releases/`](releases/) | 历史版本更新说明：`更新说明-2.3.*.md`，覆盖 2.3.299 至 2.3.388（共 54 份） |
 
 ## 相关入口
 

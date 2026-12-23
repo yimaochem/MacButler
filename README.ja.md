@@ -8,7 +8,7 @@
 
 システム監視 · パフォーマンスとファン · AlienFX ライティング · ドライバー更新 · スマートフォン連携
 
-![version](https://img.shields.io/badge/version-2.3.387-green)
+![version](https://img.shields.io/badge/version-2.3.388-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 最新版 2.3.387 をダウンロード**](https://github.com/yimaochem/MacButler/releases/download/v2.3.387/MacButler-2.3.387.dmg) · [更新情報](https://github.com/yimaochem/MacButler/releases/tag/v2.3.387) · [変更履歴](CHANGELOG.md) · [QQ グループからダウンロード](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 最新版 2.3.388 をダウンロード**](https://github.com/yimaochem/MacButler/releases/download/v2.3.388/MacButler-2.3.388.dmg) · [更新情報](https://github.com/yimaochem/MacButler/releases/tag/v2.3.388) · [変更履歴](CHANGELOG.md) · [QQ グループからダウンロード](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,13 +63,11 @@ Mac管家（MacButler）は、Hackintosh と純正 Mac（Intel / Apple Silicon�
 
 > **データ方針**：GPU 使用率 / VRAM / エンコード・デコードは対応するドライバーチャネルとシステム IOAccelerator の統計に依存します。利用不可の場合は「利用不可 / 読み取りなし」と理由を表示し、偽の数値は表示しません。
 
-## バージョン 2.3.387 の更新内容
+## バージョン 2.3.388 の更新内容
 
-- **アプリ管理の刷新**：開くとまずカバーを表示し、左側に実際のローカルアプリアイコンを 3 列で流します（中央列は下方向、両側列は上方向、中央 64pt・両側 52pt、上下はフェード）。右側の説明に「アプリ更新」を追加しました。ボタンを押すと回転スキャンのオーバーレイを表示してから 2 ペイン管理画面へ進みます。右ペインのサポートファイルはコンテナ / スクリプト / キャッシュ / 環境設定 / その他データに分類し、実際のアイコンで表示。内蔵 `.appex` と補助 App の Info.plist から関連 Bundle ID を収集し、QQ のサポートファイルは 2 件から 9 件に増えました。
-- **ジャンククリーナーの刷新**：開くとオリジナルの写実的なゴミ箱イラストのカバーを表示し、右側に説明・機能項目・「新規スキャン」「26 件の項目を表示」ボタンを配置。押すとスキャンアニメーションを再生してから既存のクリーニング一覧へ進み、一覧はページ内スクロールに対応します。
-- **メモリの種類と周波数表示**：概要画面のメモリ表示を `DDR4 3200MHz 32GB` 形式に変更。`system_profiler` に項目がない場合は SMBIOS Type17 を解析し、取得できない場合は正直に省略します。
-- **25 番目の機種プロファイルを追加**：ASUS B760M-AYW WIFI D4 デスクトップ（i5-12400F / RX 6600 / NCT679BD 5 チャネル PWM）を収録。`1043:8882` が B760-F と共有されていたことによるハード衝突の未一致を、CPU / GPU / 画面サイズ / サブシステム ID の重み付けで解消しました。
-- **ファンとドライバーの修正**：ASUS NCT6791D の静音モードをハードウェア下限の 20% にクランプ。AMD GPU の温度ソースを誤った NVIDIA 表記から AMD IOAccel に修正。Dell SMM は書き込み成功または自動復帰後に古い `FanError` を消去します。センサードライバーを 5.9.9 に更新。
+- **テーマのコントラスト修正**：`ui-ux-pro-max` のルールに従い、アクセントカラーを塗り用 `accent` と文字用 `accentText` の 2 段階に分離し、主要ボタンの前景は白または濃色を自動選択するようにしました。ライトテーマの三次文字・オフライン文字・データ色・セマンティック色、およびダークテーマのオフライン文字を修正。22 のテーマ状態すべてが WCAG AA を通過（本文 4.5:1 / 図形 3:1）。
+- **3 テーマを追加**：Glacier（ライト固定、レイクブルー）、Terracotta（ライト固定、赭赤）、Obsidian（ダーク固定、純黒 OLED + ウォームゴールド）。テーマパックは 7 から 10 に拡大。
+- **UI チェックフロー**：デザイン言語仕様に第 13 章を追加し、UI / 配色の変更時は `ui-ux-pro-max` の検索と `tools/ui_theme_audit.py` によるコントラスト検査の通過を必須としました。
 
 
 ## 機能ガイド

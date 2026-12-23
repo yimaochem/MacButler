@@ -8,7 +8,7 @@
 
 系統監控 · 效能與風扇 · AlienFX 燈效 · 驅動程式更新 · 手機互聯
 
-![version](https://img.shields.io/badge/version-2.3.387-green)
+![version](https://img.shields.io/badge/version-2.3.388-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下載](https://github.com/yimaochem/MacButler/releases) · [Issues 回饋](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下載最新版 2.3.387**](https://github.com/yimaochem/MacButler/releases/download/v2.3.387/MacButler-2.3.387.dmg) · [更新說明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.387) · [更新日誌](CHANGELOG.md) · [QQ 群內下載](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下載最新版 2.3.388**](https://github.com/yimaochem/MacButler/releases/download/v2.3.388/MacButler-2.3.388.dmg) · [更新說明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.388) · [更新日誌](CHANGELOG.md) · [QQ 群內下載](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,13 +63,11 @@ Mac管家（MacButler）是一款面向黑蘋果與原裝 Mac（Intel / Apple Si
 
 > **資料口徑**：GPU 使用率 / 顯示記憶體 / 編解碼依賴對應驅動通道與系統 IOAccelerator；通道不可用時介面標示「不可用 / 無讀數」並說明原因，不顯示假數值。
 
-## 本版更新 · 2.3.387
+## 本版更新 · 2.3.388
 
-- **應用程式管理改版**：進入先顯示封面，左側為本機真實應用程式圖示三欄流動（中欄向下、兩側向上，中欄 64pt、兩側 52pt，上下漸隱留白），右側說明新增「應用程式更新」；點擊按鈕先播放旋轉掃描動效再進入雙欄管理。右欄支援檔案依容器 / 腳本 / 快取 / 偏好設定 / 其他資料分組並顯示真實圖示，讀取內嵌 `.appex` 與輔助 App 的 Info.plist 補齊關聯 Bundle ID，QQ 支援檔案由 2 項增至 9 項。
-- **清理垃圾改版**：進入先顯示原創寫實廢紙簍插畫封面，右側為說明、功能點與「新建掃描」「顯示 26 個清理項目」按鈕；點擊後先播放掃描動效，再進入原有清理清單並支援頁內捲動。
-- **記憶體顯示類型與頻率**：總覽記憶體膠囊改為 `DDR4 3200MHz 32GB` 格式；`system_profiler` 缺少欄位時回退解析 SMBIOS Type17，仍讀不到時如實省略。
-- **新增第 25 個機型檔案**：收錄華碩 B760M-AYW WIFI D4 桌上型電腦（i5-12400F / RX 6600 / NCT679BD 五路 PWM）；修復 `1043:8882` 與 B760-F 共用導致的硬衝突漏匹配，依 CPU / GPU / 螢幕尺寸與子系統 ID 加權消歧。
-- **風扇與驅動修復**：華碩 NCT6791D 靜音檔依硬體下限鉗制為 20%；AMD 顯示卡溫度來源由誤標 NVIDIA 改為 AMD IOAccel；戴爾 SMM 寫入成功或恢復自動後清除陳舊 `FanError`。感測器驅動升至 5.9.9。
+- **主題包對比度修復**：依 `ui-ux-pro-max` 規則將強調色拆為填充色 `accent` 與文字色 `accentText` 兩檔，主按鈕前景自動選白字或深墨；修正淺色主題三級字、離線字、資料色與語義色，以及深色主題離線字。22 個主題狀態全部通過 WCAG AA（正文 4.5:1 / 圖形 3:1）。
+- **新增 3 套主題**：冰川（淺色鎖定，湖藍強調）、陶土（淺色鎖定，赭紅強調）、曜黑（深色鎖定，純黑 OLED + 暖金強調），主題包由 7 套增至 10 套。
+- **UI 檢查流程**：設計語言規範新增第 13 章，今後 UI / 配色改動必須先檢索 `ui-ux-pro-max` 並通過 `tools/ui_theme_audit.py` 對比度門禁。
 
 
 ## 功能詳解
