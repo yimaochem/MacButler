@@ -8,7 +8,7 @@
 
 시스템 모니터링 · 성능 및 팬 · AlienFX 조명 · 드라이버 업데이트 · 휴대폰 연결
 
-![version](https://img.shields.io/badge/version-2.3.391-green)
+![version](https://img.shields.io/badge/version-2.3.392-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 최신 버전 2.3.391 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.391/MacButler-2.3.391.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.391) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 최신 버전 2.3.392 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.392/MacButler-2.3.392.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.392) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,10 +63,10 @@ Mac管家(MacButler)는 Hackintosh와 정품 Mac(Intel / Apple Silicon)을 위�
 
 > **데이터 기준**: GPU 사용률 / VRAM / 인코딩·디코딩은 해당 드라이버 채널과 시스템 IOAccelerator 통계에 의존합니다. 채널을 사용할 수 없으면 "사용 불가 / 읽기 없음"과 이유를 표시하며 가짜 수치를 보여주지 않습니다.
 
-## 버전 2.3.391 업데이트
+## 버전 2.3.392 업데이트
 
-- **Intel Mac CPU 전력**: 정품 Intel Mac에서 AppleSMC `PCPT`(sp87)를 CPU 패키지 전력으로 읽도록 추가해 root나 추가 드라이버 없이 표시합니다. MacBook Pro 15-inch 2016 등에서 “채널 없음”이 더 이상 표시되지 않습니다.
-- **값 검증**: `0 < 전력 < 500 W`만 허용해 0이나 비정상 값은 가짜 수치로 표시하지 않으며, 성능 페이지 전력 채널에 “SMC 직접 읽기” 상태를 추가했습니다.
+- **Intel Mac AMD GPU 사용률**: Radeon Pro 460 등 드라이버가 VRAM/텍스처 카운터만 노출하고 사용률 키가 없는 경우, 같은 가속기 노드의 IOReport `Overall GPU Busy` / `Overall GPU total time`을 읽어 개요 페이지가 계속 “샘플링 중”으로 남지 않게 했습니다.
+- **문구 및 대체 표시**: SMC 온도가 있는데 “온도 미보고”로 표시하지 않으며, 15초가 지나도 사용률이 없으면 “사용 불가”로 표시합니다.
 
 ## 기능 상세
 

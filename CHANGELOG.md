@@ -1,3 +1,10 @@
+## 2.3.392（2026-12-23）
+
+- **白苹果 AMD 显卡占用率（MacBookPro13,3 / Radeon Pro 460 等）**：部分原生 AMD 驱动的 `PerformanceStatistics` 只有显存/纹理计数、没有利用率键，原逻辑一直返回 nil，概览页停在「采样中…」。新增 `IOReportGPUUsage`，按选中加速器节点 `DriverID` 订阅 `Internal Statistics` 的 `Overall GPU Busy` / `Overall GPU total time` 计数器，用增量算整卡占用率；仅当驱动未提供利用率时回退，不影响 NVIDIA / Intel 原有口径。
+- 概览显卡文案：已有 SMC 温度时不再误写「驱动未上报温度 / 功耗」；启动 15 秒后仍无利用率则显示「不可用」，不再无限「采样中…」。
+- 新增 `GPUUtilization.ioReportPercent` 及单测（0%、25%、100%、total=0、越界、负值）。
+- App 2.3.392 / build 540；kext 5.9.10；release-gate、完整单测、通用二进制与 DMG 打包通过。
+
 ## 2.3.391（2026-12-23）
 
 - **白苹果 CPU 功耗（MacBook Pro 15-inch 2016 / MacBookPro13,3 等原装 Intel Mac）**：新增读取 AppleSMC `PCPT`（CPU package total，type=sp87，单位 W）作为 CPU 封装功耗来源；免 root、免 Intel Power Gadget、免 powermetrics helper。诊断包实测 `PCPT` 原始字节 `1743` → 23.2617 W，之前只接 IPG / AMD / kext RAPL / helper，导致显示「无通道」。

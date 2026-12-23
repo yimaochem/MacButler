@@ -8,7 +8,7 @@
 
 系统监控 · 性能与风扇 · AlienFX 灯效 · 驱动更新 · 手机互联
 
-![version](https://img.shields.io/badge/version-2.3.391-green)
+![version](https://img.shields.io/badge/version-2.3.392-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下载](https://github.com/yimaochem/MacButler/releases) · [Issues 反馈](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下载最新版 2.3.391**](https://github.com/yimaochem/MacButler/releases/download/v2.3.391/MacButler-2.3.391.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.391) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下载最新版 2.3.392**](https://github.com/yimaochem/MacButler/releases/download/v2.3.392/MacButler-2.3.392.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.392) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,10 +63,10 @@ Mac 管家（MacButler）是一款面向黑苹果与原装 Mac（Intel / Apple S
 
 > **数据口径**：GPU 占用率 / 显存 / 编解码依赖对应驱动通道与系统 IOAccelerator；通道不可用时界面标「不可用 / 无读数」并说明原因，不显示假数值。
 
-## 本版更新 · 2.3.391
+## 本版更新 · 2.3.392
 
-- **白苹果 CPU 功耗**：原装 Intel Mac 新增读取 AppleSMC `PCPT`（sp87）作为 CPU 封装功耗来源，免 root、免额外驱动；MacBook Pro 15-inch 2016 等机型不再显示「无通道」。
-- **数据校验**：仅接受 `0 < 功耗 < 500 W`，0 或异常值不显示假读数；性能页功耗通道补充「SMC 直读」状态。
+- **白苹果 AMD 显卡占用率**：Radeon Pro 460 等驱动只给显存/纹理计数、不给利用率字段的机型，改为读取同一加速器节点的 IOReport `Overall GPU Busy` / `Overall GPU total time`，概览页不再一直显示「采样中…」。
+- **文案与兜底**：已有 SMC 温度时不再误写「未上报温度」；启动 15 秒仍无利用率时显示「不可用」，不再无限等待。
 
 ## 功能详解
 

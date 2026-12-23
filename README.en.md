@@ -8,7 +8,7 @@
 
 System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Connection
 
-![version](https://img.shields.io/badge/version-2.3.391-green)
+![version](https://img.shields.io/badge/version-2.3.392-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ Download 2.3.391**](https://github.com/yimaochem/MacButler/releases/download/v2.3.391/MacButler-2.3.391.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.391) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ Download 2.3.392**](https://github.com/yimaochem/MacButler/releases/download/v2.3.392/MacButler-2.3.392.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.392) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,10 +63,10 @@ Readings come from real hardware channels wherever the machine supports them: fa
 
 > **Data note**: GPU utilization / VRAM / encode-decode metrics depend on the corresponding driver channel and system IOAccelerator statistics. When unavailable, the UI marks "Unavailable / No reading" with the reason instead of showing invented numbers.
 
-## What's new in 2.3.391
+## What's new in 2.3.392
 
-- **Intel Mac CPU power**: genuine Intel Macs now read AppleSMC `PCPT` (sp87) as CPU package power, with no root or extra drivers; MacBook Pro 15-inch 2016 and similar models no longer show "no channel".
-- **Validation**: only `0 < watts < 500` is accepted, so 0 or abnormal values are not shown as fake readings; the CPU channel status now reports "SMC direct".
+- **AMD GPU utilization on Intel Macs**: for GPUs whose driver exposes only VRAM/texture counters (e.g. Radeon Pro 460) and no utilization key, read `Overall GPU Busy` / `Overall GPU total time` from the same accelerator node via IOReport, so the overview no longer stays on "sampling".
+- **Clearer fallback**: when SMC temperature exists, the card no longer claims temperature is missing; after 15 seconds without utilization it shows "unavailable" instead of waiting forever.
 
 ## Feature guide
 
