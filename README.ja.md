@@ -8,7 +8,7 @@
 
 システム監視 · パフォーマンスとファン · AlienFX ライティング · ドライバー更新 · スマートフォン連携
 
-![version](https://img.shields.io/badge/version-2.3.384-green)
+![version](https://img.shields.io/badge/version-2.3.385-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 最新版 2.3.384 をダウンロード**](https://github.com/yimaochem/MacButler/releases/download/v2.3.384/MacButler-2.3.384.dmg) · [更新情報](https://github.com/yimaochem/MacButler/releases/tag/v2.3.384) · [変更履歴](CHANGELOG.md) · [QQ グループからダウンロード](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 最新版 2.3.385 をダウンロード**](https://github.com/yimaochem/MacButler/releases/download/v2.3.385/MacButler-2.3.385.dmg) · [更新情報](https://github.com/yimaochem/MacButler/releases/tag/v2.3.385) · [変更履歴](CHANGELOG.md) · [QQ グループからダウンロード](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -57,12 +57,11 @@ Mac管家（MacButler）は、Hackintosh と純正 Mac（Intel / Apple Silicon�
 
 > **データ方針**：GPU 使用率 / VRAM / エンコード・デコードは対応するドライバーチャネルと IOAccelerator の統計に依存します。利用不可の場合は「利用不可 / 読み取りなし」と理由を表示し、偽の数値は表示しません。
 
-## バージョン 2.3.384 の更新内容
+## バージョン 2.3.385 の更新内容
 
-- **NO CLAUDE 専有ライセンス 1.0** を追加：クローズドソース・全権利保留。コピー、模倣、リパッケージ、転売を禁止し、Anthropic / Claude へのアクセス、学習、評価の許可を明確に否認。GitHub Releases、公式 QQ グループなどの公式チャネルで未改変 DMG を配布可能と明記。
-- 設定の「アプリについて」に完全な著作権表示と「NO CLAUDE 専有ライセンス 1.0」「公式リポジトリ」へのリンクを追加。
-- 自動更新の安全性を強化：HTTPS と公式 GitHub Release アセットのみ許可。SHA-256 を必須化し、API にダイジェストがない場合は `SHA256.txt` を取得。DMG を開く前にコード署名、bundle ID、公式証明書フィンガープリント、バージョンを検証し、失敗時は削除して開きません。
-- GitHub に繁体字中国語・日本語・韓国語の紹介を追加し、言語切替リンクを設置。
+- **自動更新ダウンロードの修正**：GitHub に接続できても更新パッケージが 0% で止まる問題を修正。HEAD 探査を 8 秒上限の Range 探査に変更し、Range を無視して 200 を返すサーバーでも単一ストリームで保存可能にしました。実測で利用可能な `cdn.gh-proxy.com` ミラーを追加し、SHA-256 と公式コード署名の検証は引き続き必須です。
+- **ダウンロード後の自動インストール**：ダウンロードと署名検証後に新しいバージョンをステージングし、App を置換・再検証して自動再起動します。失敗時は旧版へ自動ロールバックし、新版は起動確認レシートを書き込みます。
+- **「アプリについて」の整理**：アプリ内の「NO CLAUDE 専有ライセンス 1.0」リンクを非表示にし、著作権表示と公式リポジトリのみ残しました。ライセンス全文はリポジトリとインストールパッケージに保持します。
 
 ## インストールと初回起動
 

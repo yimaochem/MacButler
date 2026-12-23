@@ -8,7 +8,7 @@
 
 System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Connection
 
-![version](https://img.shields.io/badge/version-2.3.384-green)
+![version](https://img.shields.io/badge/version-2.3.385-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ Download 2.3.384**](https://github.com/yimaochem/MacButler/releases/download/v2.3.384/MacButler-2.3.384.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.384) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ Download 2.3.385**](https://github.com/yimaochem/MacButler/releases/download/v2.3.385/MacButler-2.3.385.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.385) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,12 +63,11 @@ It is more than a UI shell: fans, sensors, keyboard backlights, battery and GPU 
 
 > **Data note**: GPU utilization / VRAM / encode-decode metrics depend on the corresponding driver channel and system IOAccelerator statistics. When unavailable, the UI marks "Unavailable / No reading" with the reason instead of showing invented numbers.
 
-## What's new in 2.3.384
+## What's new in 2.3.385
 
-- **Copyright & license**: added the NO CLAUDE proprietary license 1.0 (closed source, all rights reserved; no copying, cloning, repackaging, resale, or access/training/evaluation rights for Anthropic / Claude); GitHub Releases, the official QQ group and other official channels are explicitly allowed to distribute the unmodified DMG.
-- **About card identity**: the Settings → About card now shows the full copyright line plus "NO CLAUDE Proprietary License 1.0" and "Official repository" links.
-- **Hardened self-update**: downloads require HTTPS and the official GitHub Release asset; SHA-256 is mandatory and falls back to `SHA256.txt` when the API digest is missing; before opening a DMG, the app verifies code signature, bundle ID, official certificate fingerprint and version, deleting and rejecting anything that fails.
-- **Multilingual README**: added Traditional Chinese, Japanese and Korean introductions with language navigation.
+- **Self-update download fix**: fixed updates stuck at 0% on networks that reach GitHub but not its release CDN; HEAD probing is replaced by an 8-second Range probe, single-stream downloads accept HTTP 200 when a server ignores Range, and the verified `cdn.gh-proxy.com` mirror was added. SHA-256 and official code-signature verification remain mandatory.
+- **Automatic install after download**: after download and signature verification the app stages the new build, replaces itself, re-verifies and relaunches automatically; failures roll back to the old version. The new build writes a launch-confirmation receipt.
+- **Cleaner About card**: the "NO CLAUDE Proprietary License 1.0" entry is no longer displayed in the app; copyright and the official repository link remain, and the full license stays in the repository and installation package.
 
 ## Feature guide
 

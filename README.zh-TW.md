@@ -8,7 +8,7 @@
 
 系統監控 · 效能與風扇 · AlienFX 燈效 · 驅動程式更新 · 手機互聯
 
-![version](https://img.shields.io/badge/version-2.3.384-green)
+![version](https://img.shields.io/badge/version-2.3.385-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下載](https://github.com/yimaochem/MacButler/releases) · [Issues 回饋](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下載最新版 2.3.384**](https://github.com/yimaochem/MacButler/releases/download/v2.3.384/MacButler-2.3.384.dmg) · [更新說明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.384) · [更新日誌](CHANGELOG.md) · [QQ 群內下載](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下載最新版 2.3.385**](https://github.com/yimaochem/MacButler/releases/download/v2.3.385/MacButler-2.3.385.dmg) · [更新說明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.385) · [更新日誌](CHANGELOG.md) · [QQ 群內下載](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -57,12 +57,11 @@ Mac管家（MacButler）是一款面向黑蘋果、原裝 Mac（Intel / Apple Si
 
 > **資料口徑**：GPU 使用率 / 顯存 / 編解碼依賴對應驅動通道與 IOAccelerator 統計；不可用時標示「不可用 / 無讀數」並說明原因，不顯示假數值。
 
-## 本版更新 · 2.3.384
+## 本版更新 · 2.3.385
 
-- 新增 **NO CLAUDE 專有許可 1.0**：閉源專有、保留所有權利，禁止抄襲、換皮、重新打包與轉售；明確不授予 Anthropic / Claude 任何存取、訓練或評測許可；明確 GitHub Releases、官方 QQ 群等官方管道可分發原版 DMG。
-- 設定頁「關於本應用」新增完整版權行與「NO CLAUDE 專有許可 1.0」「官方倉庫」入口。
-- 自更新安全升級：僅接受 HTTPS 與官方 GitHub Release 資產；強制校驗 SHA-256（API 缺少摘要時讀取 `SHA256.txt`）；開啟 DMG 前校驗程式碼簽章、bundle ID、官方憑證指紋與版本號，失敗即刪除並拒絕開啟。
-- GitHub 新增繁體中文、日本語、한국어 介紹與語言切換入口。
+- **自更新下載修復**：修復「可存取 GitHub 但更新包卡 0%」；HEAD 探測改為 8 秒上限的 Range 探測，單流下載支援伺服器忽略 Range 回傳 200，內建鏡像新增實測可用的 `cdn.gh-proxy.com`，仍強制校驗 SHA-256 與官方簽章。
+- **下載後自動安裝**：下載並驗簽通過後自動暫存新版、替換 App、二次驗簽並重啟；失敗自動回滾舊版。新版啟動後寫入版本確認回執。
+- **關於頁精簡**：App 內不再顯示「NO CLAUDE 專有許可 1.0」入口，僅保留版權行與官方倉庫；許可全文繼續保留在倉庫與安裝包內。
 
 ## 安裝與首次使用
 

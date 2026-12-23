@@ -8,7 +8,7 @@
 
 시스템 모니터링 · 성능 및 팬 · AlienFX 조명 · 드라이버 업데이트 · 휴대폰 연결
 
-![version](https://img.shields.io/badge/version-2.3.384-green)
+![version](https://img.shields.io/badge/version-2.3.385-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 최신 버전 2.3.384 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.384/MacButler-2.3.384.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.384) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 최신 버전 2.3.385 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.385/MacButler-2.3.385.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.385) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -57,12 +57,11 @@ Mac管家(MacButler)는 Hackintosh와 정품 Mac(Intel / Apple Silicon)을 위�
 
 > **데이터 기준**: GPU 사용률 / VRAM / 인코딩·디코딩은 해당 드라이버 채널과 IOAccelerator 통계에 의존합니다. 사용할 수 없으면 "사용 불가 / 읽기 없음"과 이유를 표시하며 가짜 수치를 보여주지 않습니다.
 
-## 버전 2.3.384 업데이트
+## 버전 2.3.385 업데이트
 
-- **NO CLAUDE 전용 라이선스 1.0** 추가: 클로즈드 소스·모든 권리 보유. 복제, 모방, 리패키징, 재판매를 금지하고 Anthropic / Claude에 대한 접근·학습·평가 권한을 명시적으로 부정. GitHub Releases, 공식 QQ 그룹 등 공식 채널에서 변조되지 않은 DMG 배포 가능을 명시.
-- 설정의 "앱 정보"에 전체 저작권 표시와 "NO CLAUDE 전용 라이선스 1.0", "공식 저장소" 링크 추가.
-- 자동 업데이트 보안 강화: HTTPS 및 공식 GitHub Release 자산만 허용. SHA-256 필수 검증(API에 다이제스트가 없으면 `SHA256.txt` 조회). DMG를 열기 전에 코드 서명, bundle ID, 공식 인증서 지문, 버전을 검증하며 실패 시 삭제하고 열지 않습니다.
-- GitHub에 번체 중국어·일본어·한국어 소개 및 언어 전환 링크 추가.
+- **자동 업데이트 다운로드 수정**: GitHub에 접속되지만 업데이트 패키지가 0%에서 멈추는 문제를 수정. HEAD 탐색을 8초 상한의 Range 탐색으로 변경하고, Range를 무시하고 200을 반환하는 서버에서도 단일 스트림 저장을 지원하며, 실측으로 확인된 `cdn.gh-proxy.com` 미러를 추가했습니다. SHA-256과 공식 코드 서명 검증은 계속 필수입니다.
+- **다운로드 후 자동 설치**: 다운로드와 서명 검증이 끝나면 새 버전을 스테이징하고 App을 교체·재검증한 뒤 자동으로 재시작합니다. 실패 시 이전 버전으로 자동 롤백하며, 새 버전은 시작 확인 영수증을 기록합니다.
+- **앱 정보 정리**: 앱 내 "NO CLAUDE 전용 라이선스 1.0" 링크를 숨기고 저작권 표시와 공식 저장소만 유지했습니다. 라이선스 전문은 저장소와 설치 패키지에 계속 포함됩니다.
 
 ## 설치 및 첫 실행
 
