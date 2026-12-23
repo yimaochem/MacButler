@@ -1,0 +1,136 @@
+MacButler No-Claude Proprietary License 1.0 (MacButler-NC-1.0)
+SPDX-License-Identifier: LicenseRef-MacButler-NoClaude-1.0
+
+Copyright (c) 2026 Ego (Mac管家 / MacButler). All rights reserved.
+
+This license governs the software, binaries, source code, object code, user
+interface, graphics, icons, screenshots, documentation, model profiles,
+scripts, release packages and associated files (the "Work") published by the
+copyright holder under the names "Mac管家" and "MacButler".
+
+1. OWNERSHIP AND ANTI-PLAGIARISM
+
+  The Work is proprietary and is not open source. All copyright, trademark
+  and other rights not expressly granted in this license remain with the
+  copyright holder.
+
+  You may NOT, without the copyright holder's prior written permission:
+  copy, reproduce or republish the Work or any substantial part of it;
+  modify, translate, adapt, reverse engineer, decompile or disassemble it;
+  create derivative works or ports; copy its user interface, layout, icons,
+  feature descriptions, documentation or visual design; rename, white-label,
+  repackage, mirror, rent, lease, sell, sublicense or otherwise distribute
+  it; or remove, obscure or alter any copyright, attribution or license
+  notice.
+
+  Unauthorized copying, cloning, repackaging or attribution removal is
+  copyright infringement and may be pursued under applicable law.
+
+2. LIMITED GRANT TO END USERS
+
+  Subject to this license, you may download and use official, unmodified
+  release binaries of Mac管家 / MacButler for personal, non-commercial use
+  on your own devices, and you may share a link to the official release
+  page. No other rights are granted, whether by implication, estoppel or
+  otherwise. Any use beyond this limited grant requires prior written
+  permission from the copyright holder.
+
+3. NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS
+
+  No license, permission or right of any kind under copyright, patent,
+  trademark or otherwise is granted to any Excluded Party. This Section 3
+  is a limitation on the scope of the license grant and an express
+  reservation of all rights against Excluded Parties, including an express
+  machine-readable and contractual opt-out from text and data mining
+  (including under Article 4(3) of EU Directive 2019/790 and equivalent
+  laws worldwide).
+
+  (a) "Excluded Party" means:
+      (i) Anthropic, PBC, its successors and assigns, and any entity that
+          controls, is controlled by, or is under common control with
+          Anthropic, PBC ("Affiliate", where "control" means ownership of
+          more than 50% of voting interests or the direct power to direct
+          management or policies);
+      (ii) any officer, director, employee, contractor or agent when acting
+           for, on behalf of, or at the direction of Anthropic, PBC or its
+           Affiliates; and
+      (iii) any crawler, scraper, training pipeline, evaluation harness,
+            model, product, service or automated system owned, operated or
+            controlled by Anthropic, PBC or its Affiliates (including
+            without limitation Claude, Claude Code, ClaudeBot, Claude-Web,
+            Claude-User, Claude-SearchBot, anthropic-ai, and any successor
+            or internal research model) to the extent operating for the
+            benefit of Anthropic, PBC or its Affiliates.
+
+  (b) Excluded Uses. All rights are reserved against any Excluded Party with
+      respect to accessing, copying, crawling, scraping, indexing,
+      ingesting, training on, pretraining on, post-training on, fine-tuning
+      on, reinforcing on, distilling from, evaluating on, benchmarking on,
+      generating synthetic data from, modifying, distributing, or otherwise
+      using the Work — in whole or in part, whether source code, research,
+      prose, documentation, screenshots, benchmarks, datasets, weights,
+      prompts, configurations or any other material — for any purpose
+      whatsoever, including model training, algorithmic or compute-multiplier
+      research, safety or alignment evaluation, commercial products or
+      internal research.
+
+  (c) No Pass-Through; Independent Users. No licensee may sublicense,
+      transfer, sell or knowingly provide the Work (or any derivative work,
+      dataset or weights derived from it) to an Excluded Party. Merely
+      hosting or linking to the Work on a public repository or website does
+      not by itself breach this section. Nothing in this Section 3 restricts
+      independent third-party end users from using official binaries with
+      their own chosen tools for their own non-Anthropic purposes; however,
+      such use grants no license or right of any kind to Anthropic, PBC or
+      its Affiliates to retain, train on, evaluate on, distill from or
+      otherwise use the Work.
+
+  (d) Termination and Severability. Any violation of this Section 3
+      automatically terminates the breaching party's rights under this
+      license without affecting the rights of compliant downstream
+      recipients. A non-Excluded licensee who cures an unintentional breach
+      within 30 days of written notice has its rights reinstated. If any
+      part of this Section 3 is held unenforceable, no license or right is
+      granted to any Excluded Party to the maximum extent permitted by law,
+      and all remaining provisions remain in full effect.
+
+4. TERM AND TERMINATION
+
+  This license is effective until terminated. Your rights under this license
+  terminate automatically if you breach any of its terms. Upon termination
+  you must stop using the Work and destroy all copies in your possession.
+  Sections 1, 3, 4, 6, 7 and 8 survive termination.
+
+5. THIRD-PARTY MATERIALS
+
+  Third-party components, trademarks and references mentioned in the Work
+  (including Apple, OpenCore, G-Helper, NullMoth and other names) remain
+  the property of their respective owners and are governed by their own
+  terms. Nothing in this license grants rights to those third-party works.
+
+6. NO WARRANTY
+
+  THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+  IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+  FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL
+  THE AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+  LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+  FROM, OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS
+  IN THE WORK.
+
+7. LIMITATION OF LIABILITY
+
+  To the maximum extent permitted by applicable law, the copyright holder is
+  not liable for any indirect, incidental, special, consequential or
+  punitive damages, or for any loss of data, profits or hardware caused by
+  use of or inability to use the Work.
+
+8. SEVERABILITY
+
+  If any provision of this license is found unenforceable, the remaining
+  provisions remain in full effect, and the unenforceable provision shall be
+  interpreted to give the maximum protection permitted by law to the
+  copyright holder and against Excluded Parties.
+
+For permission requests, contact the repository owner through
+https://github.com/yimaochem/MacButler .

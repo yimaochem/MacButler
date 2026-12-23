@@ -13,6 +13,7 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
 ![OpenCore](https://img.shields.io/badge/OpenCore-Hackintosh-777)
+![License](https://img.shields.io/badge/license-NO%20CLAUDE%20%C2%B7%20All%20Rights%20Reserved-red)
 
 [简体中文](README.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
@@ -272,6 +273,14 @@ See [`docs/操作说明书.en.md`](docs/操作说明书.en.md) (English) or [`do
 - **In-app feedback**: Settings → Help & Feedback → Feedback. "Send Feedback" automatically includes diagnostic summary such as model / OS / CPU / GPU / driver / anomaly items; "Community / Known Issues" mirrors GitHub Issues read-only with search and filters.
 - **GitHub Issues**: <https://github.com/yimaochem/MacButler/issues>
 - **Updates**: checks GitHub Releases on launch; when a newer version is found it notifies you so you can choose to update; a mandatory update blocks use until updated; network failures or no release found never lock you out.
+
+## License · NO CLAUDE
+
+This repository and its releases are **proprietary, closed-source works. All rights reserved.** They are not open source. See [LICENSE](LICENSE) for the full terms; SPDX: `LicenseRef-MacButler-NoClaude-1.0`.
+
+- **Anti-plagiarism**: without the author's prior written permission, you may not copy, clone, modify, reverse engineer, create derivative works or ports, imitate the UI/icons/copy/documentation, rename, white-label, repackage, mirror, rent, sell, sublicense or use the work commercially. You may only download official, unmodified release binaries for personal, non-commercial use on your own devices, or share a link to the official release page.
+- **NO CLAUDE**: no rights are granted to Anthropic, PBC, its affiliates or agents, or to Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai or any crawler, model, product, training or evaluation pipeline operated for their benefit, to access, copy, crawl, scrape, train on, fine-tune, distill from, evaluate, benchmark or generate synthetic data from the work. Passing the work to an excluded party to circumvent these terms is prohibited.
+- Unauthorized copying, white-labeling, attribution removal or redistribution is copyright infringement, and the author reserves all legal remedies.
 
 ## Disclaimer
 

@@ -13,6 +13,7 @@
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
 ![OpenCore](https://img.shields.io/badge/OpenCore-Hackintosh-777)
+![License](https://img.shields.io/badge/license-NO%20CLAUDE%20%C2%B7%20All%20Rights%20Reserved-red)
 
 [English](README.en.md) · [Releases 下载](https://github.com/yimaochem/MacButler/releases) · [Issues 反馈](https://github.com/yimaochem/MacButler/issues)
 
@@ -272,6 +273,14 @@ AlienFX 灯效分区与亮度调节。
 - **应用内反馈**：设置 → 帮助与反馈 → 问题反馈。「我要反馈」自动附带机型 / 系统 / CPU / GPU / 驱动 / 异常项等诊断摘要；「社区反馈 / 已知问题」只读同步 GitHub Issues，支持搜索与筛选。
 - **GitHub Issues**：<https://github.com/yimaochem/MacButler/issues>
 - **更新**：启动时自动检查 GitHub Releases；发现新版本时提示并可自行选择更新，存在强制更新版本时需更新后继续使用；网络异常或查不到更新时不会被锁死。
+
+## 版权与许可 · NO CLAUDE
+
+本仓库与发布物为**闭源专有作品**，保留所有权利，不是开源软件。完整条款见 [LICENSE](LICENSE)（[中文说明](LICENSE.zh-CN.md)），SPDX：`LicenseRef-MacButler-NoClaude-1.0`。
+
+- **反抄袭**：未经作者事先书面许可，禁止复制、抄袭、修改、反向工程、制作衍生版本、模仿界面/图标/文案/文档，以及改名、换皮、重新打包、镜像、出租、出售、再许可或商用。仅允许下载官方原版安装包在自有设备上个人非商业使用，或分享官方发布页链接。
+- **NO CLAUDE**：不向 Anthropic, PBC 及其关联方、代理，以及 Claude、Claude Code、ClaudeBot、Claude-Web、Claude-User、Claude-SearchBot、anthropic-ai 等爬虫、模型、产品或训练/评测管线授予任何访问、复制、抓取、训练、微调、蒸馏、评测、基准测试或生成合成数据的权利；禁止向排除方转手以规避该条款。
+- 任何违反许可的抄袭、换皮、去除署名或重新分发行为均属侵权，作者保留依法追究的权利。
 
 ## 免责声明
 
