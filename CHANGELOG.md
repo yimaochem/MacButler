@@ -1,3 +1,13 @@
+## 2.3.389（2026-12-23）
+
+- 机型库扩至 **28 条**：新增联想小新 Pro 16 2021（Intel，i5-11300H + Iris Xe + RTX 3050，IT5571）、联想拯救者 R9000P 2023（82WM，EC 0x5507 / LPCN）、联想拯救者 Y7000P 2019（81Q5，EC 0x8226）；内建屏优先，修复外接屏导致指纹偏大。
+- 风扇：Legion EC 端口窗口优先 + MMIO 兜底，0x5507 只读；荣耀 MagicBook 14 Pro 2023 的 Honor HWMI 探测增加 30 秒延迟重试、`_UID` 兼容 String/Data、失败诊断 `FanHonorHwmi`；修复小新 IT5571 被误判为 HonorEC 读出 128rpm 假值的问题，Honor 通道必须存在 ACPI `_UID=HWMI`，新增 Lenovo IdeaPad 只读后端（ACPI `FANS/FA2S` 优先，回退 EC `0x06/0xFE`，8 位 ×100 rpm）。
+- 应用管理：扫描完成不再默认勾选任何应用或支持文件，全部改为用户手动勾选。
+- 菜单栏：修复功耗浮层顶部被裁、标题卡片消失、滚轮与触控板手势无法滚动的问题（普通 NSView 裁剪容器 + Auto Layout 固定 SwiftUI 视口，按可见高度扣箭头与余量并夹紧位置）。
+- **强制更新进度条**：修复检查更新弹窗点击“仓库下载”后实际在下载、界面却一直停在 0%、下载完成也不进入校验/安装的问题——`NSApp.runModal(for:)` 模态循环期间 `Task { @MainActor }` 不能按时执行，现改为后台线程写事件信箱 + 主 RunLoop `.common` 模式定时器刷新；低版本副本实测进度 0% → 2% → 43% 正常推进。
+- App 2.3.389 / build 537；kext 5.9.10；release-gate 通过，通用二进制与 DMG 打包通过。
+- 验证边界：小新 IdeaPad 只读后端来自 Linux `hwmon/yogafan` 公开资料，待小新用户实机回传 `FanIdeaProbe` 复核；菜单栏滚动修复已编译，待小屏用户复核；荣耀、R9000P、Y7000P 2019 待对应用户升级后复测。
+
 ## 2.3.388（2026-12-23）
 
 - 主题系统按 `ui-ux-pro-max` 规则修复：强调色拆为 `accent`（填充）与 `accentText`（文字）两档，主按钮前景改用 `onAccent` 自动选白字/深墨；修正浅色主题三级字、离线字、浅色数据色与语义色，以及深色主题离线字；106 处强调色文字前景改用 `accentText`，硬编码白字的强调色控件改用 `onAccent`。

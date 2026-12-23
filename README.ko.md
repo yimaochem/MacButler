@@ -8,7 +8,7 @@
 
 시스템 모니터링 · 성능 및 팬 · AlienFX 조명 · 드라이버 업데이트 · 휴대폰 연결
 
-![version](https://img.shields.io/badge/version-2.3.388-green)
+![version](https://img.shields.io/badge/version-2.3.389-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 최신 버전 2.3.388 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.388/MacButler-2.3.388.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.388) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 최신 버전 2.3.389 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.389/MacButler-2.3.389.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.389) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,11 +63,13 @@ Mac管家(MacButler)는 Hackintosh와 정품 Mac(Intel / Apple Silicon)을 위�
 
 > **데이터 기준**: GPU 사용률 / VRAM / 인코딩·디코딩은 해당 드라이버 채널과 시스템 IOAccelerator 통계에 의존합니다. 채널을 사용할 수 없으면 "사용 불가 / 읽기 없음"과 이유를 표시하며 가짜 수치를 보여주지 않습니다.
 
-## 버전 2.3.388 업데이트
+## 버전 2.3.389 업데이트
 
-- **테마 대비 수정**: `ui-ux-pro-max` 규칙에 따라 강조색을 채움용 `accent`와 텍스트용 `accentText` 두 단계로 분리하고, 주요 버튼 전경은 흰색 또는 짙은 색을 자동 선택합니다. 라이트 테마의 3차 텍스트·오프라인 텍스트·데이터 색·시맨틱 색과 다크 테마의 오프라인 텍스트를 수정했습니다. 22개 테마 상태 모두 WCAG AA 통과(본문 4.5:1 / 그래픽 3:1).
-- **테마 3종 추가**: Glacier(라이트 고정, 레이크 블루), Terracotta(라이트 고정, 황토 적색), Obsidian(다크 고정, 순수 블랙 OLED + 웜 골드). 테마 팩이 7종에서 10종으로 늘어났습니다.
-- **UI 점검 절차**: 디자인 언어 규격에 13장을 추가하여 UI / 색상 변경 시 `ui-ux-pro-max` 검색과 `tools/ui_theme_audit.py` 대비 검사를 통과해야 합니다.
+- **신규 기종 프로필(총 28개)**: Lenovo XiaoXin Pro 16 2021(Intel, IT5571), Lenovo Legion R9000P 2023(EC 0x5507 / LPCN), Y7000P 2019(EC 0x8226) 추가. 내장 디스플레이를 우선해 지문을 수집합니다.
+- **팬 수정**: HONOR MagicBook 14 Pro 2023 HWMI 감지에 30초 지연 재시도와 진단 속성 추가. XiaoXin IT5571이 HonorEC로 오인되어 128rpm 거짓값을 읽던 문제를 수정하고 Lenovo IdeaPad 읽기 전용 백엔드 추가(ACPI `FANS/FA2S` 우선, EC `0x06/0xFE` 대체, 8비트 ×100 rpm). Legion EC는 포트 윈도우 우선 + MMIO 대체, 0x5507은 읽기 전용.
+- **앱 관리**: 스캔 완료 후 앱이나 지원 파일을 자동 선택하지 않으며 모든 항목을 수동으로 체크해야 합니다.
+- **메뉴 막대 패널**: 작은 화면에서 상단 잘림, 헤더 카드 사라짐, 휠/트랙패드 스크롤 불가 문제를 수정했습니다.
+- **강제 업데이트**: 업데이트 대화상자에서 “저장소 다운로드”를 눌러 실제로는 다운로드 중인데 0%에 멈춰 있던 문제를 수정해 진행률이 정상 표시됩니다.
 
 
 ## 기능 상세

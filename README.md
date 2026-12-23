@@ -8,7 +8,7 @@
 
 系统监控 · 性能与风扇 · AlienFX 灯效 · 驱动更新 · 手机互联
 
-![version](https://img.shields.io/badge/version-2.3.388-green)
+![version](https://img.shields.io/badge/version-2.3.389-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下载](https://github.com/yimaochem/MacButler/releases) · [Issues 反馈](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下载最新版 2.3.388**](https://github.com/yimaochem/MacButler/releases/download/v2.3.388/MacButler-2.3.388.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.388) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下载最新版 2.3.389**](https://github.com/yimaochem/MacButler/releases/download/v2.3.389/MacButler-2.3.389.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.389) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,11 +63,13 @@ Mac 管家（MacButler）是一款面向黑苹果与原装 Mac（Intel / Apple S
 
 > **数据口径**：GPU 占用率 / 显存 / 编解码依赖对应驱动通道与系统 IOAccelerator；通道不可用时界面标「不可用 / 无读数」并说明原因，不显示假数值。
 
-## 本版更新 · 2.3.388
+## 本版更新 · 2.3.389
 
-- **主题包对比度修复**：按 `ui-ux-pro-max` 规则把强调色拆为填充色 `accent` 与文字色 `accentText` 两档，主按钮前景自动选白字或深墨；修正浅色主题三级字、离线字、数据色与语义色，以及深色主题离线字。22 个主题状态全部通过 WCAG AA（正文 4.5:1 / 图形 3:1）。
-- **新增 3 套主题**：冰川（浅色锁定，湖蓝强调）、陶土（浅色锁定，赭红强调）、曜黑（深色锁定，纯黑 OLED + 暖金强调），主题包由 7 套增至 10 套。
-- **UI 检查流程**：设计语言规范新增第 13 章，今后 UI / 配色改动必须先检索 `ui-ux-pro-max` 并通过 `tools/ui_theme_audit.py` 对比度门禁。
+- **新机型适配（机型库 28 条）**：新增联想小新 Pro 16 2021（Intel，IT5571）、联想拯救者 R9000P 2023（EC 0x5507 / LPCN）、联想拯救者 Y7000P 2019（EC 0x8226）；内建屏优先，修复外接屏导致指纹错误。
+- **风扇修复**：荣耀 MagicBook 14 Pro 2023 的 Honor HWMI 探测增加 30 秒延迟重试与诊断属性；修复小新 IT5571 被 HonorEC 误判读出 128rpm 假值，新增 Lenovo IdeaPad 只读后端（ACPI `FANS/FA2S` 优先，回退 EC `0x06/0xFE`，8 位 ×100 rpm）；Legion EC 端口窗口优先 + MMIO 兜底，0x5507 只读。
+- **应用管理**：扫描完成不再默认勾选任何应用或支持文件，卸载项全部由用户手动勾选。
+- **菜单栏浮层**：修复小屏顶部被裁、标题卡片消失、滚轮与触控板无法滚动的问题。
+- **强制更新**：修复检查更新弹窗点击“仓库下载”后实际在下载、进度条却一直停在 0% 的问题，下载进度现可正常刷新。
 
 
 ## 功能详解
