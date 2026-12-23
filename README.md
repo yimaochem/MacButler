@@ -8,7 +8,7 @@
 
 系统监控 · 性能与风扇 · AlienFX 灯效 · 驱动更新 · 手机互联
 
-![version](https://img.shields.io/badge/version-2.3.385-green)
+![version](https://img.shields.io/badge/version-2.3.386-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下载](https://github.com/yimaochem/MacButler/releases) · [Issues 反馈](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下载最新版 2.3.385**](https://github.com/yimaochem/MacButler/releases/download/v2.3.385/MacButler-2.3.385.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.385) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下载最新版 2.3.386**](https://github.com/yimaochem/MacButler/releases/download/v2.3.386/MacButler-2.3.386.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.386) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,11 +63,11 @@ Mac 管家（MacButler）是一款面向黑苹果、原装 Mac（Intel / Apple S
 
 > **数据口径**：GPU 占用率 / 显存 / 编解码依赖对应驱动通道与系统 IOAccelerator；通道不可用时界面标「不可用 / 无读数」并说明原因，不显示假数值。
 
-## 本版更新 · 2.3.385
+## 本版更新 · 2.3.386
 
-- **自更新下载修复**：修复「能访问 GitHub 但更新包卡 0%」；HEAD 探测改为 8 秒上限的 Range 探测，单流下载支持服务器忽略 Range 返回 200，内置镜像新增实测可用的 `cdn.gh-proxy.com`，仍强制校验 SHA-256 与官方签名。
-- **下载后自动安装**：下载并验签通过后自动暂存新版、替换 App、二次验签并重启；失败自动回滚旧版。新版启动后写入版本确认回执。
-- **关于页精简**：不再在 App 内展示「NO CLAUDE 专有许可 1.0」入口，仅保留版权行与官方仓库；许可全文继续保留在仓库与安装包内。
+- **固定转速与自定义曲线修复**：快捷按钮补齐静音 / 冷静 / 均衡 / 性能 / 全速五档并按本机范围钳制；点击「固定转速」「自定义曲线」只切编辑页，点「应用」才写入；曲线支持拖拽节点、点空白插入、坐标浮标与节点计数。
+- **逐风扇手动与回读校验**：真实双路 PWM 的 EC 机型新增逐风扇手动卡，写入后逐路回读比对，通道被镜像或拒绝会判失败并交还固件；NCT 多通道保留原逐路控制。
+- **全机型适配审计**：逐一核对 Dell / Alienware EC、NCT6686D/6687D/6791D、Uniwill、MSI、Legion、ASUS、HONOR、ThinkPad、Dell SMM、标准 AppleSMC（白苹果 / T5810）与只读 EC；非 PWM 后端不显示逐风扇 PWM 卡，Uniwill 下限对齐 25%。
 
 ## 功能详解
 

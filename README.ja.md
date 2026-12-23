@@ -8,7 +8,7 @@
 
 システム監視 · パフォーマンスとファン · AlienFX ライティング · ドライバー更新 · スマートフォン連携
 
-![version](https://img.shields.io/badge/version-2.3.385-green)
+![version](https://img.shields.io/badge/version-2.3.386-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 最新版 2.3.385 をダウンロード**](https://github.com/yimaochem/MacButler/releases/download/v2.3.385/MacButler-2.3.385.dmg) · [更新情報](https://github.com/yimaochem/MacButler/releases/tag/v2.3.385) · [変更履歴](CHANGELOG.md) · [QQ グループからダウンロード](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 最新版 2.3.386 をダウンロード**](https://github.com/yimaochem/MacButler/releases/download/v2.3.386/MacButler-2.3.386.dmg) · [更新情報](https://github.com/yimaochem/MacButler/releases/tag/v2.3.386) · [変更履歴](CHANGELOG.md) · [QQ グループからダウンロード](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -57,11 +57,11 @@ Mac管家（MacButler）は、Hackintosh と純正 Mac（Intel / Apple Silicon�
 
 > **データ方針**：GPU 使用率 / VRAM / エンコード・デコードは対応するドライバーチャネルと IOAccelerator の統計に依存します。利用不可の場合は「利用不可 / 読み取りなし」と理由を表示し、偽の数値は表示しません。
 
-## バージョン 2.3.385 の更新内容
+## バージョン 2.3.386 の更新内容
 
-- **自動更新ダウンロードの修正**：GitHub に接続できても更新パッケージが 0% で止まる問題を修正。HEAD 探査を 8 秒上限の Range 探査に変更し、Range を無視して 200 を返すサーバーでも単一ストリームで保存可能にしました。実測で利用可能な `cdn.gh-proxy.com` ミラーを追加し、SHA-256 と公式コード署名の検証は引き続き必須です。
-- **ダウンロード後の自動インストール**：ダウンロードと署名検証後に新しいバージョンをステージングし、App を置換・再検証して自動再起動します。失敗時は旧版へ自動ロールバックし、新版は起動確認レシートを書き込みます。
-- **「アプリについて」の整理**：アプリ内の「NO CLAUDE 専有ライセンス 1.0」リンクを非表示にし、著作権表示と公式リポジトリのみ残しました。ライセンス全文はリポジトリとインストールパッケージに保持します。
+- **固定回転数とカスタムカーブの修正**：クイックボタンを静音 / 冷静 / 均衡 / パフォーマンス / フルスピードの 5 段に揃え、本機の範囲にクランプ。固定回転数・カスタムカーブを選んでも編集画面を開くだけで、適用を押すまで書き込みません。カーブはノードのドラッグ、空白クリックでの追加、座標バッジとノード数表示に対応しました。
+- **ファン個別手動と読み戻し検証**：実際に 2 系統の PWM を持つ EC 機種にファン個別手動カードを追加。書き込み後に各系統を読み戻して比較し、ミラーリングや拒否があれば失敗としてファームウェアに制御を返します。NCT マルチチャネルは従来の個別カードを維持します。
+- **全機種対応の監査**：Dell / Alienware EC、NCT6686D/6687D/6791D、Uniwill、MSI、Legion、ASUS、HONOR、ThinkPad、Dell SMM、標準 AppleSMC（白 Mac / T5810）、読み取り専用 EC を確認。非 PWM バックエンドではファン個別 PWM カードを表示せず、Uniwill の下限を 25% に合わせました。
 
 ## インストールと初回起動
 
