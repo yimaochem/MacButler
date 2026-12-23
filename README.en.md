@@ -23,9 +23,9 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 ---
 
-MacButler is a native macOS system management and hardware control toolkit for Hackintosh, genuine Intel Macs and Apple Silicon. Fourteen focused pages cover **real-time monitoring, performance modes and fan control, AlienFX lighting, driver updates, one-click diagnosis, EFI backup and phone mirroring** — in one SwiftUI app with a customizable sidebar.
+MacButler is a native macOS system management and hardware control toolkit for Hackintosh and genuine Macs (Intel / Apple Silicon). Fourteen focused pages bring **real-time monitoring, performance modes and fan control, AlienFX lighting, driver updates, one-click diagnosis, EFI backup and phone mirroring** into one SwiftUI app with a customizable sidebar.
 
-It is more than a UI shell: fans, sensors, keyboard backlights, battery and GPU telemetry are read through real hardware channels wherever possible. What began as hands-on tuning on Alienware laptops now spans **24 model profiles** (Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, genuine Macs and desktops). Capabilities differ by machine — supported readings are shown as-is, and anything unavailable is labelled "Unavailable / Not applicable" with the reason instead of invented values. Reports with a one-click diagnostic bundle are welcome to extend coverage.
+Readings come from real hardware channels wherever the machine supports them: fans, sensors, keyboard backlight, battery and GPU telemetry. What began as hands-on tuning on Alienware laptops now covers **24 model profiles** (Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, genuine Macs and desktops). Capabilities differ by model — supported readings are shown as-is, and unavailable items are labelled "Unavailable / Not applicable" with the reason instead of invented values. One-click diagnostic bundles from other models are welcome to extend coverage.
 
 **14** feature pages · **24** model profiles · **x86_64 + arm64** universal binary · full unit test suite passing
 
@@ -58,7 +58,7 @@ It is more than a UI shell: fans, sensors, keyboard backlights, battery and GPU 
 <tr><td width="170"><b>Genuine Intel Mac</b></td><td width="200">General features + native SMC fans</td><td width="490">CPU / memory / disk / battery / load / network monitoring and Phone Connection are available; native SMC Macs expose five modes and per-fan manual control (<code>FS!</code> / <code>F*Tg</code>); more real-hardware reports are welcome.</td></tr>
 <tr><td width="170"><b>Apple Silicon</b></td><td width="200">General features</td><td width="490">CPU / memory / disk / battery / load / network monitoring and Phone Connection are available; CPU frequency is not shown.</td></tr>
 <tr><td width="170"><b>Alienware series</b></td><td width="200">General + exclusive</td><td width="490">General features are available, plus AlienFX lighting, EC fan curves, discrete-GPU private telemetry and driver updates; baseline model: Alienware m15 R6 (i7-11800H + RTX 30 series).</td></tr>
-<tr><td width="170"><b>Other models</b></td><td width="200">Progressive adaptation</td><td width="490">Fan channels are auto-detected (native AppleSMC / NCT6686D / NCT6791D / ThinkPad EC / Dell SMM / Dell-Alienware EC / Lenovo Legion EC / Honor EC / Honor HWMI / ASUS WMI); adapted models expose five modes or per-fan manual control, while unknown models stay in safe read-only mode and never show invented values.</td></tr>
+<tr><td width="170"><b>Other models</b></td><td width="200">Progressive adaptation</td><td width="490">Fan channels are auto-detected (native AppleSMC / NCT6686D / NCT6791D / ThinkPad EC / Dell SMM / Dell-Alienware EC / Lenovo Legion EC / Honor EC / ASUS WMI); adapted models expose five modes or per-fan manual control, while unknown models stay in safe read-only mode and never show invented values.</td></tr>
 </table>
 
 > **Data note**: GPU utilization / VRAM / encode-decode metrics depend on the corresponding driver channel and system IOAccelerator statistics. When unavailable, the UI marks "Unavailable / No reading" with the reason instead of showing invented numbers.
@@ -260,7 +260,7 @@ Version info, launch at login, sampling and alert thresholds, help & feedback.
 3. If Gatekeeper blocks the first launch: right-click the app → Open → Open again. The package is developer self-signed and not notarized.
 4. Some features (manual fan levels, network changes, driver updates, mounting EFI, etc.) request administrator authorization on first use, restricted to the corresponding commands; mouse key bindings require Accessibility permission.
 
-See [`docs/操作说明书.en.md`](docs/操作说明书.en.md) (English) or [`docs/操作说明书.md`](docs/操作说明书.md) (Chinese) for the full guide.
+See [`docs/manuals/操作说明书.en.md`](docs/manuals/操作说明书.en.md) (English) or [`docs/manuals/操作说明书.md`](docs/manuals/操作说明书.md) (Chinese) for the full guide. Full documentation index: [docs/INDEX.md](docs/INDEX.md).
 
 ## Permissions & privacy
 
@@ -272,6 +272,7 @@ See [`docs/操作说明书.en.md`](docs/操作说明书.en.md) (English) or [`do
 
 - **In-app feedback**: Settings → Help & Feedback → Feedback. "Send Feedback" automatically includes diagnostic summary such as model / OS / CPU / GPU / driver / anomaly items; "Community / Known Issues" mirrors GitHub Issues read-only with search and filters.
 - **GitHub Issues**: <https://github.com/yimaochem/MacButler/issues>
+- **QQ group**: <https://qm.qq.com/q/ruk08zQTZg>
 - **Updates**: checks GitHub Releases on launch; when a newer version is found it notifies you so you can choose to update; a mandatory update blocks use until updated; network failures or no release found never lock you out.
 
 ## License · NO CLAUDE
