@@ -8,7 +8,7 @@
 
 System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Connection
 
-![version](https://img.shields.io/badge/version-2.3.390-green)
+![version](https://img.shields.io/badge/version-2.3.391-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ Download 2.3.390**](https://github.com/yimaochem/MacButler/releases/download/v2.3.390/MacButler-2.3.390.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.390) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ Download 2.3.391**](https://github.com/yimaochem/MacButler/releases/download/v2.3.391/MacButler-2.3.391.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.391) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,11 +63,10 @@ Readings come from real hardware channels wherever the machine supports them: fa
 
 > **Data note**: GPU utilization / VRAM / encode-decode metrics depend on the corresponding driver channel and system IOAccelerator statistics. When unavailable, the UI marks "Unavailable / No reading" with the reason instead of showing invented numbers.
 
-## What's new in 2.3.390
+## What's new in 2.3.391
 
-- **Update progress**: fixes the update dialog staying at 0% while the DMG downloads in the background; after download it verifies, installs and relaunches automatically.
-- **Update dialog layout**: taller dialog and tighter release-notes box so the bottom "Quit" button and footer are no longer clipped during download; progress bar and percentage now match.
-- **Upgrade note**: 2.3.389 already includes the progress refresh fix; this release also fixes the dialog layout. Users on 2.3.380 / 2.3.388 must install this build manually before later updates use the fixed dialog.
+- **Intel Mac CPU power**: genuine Intel Macs now read AppleSMC `PCPT` (sp87) as CPU package power, with no root or extra drivers; MacBook Pro 15-inch 2016 and similar models no longer show "no channel".
+- **Validation**: only `0 < watts < 500` is accepted, so 0 or abnormal values are not shown as fake readings; the CPU channel status now reports "SMC direct".
 
 ## Feature guide
 

@@ -8,7 +8,7 @@
 
 系統監控 · 效能與風扇 · AlienFX 燈效 · 驅動程式更新 · 手機互聯
 
-![version](https://img.shields.io/badge/version-2.3.390-green)
+![version](https://img.shields.io/badge/version-2.3.391-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下載](https://github.com/yimaochem/MacButler/releases) · [Issues 回饋](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下載最新版 2.3.390**](https://github.com/yimaochem/MacButler/releases/download/v2.3.390/MacButler-2.3.390.dmg) · [更新說明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.390) · [更新日誌](CHANGELOG.md) · [QQ 群內下載](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下載最新版 2.3.391**](https://github.com/yimaochem/MacButler/releases/download/v2.3.391/MacButler-2.3.391.dmg) · [更新說明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.391) · [更新日誌](CHANGELOG.md) · [QQ 群內下載](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,11 +63,10 @@ Mac管家（MacButler）是一款面向黑蘋果與原裝 Mac（Intel / Apple Si
 
 > **資料口徑**：GPU 使用率 / 顯示記憶體 / 編解碼依賴對應驅動通道與系統 IOAccelerator；通道不可用時介面標示「不可用 / 無讀數」並說明原因，不顯示假數值。
 
-## 本版更新 · 2.3.390
+## 本版更新 · 2.3.391
 
-- **強制更新進度條**：修復檢查更新彈窗點擊「倉庫下載」後實際在下載、進度條一直停在 0% 的問題；下載完成後自動校驗、安裝並重啟。
-- **更新彈窗佈局**：提高彈窗高度並收緊更新說明區，下載狀態下「退出應用 / 繼續使用前需完成更新」不再被裁切；進度條與百分比顯示一致。
-- **升級提示**：2.3.389 已含進度刷新修復，本版補齊彈窗佈局修復；2.3.380 / 2.3.388 等舊版本需手動安裝本版，後續檢查更新才會使用修復後的更新彈窗。
+- **白蘋果 CPU 功耗**：原裝 Intel Mac 新增讀取 AppleSMC `PCPT`（sp87）作為 CPU 封裝功耗來源，免 root、免額外驅動；MacBook Pro 15-inch 2016 等機型不再顯示「無通道」。
+- **資料校驗**：僅接受 `0 < 功耗 < 500 W`，0 或異常值不顯示假讀數；效能頁功耗通道補充「SMC 直讀」狀態。
 
 ## 功能詳解
 

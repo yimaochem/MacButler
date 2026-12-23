@@ -1,3 +1,10 @@
+## 2.3.391（2026-12-23）
+
+- **白苹果 CPU 功耗（MacBook Pro 15-inch 2016 / MacBookPro13,3 等原装 Intel Mac）**：新增读取 AppleSMC `PCPT`（CPU package total，type=sp87，单位 W）作为 CPU 封装功耗来源；免 root、免 Intel Power Gadget、免 powermetrics helper。诊断包实测 `PCPT` 原始字节 `1743` → 23.2617 W，之前只接 IPG / AMD / kext RAPL / helper，导致显示「无通道」。
+- 功耗值校验：仅接受 `0 < 功耗 < 500 W`，0 或异常值不显示假读数；诊断与指标来源标记为「SMC PCPT」，性能页功耗通道状态补充「SMC 直读」。
+- 新增 `App/Tests/SMCPowerRulesTests.swift`（6 项）并接入 `App/Tests/run_tests.sh`。
+- App 2.3.391 / build 539；kext 5.9.10；release-gate、完整单测、通用二进制与 DMG 打包通过。
+
 ## 2.3.390（2026-12-23）
 
 - **强制更新进度条**：修复检查更新弹窗点击“仓库下载”后实际在下载、界面停在 0%、下载完成不进入校验/安装的问题（模态窗口期间 `Task { @MainActor }` 不按时执行，改为事件信箱 + 主 RunLoop `.common` 定时器刷新）。低版本副本实测进度正常推进并完成校验、安装、自动重启。

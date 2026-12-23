@@ -8,7 +8,7 @@
 
 システム監視 · パフォーマンスとファン · AlienFX ライティング · ドライバー更新 · スマートフォン連携
 
-![version](https://img.shields.io/badge/version-2.3.390-green)
+![version](https://img.shields.io/badge/version-2.3.391-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 最新版 2.3.390 をダウンロード**](https://github.com/yimaochem/MacButler/releases/download/v2.3.390/MacButler-2.3.390.dmg) · [更新情報](https://github.com/yimaochem/MacButler/releases/tag/v2.3.390) · [変更履歴](CHANGELOG.md) · [QQ グループからダウンロード](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 最新版 2.3.391 をダウンロード**](https://github.com/yimaochem/MacButler/releases/download/v2.3.391/MacButler-2.3.391.dmg) · [更新情報](https://github.com/yimaochem/MacButler/releases/tag/v2.3.391) · [変更履歴](CHANGELOG.md) · [QQ グループからダウンロード](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,11 +63,10 @@ Mac管家（MacButler）は、Hackintosh と純正 Mac（Intel / Apple Silicon�
 
 > **データ方針**：GPU 使用率 / VRAM / エンコード・デコードは対応するドライバーチャネルとシステム IOAccelerator の統計に依存します。利用不可の場合は「利用不可 / 読み取りなし」と理由を表示し、偽の数値は表示しません。
 
-## バージョン 2.3.390 の更新内容
+## バージョン 2.3.391 の更新内容
 
-- **強制アップデート進捗**：更新ダイアログで「倉庫からダウンロード」を押すと実際にはダウンロード中でも 0% のままになる問題を修正。ダウンロード後は自動で検証・インストール・再起動します。
-- **更新ダイアログのレイアウト**：ダイアログの高さを増やし更新説明欄を調整。ダウンロード中でも下部の「終了」ボタンと注記が切れずに表示されます。進捗バーとパーセント表示も一致します。
-- **アップグレード注意**：2.3.389 に進捗更新の修正は含まれています。本バージョンでダイアログのレイアウト修正を追加。2.3.380 / 2.3.388 などの旧バージョンは本バージョンを手動インストールした後、次回以降の更新で修正済みダイアログが使われます。
+- **Intel Mac の CPU 電力**：純正 Intel Mac で AppleSMC `PCPT`（sp87）を CPU パッケージ電力として読み取るようにし、root や追加ドライバー不要で表示。MacBook Pro 15-inch 2016 などで「チャネルなし」が出なくなります。
+- **値の検証**：`0 < 電力 < 500 W` のみ採用し、0 や異常値は偽の値として表示しません。性能ページの電力チャネルに「SMC 直読み」状態を追加。
 
 ## 機能ガイド
 
