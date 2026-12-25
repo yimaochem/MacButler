@@ -8,7 +8,7 @@
 
 System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Connection
 
-![version](https://img.shields.io/badge/version-2.3.392-green)
+![version](https://img.shields.io/badge/version-2.3.405-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,17 +17,17 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ Download 2.3.392**](https://github.com/yimaochem/MacButler/releases/download/v2.3.392/MacButler-2.3.392.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.392) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ Download 2.3.405**](https://github.com/yimaochem/MacButler/releases/download/v2.3.405/MacButler-2.3.405.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.405) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
 ---
 
-MacButler is a native macOS system management and hardware control toolkit for Hackintosh and genuine Macs (Intel / Apple Silicon). Fourteen focused pages bring **real-time monitoring, performance modes and fan control, AlienFX lighting, driver updates, one-click diagnosis, EFI backup and phone mirroring** into one SwiftUI app with a customizable sidebar.
+MacButler is a native macOS system management and hardware control toolkit for Hackintosh and genuine Macs (Intel / Apple Silicon). Fifteen focused pages bring **real-time monitoring, performance modes and fan control, AlienFX lighting, driver updates, one-click diagnosis, EFI backup and phone mirroring** into one SwiftUI app with a customizable sidebar.
 
-Readings come from real hardware channels wherever the machine supports them: fans, sensors, keyboard backlight, battery and GPU telemetry. What began as hands-on tuning on Alienware laptops now covers **25 model profiles** (Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, genuine Macs and desktops). Capabilities differ by model — supported readings are shown as-is, and unavailable items are labelled "Unavailable / Not applicable" with the reason instead of invented values. One-click diagnostic bundles from other models are welcome to extend coverage.
+Readings come from real hardware channels wherever the machine supports them: fans, sensors, keyboard backlight, battery and GPU telemetry. What began as hands-on tuning on Alienware laptops now covers **33 model profiles** (Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, genuine Macs and desktops). Capabilities differ by model — supported readings are shown as-is, and unavailable items are labelled "Unavailable / Not applicable" with the reason instead of invented values. One-click diagnostic bundles from other models are welcome to extend coverage.
 
-**14** feature pages · **25** model profiles · **x86_64 + arm64** universal binary · full unit test suite passing
+**15** feature pages · **33** model profiles · **x86_64 + arm64** universal binary · full unit test suite passing
 
 > **Install tip**: if Gatekeeper blocks the first launch, right-click `Mac管家.app` → Open. The build is developer self-signed and not notarized. Full steps are in "Installation & first run" below.
 
@@ -35,17 +35,17 @@ Readings come from real hardware channels wherever the machine supports them: fa
 
 | System Overview | Performance Modes | Lighting Control |
 |:---:|:---:|:---:|
-| ![System Overview](docs/images/overview.png) | ![Performance Modes](docs/images/performance.png) | ![Lighting Control](docs/images/lighting.png) |
+| ![System Overview](docs/images/overview.gif) | ![Performance Modes](docs/images/performance.gif) | ![Lighting Control](docs/images/lighting.gif) |
 | Whole-machine status at a glance | Five thermal modes with smart auto | AlienFX zone lighting and mouse settings |
 
-> The sidebar is grouped into **Monitor / Tune / Maintain / System**, with 14 pages in total; any page you do not need can be hidden with one click after unlocking the sidebar from the top-right lock button. All screenshots are captured from MacButler 2.3.364 on real hardware in the Black-Blue theme (1180×812), with no post-processing.
+> The sidebar is grouped into **Monitor / Tune / Maintain / System**, with 15 pages in total; any page you do not need can be hidden with one click after unlocking the sidebar from the top-right lock button. The three previews above are 6-second looping recordings of MacButler 2.3.405 on real hardware (1180×812): System Overview, Performance Modes, and Lighting Control cycling through Laptop → Keyboard → Mouse. Other feature images are 2.3.364 screenshots (Black-Blue theme, 1180×812). None are retouched.
 
 ## Feature overview
 
 <table>
 <tr><th width="100">Group</th><th width="200">Feature</th><th width="560">What it does</th></tr>
 <tr><td width="100"><b>Monitor</b></td><td width="200"><b>System Overview</b><br><b>Real-time Monitor</b><br><b>One-click Diagnosis</b></td><td width="560">One-screen view of the model, CPU / GPU, fans, battery, disk and sampling-chain status.<br>15-minute temperature curves, live network throughput and process ranking; sampling stops after leaving the page.<br>Read-only check of system, tuning and driver channels, with reasons when a channel is unavailable.</td></tr>
-<tr><td width="100"><b>Tune</b></td><td width="200"><b>Performance Modes</b><br><b>Lighting Control</b><br><b>Control Panel</b><br><b>Network Repair</b></td><td width="560">Five thermal modes, smart automatic shifting, and manual / max fan control.<br>AlienFX zones for laptop, keyboard and mouse, brightness, mouse bindings and DPI.<br>Configure the menu-bar item, displayed metrics, ordering and live preview.<br>Cloudflare bandwidth test, read-only network diagnosis and item-by-item reversible fixes.</td></tr>
+<tr><td width="100"><b>Tune</b></td><td width="200"><b>Performance Modes</b><br><b>Lighting Control</b><br><b>Control Panel</b><br><b>Privacy Protection</b><br><b>Network Repair</b></td><td width="560">Five thermal modes, smart automatic shifting, and manual / max fan control.<br>AlienFX zones for laptop, keyboard and mouse, brightness, mouse bindings and DPI.<br>Configure the menu-bar item, displayed metrics, ordering and live preview.<br>Cloudflare bandwidth test, read-only network diagnosis and item-by-item reversible fixes.<br>Privacy Protection placeholder page (in development), placed between Control Panel and Network Repair.</td></tr>
 <tr><td width="100"><b>Maintain</b></td><td width="200"><b>Cleanup</b><br><b>App Management</b><br><b>Driver Updates</b><br><b>Backup Center</b></td><td width="560">Scan system / browser / developer caches and logs, and release file cache.<br>Browse apps by size, reveal or uninstall them, and check available updates.<br>Check and update NullMoth / WhateverXe, and inspect AMD drivers plus NootedRed / NootRX state.<br>Read-only OC-ESP EFI backup, plus folder / APFS container imaging.</td></tr>
 <tr><td width="100"><b>System</b></td><td width="200"><b>Phone Connection</b><br><b>Advanced Features</b><br><b>Settings</b></td><td width="560">Wired or wireless mirroring and control, desktop mode, screenshots and clipboard.<br>Display, boot, performance and input fixes with current state and rollback guidance.<br>Launch at login, sampling interval, alert thresholds, sidebar customization and diagnostics export.</td></tr>
 </table>
@@ -63,10 +63,12 @@ Readings come from real hardware channels wherever the machine supports them: fa
 
 > **Data note**: GPU utilization / VRAM / encode-decode metrics depend on the corresponding driver channel and system IOAccelerator statistics. When unavailable, the UI marks "Unavailable / No reading" with the reason instead of showing invented numbers.
 
-## What's new in 2.3.392
+## What's new in 2.3.405
 
-- **AMD GPU utilization on Intel Macs**: for GPUs whose driver exposes only VRAM/texture counters (e.g. Radeon Pro 460) and no utilization key, read `Overall GPU Busy` / `Overall GPU total time` from the same accelerator node via IOReport, so the overview no longer stays on "sampling".
-- **Clearer fallback**: when SMC temperature exists, the card no longer claims temperature is missing; after 15 seconds without utilization it shows "unavailable" instead of waiting forever.
+- **Control Panel**: the menu-bar master switch and the displayable metrics now share one card; all 23 metrics (including PCIe link at the bottom) are visible and no longer clipped.
+- **Network Repair**: the speed test now has latency 8 s / download 12 s / upload 12 s / overall 35 s timeouts and failure fallbacks, so it never stays stuck; diagnosis results use a 2×2 grid and the page fills the window and scrolls as content expands.
+- **Cleanup**: the left column holds memory, top memory apps and disk space, aligned top and bottom with the cleanable-items column on the right; top apps grew from 3 to 6, and the action bar sits at the bottom.
+- **Consistent layout and details**: unified outer margins, block/column gaps and card padding across the three pages; GPU temperature is colour-banded (<50 °C green, 50–<80 °C blue, ≥80 °C red); a Privacy Protection placeholder entry sits in the sidebar; diagnostics bundles include a redacted clean EFI (`EFI/BOOT` + `EFI/OC`, config redacted).
 
 ## Feature guide
 
@@ -74,13 +76,13 @@ Readings come from real hardware channels wherever the machine supports them: fa
 
 #### System Overview
 
-![System Overview](docs/images/overview.png)
+![System Overview](docs/images/overview.gif)
 
 A one-screen summary of the machine's live state and capability limits.
 
 - **Top model strip**: machine name, CPU, memory, macOS version, integrated / discrete GPU.
 - **CPU**: temperature, load, frequency, power, with recent curves, min / max and thermal-pressure status.
-- **GPU**: utilization, temperature, core / memory clocks, VRAM and power.
+- **GPU**: utilization, temperature (green below 50 °C, blue 50–<80 °C, red ≥80 °C), core / memory clocks, VRAM and power.
 - **Fans / Battery / Disk**: live CPU and GPU fan speeds; charge, power source, health and cycle count; disk used / total and free space.
 - **System load**: 16-thread kernel counter bars, load average and memory usage.
 - The bottom-left corner shows SMC connection and available capabilities (e.g. "AppleSMC connected · 36/36 capabilities available"); the top status pill reports the whole sampling chain (OK / starting / partially interrupted / unavailable).
@@ -109,13 +111,13 @@ A read-only probe of whether each data channel works and why not.
 - **Performance tuning checks**: CPU load / thermal pressure, memory monitoring & cache release, battery health, fan reading, fan curve / manual speed, performance modes, Alienware RGB lighting control, etc.
 - **Hardware & drivers**: model / board id, CPU and thread count, memory, OS, GPUs, loaded kernel extensions, SMC key count, refresh rate, current user.
 - "Not applicable" means this machine has no matching hardware or uses a native system path (e.g. AMD GPUs do not install NullMoth, no Intel iGPU means no WhateverXe, non-Alienware machines do not enable EC fan control); these items are not treated as abnormal and are not counted as pending work.
-- For troubleshooting, click "Export diagnostics" in Settings → Help & Feedback to manually export a redacted bundle; the app no longer shows an anomaly card automatically at launch. This page only reports state and never changes configuration.
+- For troubleshooting, click "Export diagnostics" in Settings → Help & Feedback to manually export a redacted bundle (including a redacted clean EFI: `EFI/BOOT` + `EFI/OC`); the app no longer shows an anomaly card automatically at launch. This page only reports state and never changes configuration.
 
 ### Tune
 
 #### Performance Modes
 
-![Performance Modes](docs/images/performance.png)
+![Performance Modes](docs/images/performance.gif)
 
 Thermal profiles, fan speed control and the automatic mapping table.
 
@@ -127,7 +129,7 @@ Thermal profiles, fan speed control and the automatic mapping table.
 
 #### Lighting Control
 
-![Lighting Control](docs/images/lighting.png)
+![Lighting Control](docs/images/lighting.gif)
 
 AlienFX lighting zones and brightness.
 
@@ -148,13 +150,19 @@ Menu-bar icon style and which metrics are displayed.
 - **Ordering & preview**: drag to reorder in the title-bar preview; style previews live (animated icon / icon + value, etc.).
 - Metrics without driver support are listed under "Unconnected sampling channels" with reasons, never with placeholder values.
 
+#### Privacy Protection
+
+Privacy Protection is under development. Stay tuned.
+
+- The entry sits in the sidebar's Tune group, between Control Panel and Network Repair. It is currently a placeholder page and reads or modifies no data.
+
 #### Network Repair
 
 ![Network Repair](docs/images/network.png)
 
 Bandwidth test plus network diagnosis and item-by-item reversible fixes.
 
-- **Bandwidth test**: Cloudflare node, 25 MB download / 8 MB upload cap, about 10 seconds per run; reports download / upload Mbps and latency.
+- **Bandwidth test**: Cloudflare node, 25 MB download / 8 MB upload cap, typically 10–20 seconds per run, with latency / download / upload / overall timeouts and failure fallbacks so it cannot hang; reports download / upload Mbps and latency.
 - **Read-only diagnosis**: gateway reachability, internet reachability, DNS resolution and current DNS settings, without changing any configuration.
 - **Repair actions**: flush DNS cache, renew IP (DHCP), restore DNS to automatic, apply Chinese public DNS (Alibaba + Tencent), restart the Wi-Fi interface; each is confirmed individually and reversible.
 
@@ -168,7 +176,7 @@ Cache, log and memory cleanup.
 
 - **Memory card**: used / total, available / file cache / swap, pressure state; "Release file cache" and "Refresh".
 - **Auto cleanup** toggle: cleans when pressure is low or usage ≥ 70%, at least 10 minutes apart; shows last run time and space freed.
-- **Top memory apps**: the top 3 apps by memory usage.
+- **Top memory apps**: the top 6 apps by memory usage, with roomier rows.
 - **Cleanable items**: System junk (user app caches, system caches, user logs, system logs, diagnostic reports, crash reports, Trash, etc.), Browsers, Developer Tools; after scanning, safe items are checked by default and the rest need explicit confirmation. System-level cleanup asks for administrator authorization; emptying Trash is irreversible.
 
 #### App Management
