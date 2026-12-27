@@ -8,7 +8,7 @@
 
 System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Connection
 
-![version](https://img.shields.io/badge/version-2.3.405-green)
+![version](https://img.shields.io/badge/version-2.3.430-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ Download 2.3.405**](https://github.com/yimaochem/MacButler/releases/download/v2.3.405/MacButler-2.3.405.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.405) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ Download 2.3.430**](https://github.com/yimaochem/MacButler/releases/download/v2.3.430/MacButler-2.3.430.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.430) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -25,7 +25,7 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 MacButler is a native macOS system management and hardware control toolkit for Hackintosh and genuine Macs (Intel / Apple Silicon). Fifteen focused pages bring **real-time monitoring, performance modes and fan control, AlienFX lighting, driver updates, one-click diagnosis, EFI backup and phone mirroring** into one SwiftUI app with a customizable sidebar.
 
-Readings come from real hardware channels wherever the machine supports them: fans, sensors, keyboard backlight, battery and GPU telemetry. What began as hands-on tuning on Alienware laptops now covers **33 model profiles** (Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, genuine Macs and desktops). Capabilities differ by model — supported readings are shown as-is, and unavailable items are labelled "Unavailable / Not applicable" with the reason instead of invented values. One-click diagnostic bundles from other models are welcome to extend coverage.
+Readings come from real hardware channels wherever the machine supports them: fans, sensors, keyboard backlight, battery and GPU telemetry. What began as hands-on tuning on Alienware laptops now covers **37 model profiles** (Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, genuine Macs and desktops). Capabilities differ by model — supported readings are shown as-is, and unavailable items are labelled "Unavailable / Not applicable" with the reason instead of invented values. One-click diagnostic bundles from other models are welcome to extend coverage.
 
 **15** feature pages · **33** model profiles · **x86_64 + arm64** universal binary · full unit test suite passing
 
@@ -45,7 +45,7 @@ Readings come from real hardware channels wherever the machine supports them: fa
 <table>
 <tr><th width="100">Group</th><th width="200">Feature</th><th width="560">What it does</th></tr>
 <tr><td width="100"><b>Monitor</b></td><td width="200"><b>System Overview</b><br><b>Real-time Monitor</b><br><b>One-click Diagnosis</b></td><td width="560">One-screen view of the model, CPU / GPU, fans, battery, disk and sampling-chain status.<br>15-minute temperature curves, live network throughput and process ranking; sampling stops after leaving the page.<br>Read-only check of system, tuning and driver channels, with reasons when a channel is unavailable.</td></tr>
-<tr><td width="100"><b>Tune</b></td><td width="200"><b>Performance Modes</b><br><b>Lighting Control</b><br><b>Control Panel</b><br><b>Privacy Protection</b><br><b>Network Repair</b></td><td width="560">Five thermal modes, smart automatic shifting, and manual / max fan control.<br>AlienFX zones for laptop, keyboard and mouse, brightness, mouse bindings and DPI.<br>Configure the menu-bar item, displayed metrics, ordering and live preview.<br>Cloudflare bandwidth test, read-only network diagnosis and item-by-item reversible fixes.<br>Privacy Protection placeholder page (in development), placed between Control Panel and Network Repair.</td></tr>
+<tr><td width="100"><b>Tune</b></td><td width="200"><b>Performance Modes</b><br><b>Lighting Control</b><br><b>Control Panel</b><br><b>Privacy Protection</b><br><b>Network Repair</b></td><td width="560">Five thermal modes, smart automatic shifting, and manual / max fan control.<br>AlienFX zones for laptop, keyboard and mouse, brightness, mouse bindings and DPI.<br>Configure the menu-bar item, displayed metrics, ordering and live preview.<br>Cloudflare bandwidth test, read-only network diagnosis and item-by-item reversible fixes.<br>Camera / microphone / screen / automation protection switches, live status and local access history; common permission management, with records kept on this Mac only.</td></tr>
 <tr><td width="100"><b>Maintain</b></td><td width="200"><b>Cleanup</b><br><b>App Management</b><br><b>Driver Updates</b><br><b>Backup Center</b></td><td width="560">Scan system / browser / developer caches and logs, and release file cache.<br>Browse apps by size, reveal or uninstall them, and check available updates.<br>Check and update NullMoth / WhateverXe, and inspect AMD drivers plus NootedRed / NootRX state.<br>Read-only OC-ESP EFI backup, plus folder / APFS container imaging.</td></tr>
 <tr><td width="100"><b>System</b></td><td width="200"><b>Phone Connection</b><br><b>Advanced Features</b><br><b>Settings</b></td><td width="560">Wired or wireless mirroring and control, desktop mode, screenshots and clipboard.<br>Display, boot, performance and input fixes with current state and rollback guidance.<br>Launch at login, sampling interval, alert thresholds, sidebar customization and diagnostics export.</td></tr>
 </table>
@@ -63,12 +63,14 @@ Readings come from real hardware channels wherever the machine supports them: fa
 
 > **Data note**: GPU utilization / VRAM / encode-decode metrics depend on the corresponding driver channel and system IOAccelerator statistics. When unavailable, the UI marks "Unavailable / No reading" with the reason instead of showing invented numbers.
 
-## What's new in 2.3.405
+## What's new in 2.3.430
 
-- **Control Panel**: the menu-bar master switch and the displayable metrics now share one card; all 23 metrics (including PCIe link at the bottom) are visible and no longer clipped.
-- **Network Repair**: the speed test now has latency 8 s / download 12 s / upload 12 s / overall 35 s timeouts and failure fallbacks, so it never stays stuck; diagnosis results use a 2×2 grid and the page fills the window and scrolls as content expands.
-- **Cleanup**: the left column holds memory, top memory apps and disk space, aligned top and bottom with the cleanable-items column on the right; top apps grew from 3 to 6, and the action bar sits at the bottom.
-- **Consistent layout and details**: unified outer margins, block/column gaps and card padding across the three pages; GPU temperature is colour-banded (<50 °C green, 50–<80 °C blue, ≥80 °C red); a Privacy Protection placeholder entry sits in the sidebar; diagnostics bundles include a redacted clean EFI (`EFI/BOOT` + `EFI/OC`, config redacted).
+- **Privacy Protection**: camera, microphone, screen and automation protection switches with live status and local access history; common permission management with preview / grant / revoke actions (automatic backup before writes, records kept on this Mac only).
+- **App Store**: a new App Store tab in App Management featuring daily open-source macOS picks from GitHub, with one-click access to the latest release or the project page.
+- **Fresh look**: new installs default to the light "Morning" theme, changeable in the palette; window controls, saved sidebar state and spacing are more consistent; Settings is reorganised with the disclaimer condensed into a summary entry.
+- **First-run setup**: a step-by-step guide for file access and required components on first launch, skipped automatically for existing users.
+- **Maintenance & backup**: Backup Center adds "Clean EFI" to remove temporary and leftover files from the boot partition while protecting core boot files; removing the app also removes its bundled sensor driver.
+- **Drivers & updates**: resumable update downloads with live progress and automatic install after verification; automatic detection of the installed NVIDIA driver branch and a unified sensor driver update entry; model profiles expanded to 37, with improved fan reading, thermal compatibility and GPU lighting support for more laptops and desktops.
 
 ## Feature guide
 
@@ -152,9 +154,9 @@ Menu-bar icon style and which metrics are displayed.
 
 #### Privacy Protection
 
-Privacy Protection is under development. Stay tuned.
-
-- The entry sits in the sidebar's Tune group, between Control Panel and Network Repair. It is currently a placeholder page and reads or modifies no data.
+- Four protection switches for camera, microphone, screen and automation, with live status and local access history (stored on this Mac only, kept for 7 days).
+- Common permission actions: one-click grant, user / system permission database switch, target app selection (drag in a .app), permission service filtering, and preview / grant / revoke / refresh; writes are backed up automatically and system database writes require administrator authorisation.
+- Access records and operation logs stay on this Mac and are never uploaded.
 
 #### Network Repair
 

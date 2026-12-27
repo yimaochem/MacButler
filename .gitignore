@@ -7,8 +7,8 @@ kext/**/build-merged/
 *.dSYM/
 *.dylib.tmp
 
-# 交付包：二进制大件，用 交付/*/SHA256.txt 管理，不入库
-交付/**/*.dmg
+# 发布物：二进制大件，由本地 发布/ 区管理，不入库
+发布/**/*.dmg
 
 # 系统垃圾
 .DS_Store
