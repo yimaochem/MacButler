@@ -8,7 +8,7 @@
 
 系统监控 · 性能与风扇 · AlienFX 灯效 · 驱动更新 · 手机互联
 
-![version](https://img.shields.io/badge/version-2.3.438-green)
+![version](https://img.shields.io/badge/version-2.3.439-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下载](https://github.com/yimaochem/MacButler/releases) · [Issues 反馈](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下载最新版 2.3.438**](https://github.com/yimaochem/MacButler/releases/download/v2.3.438/MacButler-2.3.438.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.438) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下载最新版 2.3.439**](https://github.com/yimaochem/MacButler/releases/download/v2.3.439/MacButler-2.3.439.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.439) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,14 +63,10 @@ Mac 管家（MacButler）是一款面向黑苹果与原装 Mac（Intel / Apple S
 
 > **数据口径**：GPU 占用率 / 显存 / 编解码依赖对应驱动通道与系统 IOAccelerator；通道不可用时界面标「不可用 / 无读数」并说明原因，不显示假数值。
 
-## 本版更新 · 2.3.438（汇总 2.3.432 ～ 2.3.438）
+## 本版更新 · 2.3.439
 
-- **风扇与传感器适配**：新增 ITE IT8688E 传感器芯片支持（6 路转速读取 + 6 路 PWM 调速；仅实测转动的通道开放，写入回读校验失败自动回滚，租约到期自动恢复固件原策略）；新增「技嘉 B460 AORUS PRO AC（i5-10400 + RTX 4060 Ti）」机型档案（共 38 个机型档案）；戴尔 Precision Tower 5810 恢复风扇调速并按 4 路真实风扇显示。
-- **驱动更新修复**：修复多 EFI 分区时误选不含 OpenCore 的分区、报「找不到 EFI/OC/config.plist」的问题；挂载后校验可读可写并区分失败原因；一键诊断包新增「EFI 分区与挂载」报告。
-- **灯光控制**：MSI GE66 11UE 键盘与灯条按该机型实机协议重新适配，支持静态、关闭、四色呼吸、七色流光、彩虹波浪、流星与温度联动，并兼容同系列 SteelSeries HID 设备。
-- **高级功能**：雷电接口修复通用化（识别任意已挂载 EFI/ESP 卷名，未挂载时自动扫描候选分区）；一键脚本写入 OpenCore 配置的注释统一为纯 ASCII，修复「Comment 包含非法字符」，写入前暂存回读校验、失败自动回滚；NVMe 优化、原生键盘背光、PS/2 键鼠脚本同步修正。
-- **界面与体验**：新增「2027 新春」主题（深宫红描金侧栏与宫灯、鞭炮挂饰）；左侧导航整理为 监控 / 调节 / 维护 / 系统 四组；应用管理体积列按实际大小自适应 B / KB / MB / GB；纯图标按钮补齐无障碍标签。
-- **许可协议**：明确禁止未经书面授权将本软件或其功能、界面、协议实现移植到 Windows、Linux 等其他操作系统。
+- **在线更新提速**：修复旧版退出收尾卡住、安装助手空等约 60 秒导致「正在校验并安装新版」长时间不动的问题；挂载、暂存、验签移到后台，安装阶段缩短到数秒。
+- **驱动提醒更准确**：新版内置传感器驱动后会自动同步到 OpenCore EFI，同步完成时提醒更新为「传感器驱动更新待重启」，说明只需重启电脑即可生效，不再提示重复点「更新驱动」。
 
 ## 功能详解
 

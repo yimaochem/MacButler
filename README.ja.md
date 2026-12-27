@@ -8,7 +8,7 @@
 
 システム監視 · パフォーマンスとファン · AlienFX ライティング · ドライバー更新 · スマートフォン連携
 
-![version](https://img.shields.io/badge/version-2.3.438-green)
+![version](https://img.shields.io/badge/version-2.3.439-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 最新版 2.3.438 をダウンロード**](https://github.com/yimaochem/MacButler/releases/download/v2.3.438/MacButler-2.3.438.dmg) · [更新情報](https://github.com/yimaochem/MacButler/releases/tag/v2.3.438) · [変更履歴](CHANGELOG.md) · [QQ グループからダウンロード](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 最新版 2.3.439 をダウンロード**](https://github.com/yimaochem/MacButler/releases/download/v2.3.439/MacButler-2.3.439.dmg) · [更新情報](https://github.com/yimaochem/MacButler/releases/tag/v2.3.439) · [変更履歴](CHANGELOG.md) · [QQ グループからダウンロード](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,14 +63,10 @@ Mac管家（MacButler）は、Hackintosh と純正 Mac（Intel / Apple Silicon�
 
 > **データ方針**：GPU 使用率 / VRAM / エンコード・デコードは対応するドライバーチャネルとシステム IOAccelerator の統計に依存します。利用不可の場合は「利用不可 / 読み取りなし」と理由を表示し、偽の数値は表示しません。
 
-## バージョン 2.3.438 の更新内容（2.3.432 ～ 2.3.438 のまとめ）
+## バージョン 2.3.439 の更新内容
 
-- **ファン・センサー対応**：ITE IT8688E センサーチップに対応（6 系統の回転数読み取り + 6 系統の PWM 制御、実測で回転しているチャネルのみ有効、書き込みは読み戻し検証し失敗時は自動ロールバック、リース満了でファームウェア既定に復元）。Gigabyte B460 AORUS PRO AC（i5-10400 + RTX 4060 Ti）の機種プロファイルを追加（計 38 機種）。Dell Precision Tower 5810 のファン制御を復旧し、実在する 4 ファン表示に修正。
-- **ドライバー更新の修正**：複数 EFI パーティション環境で OpenCore を含まないパーティションを誤選択し「EFI/OC/config.plist が見つかりません」と出る問題を修正。マウント後に読み書き可否を検証し原因を明示。診断パッケージに「EFI パーティションとマウント」レポートを追加。
-- **ライティング**：MSI GE66 11UE のキーボードとライトバーを実機プロトコルに再適応（静的・オフ・4 色ブリージング・7 色フロー・レインボーウェーブ・メテオ・温度連動）、同シリーズの SteelSeries HID デバイスにも対応。
-- **高度な機能**：Thunderbolt（OpenUSB4）修復を汎用化（任意のマウント済み EFI/ESP ボリューム名を認識し、未マウント時は候補パーティションを自動スキャン）。ワンクリックスクリプトが OpenCore 設定へ書き込むコメントを純粋な ASCII に統一し「Comment に不正な文字」を修正、書き込み前に一時保存して読み戻し検証し失敗時は自動ロールバック。NVMe 最適化・純正キーボードバックライト・PS/2 スクリプトも同様に修正。
-- **UI・操作性**：「2027 新春」テーマを追加。サイドバーを 監視 / 調整 / メンテナンス / システム の 4 グループに整理。アプリ管理のサイズ列が実サイズに応じて B / KB / MB / GB を自動選択。アイコンのみのボタンにアクセシビリティラベルを追加。
-- **ライセンス**：書面による許可なく本ソフトウェアやその機能・UI・プロトコル実装を Windows、Linux など他の OS へ移植することを明示的に禁止。
+- **アプリ内アップデートの高速化**：旧版の終了処理が詰まって更新ヘルパーが約 60 秒待たされ、「検証とインストール中」のまま止まって見える問題を修正。マウント・ステージング・署名検証をバックグラウンドに移し、インストールは数秒で完了します。
+- **ドライバー通知の改善**：新しいセンサードライバーを同梱した版では OpenCore EFI へ自動同期し、同期完了後は「ドライバー更新は再起動待ち」と表示して再起動だけで有効になることを案内します。「ドライバーを更新」の再操作は不要です。
 
 ## 機能ガイド
 

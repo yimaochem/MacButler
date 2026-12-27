@@ -8,7 +8,7 @@
 
 System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Connection
 
-![version](https://img.shields.io/badge/version-2.3.438-green)
+![version](https://img.shields.io/badge/version-2.3.439-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ Download 2.3.438**](https://github.com/yimaochem/MacButler/releases/download/v2.3.438/MacButler-2.3.438.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.438) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ Download 2.3.439**](https://github.com/yimaochem/MacButler/releases/download/v2.3.439/MacButler-2.3.439.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.439) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,14 +63,10 @@ Readings come from real hardware channels wherever the machine supports them: fa
 
 > **Data note**: GPU utilization / VRAM / encode-decode metrics depend on the corresponding driver channel and system IOAccelerator statistics. When unavailable, the UI marks "Unavailable / No reading" with the reason instead of showing invented numbers.
 
-## What's new in 2.3.438 (rollup 2.3.432 – 2.3.438)
+## What's new in 2.3.439
 
-- **Fan & sensor support**: added support for the ITE IT8688E sensor chip (6 tach channels + 6 PWM channels; only channels with a verified spinning fan are enabled, writes are read back and rolled back on mismatch, and firmware defaults are restored when the lease expires). Added a Gigabyte B460 AORUS PRO AC (i5-10400 + RTX 4060 Ti) model profile (38 profiles in total). Dell Precision Tower 5810 fan control is restored and now lists its 4 real fans.
-- **Driver update fix**: fixed selecting an ESP without OpenCore among multiple EFI partitions, which caused "cannot find EFI/OC/config.plist"; mounts are now checked for read/write access with clear failure reasons; diagnostic bundles now include an "EFI partition & mount" report.
-- **Lighting**: MSI GE66 11UE keyboard and light bar re-adapted to the real device protocol — static, off, four-color breathing, seven-color flow, rainbow wave, meteor and temperature-linked effects, plus broader SteelSeries HID device support.
-- **Advanced tools**: Thunderbolt (OpenUSB4) repair is now generic (recognizes any mounted EFI/ESP volume name and scans candidate partitions when unmounted); one-click scripts now write pure-ASCII comments to the OpenCore config, fixing "Comment contains illegal characters", and stage writes with read-back verification and automatic rollback; the NVMe, native keyboard backlight and PS/2 scripts received the same fixes.
-- **UI & experience**: new "2027 New Year" theme (deep-red sidebar with lantern and firecracker ornaments); sidebar reorganized into Monitor / Tune / Maintain / System groups; app size column now picks B / KB / MB / GB per item; icon-only buttons now have accessibility labels.
-- **License**: explicitly prohibits porting the software, its features, UI or protocol implementations to Windows, Linux or other operating systems without written permission.
+- **Faster in-app update**: fixed the old version taking about 60 seconds to exit during its shutdown cleanup, which left the update helper waiting on "verifying and installing"; mounting, staging and signature checks now run off the main thread and the install phase completes in seconds.
+- **Clearer driver prompt**: when a new version bundles a newer sensor driver it is synced to the OpenCore EFI automatically; once synced, the prompt changes to "driver update pending restart" and explains that only a reboot is needed — no repeated "Update driver" step.
 
 ## Feature guide
 

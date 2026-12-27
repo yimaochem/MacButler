@@ -8,7 +8,7 @@
 
 系統監控 · 效能與風扇 · AlienFX 燈效 · 驅動程式更新 · 手機互聯
 
-![version](https://img.shields.io/badge/version-2.3.438-green)
+![version](https://img.shields.io/badge/version-2.3.439-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下載](https://github.com/yimaochem/MacButler/releases) · [Issues 回饋](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下載最新版 2.3.438**](https://github.com/yimaochem/MacButler/releases/download/v2.3.438/MacButler-2.3.438.dmg) · [更新說明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.438) · [更新日誌](CHANGELOG.md) · [QQ 群內下載](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下載最新版 2.3.439**](https://github.com/yimaochem/MacButler/releases/download/v2.3.439/MacButler-2.3.439.dmg) · [更新說明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.439) · [更新日誌](CHANGELOG.md) · [QQ 群內下載](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,14 +63,10 @@ Mac管家（MacButler）是一款面向黑蘋果與原裝 Mac（Intel / Apple Si
 
 > **資料口徑**：GPU 使用率 / 顯示記憶體 / 編解碼依賴對應驅動通道與系統 IOAccelerator；通道不可用時介面標示「不可用 / 無讀數」並說明原因，不顯示假數值。
 
-## 本版更新 · 2.3.438（彙總 2.3.432 ～ 2.3.438）
+## 本版更新 · 2.3.439
 
-- **風扇與感測器適配**：新增 ITE IT8688E 感測器晶片支援（6 路轉速讀取 + 6 路 PWM 調速；僅實測轉動的通道開放，寫入回讀校驗失敗自動回滾，租約到期自動恢復韌體原策略）；新增「技嘉 B460 AORUS PRO AC（i5-10400 + RTX 4060 Ti）」機型檔案（共 38 個機型檔案）；Dell Precision Tower 5810 恢復風扇調速並按 4 路真實風扇顯示。
-- **驅動更新修復**：修復多 EFI 分區時誤選不含 OpenCore 的分區、報「找不到 EFI/OC/config.plist」的問題；掛載後校驗可讀可寫並區分失敗原因；一鍵診斷包新增「EFI 分區與掛載」報告。
-- **燈光控制**：MSI GE66 11UE 鍵盤與燈條按該機型實機協議重新適配，支援靜態、關閉、四色呼吸、七色流光、彩虹波浪、流星與溫度聯動，並相容同系列 SteelSeries HID 裝置。
-- **進階功能**：Thunderbolt 修復通用化（識別任意已掛載 EFI/ESP 卷名，未掛載時自動掃描候選分區）；一鍵腳本寫入 OpenCore 設定的註解統一為純 ASCII，修復「Comment 包含非法字元」，寫入前暫存回讀校驗、失敗自動回滾；NVMe 最佳化、原生鍵盤背光、PS/2 鍵鼠腳本同步修正。
-- **介面與體驗**：新增「2027 新春」主題；左側導覽整理為 監控 / 調節 / 維護 / 系統 四組；應用管理體積欄按實際大小自適應 B / KB / MB / GB；純圖示按鈕補齊無障礙標籤。
-- **授權條款**：明確禁止未經書面授權將本軟體或其功能、介面、協議實作移植到 Windows、Linux 等其他作業系統。
+- **線上更新提速**：修復舊版退出收尾卡住、安裝助手空等約 60 秒導致「正在校驗並安裝新版」長時間不動的問題；掛載、暫存、驗簽移到背景，安裝階段縮短到數秒。
+- **驅動提醒更準確**：新版內建感測器驅動後會自動同步到 OpenCore EFI，同步完成時提醒更新為「感測器驅動更新待重啟」，說明只需重啟電腦即可生效，不再提示重複點「更新驅動」。
 
 ## 功能詳解
 

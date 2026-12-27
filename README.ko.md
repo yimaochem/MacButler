@@ -8,7 +8,7 @@
 
 시스템 모니터링 · 성능 및 팬 · AlienFX 조명 · 드라이버 업데이트 · 휴대폰 연결
 
-![version](https://img.shields.io/badge/version-2.3.438-green)
+![version](https://img.shields.io/badge/version-2.3.439-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 최신 버전 2.3.438 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.438/MacButler-2.3.438.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.438) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 최신 버전 2.3.439 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.439/MacButler-2.3.439.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.439) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,14 +63,10 @@ Mac管家(MacButler)는 Hackintosh와 정품 Mac(Intel / Apple Silicon)을 위�
 
 > **데이터 기준**: GPU 사용률 / VRAM / 인코딩·디코딩은 해당 드라이버 채널과 시스템 IOAccelerator 통계에 의존합니다. 채널을 사용할 수 없으면 "사용 불가 / 읽기 없음"과 이유를 표시하며 가짜 수치를 보여주지 않습니다.
 
-## 버전 2.3.438 업데이트 (2.3.432 ~ 2.3.438 통합)
+## 버전 2.3.439 업데이트
 
-- **팬·센서 지원**: ITE IT8688E 센서 칩 지원 추가(6채널 회전수 읽기 + 6채널 PWM 제어, 실제로 회전하는 채널만 활성화, 쓰기 후 되읽어 검증하고 실패 시 자동 롤백, 리스 만료 시 펌웨어 기본값 복원). Gigabyte B460 AORUS PRO AC(i5-10400 + RTX 4060 Ti) 기종 프로필 추가(총 38개 기종). Dell Precision Tower 5810 팬 제어 복구 및 실제 4개 팬 표시로 수정.
-- **드라이버 업데이트 수정**: EFI 파티션이 여러 개일 때 OpenCore가 없는 파티션을 잘못 선택해 "EFI/OC/config.plist를 찾을 수 없음" 오류가 나던 문제 수정. 마운트 후 읽기/쓰기 가능 여부를 검증하고 실패 원인을 구분해 표시. 진단 패키지에 "EFI 파티션과 마운트" 보고서 추가.
-- **조명 제어**: MSI GE66 11UE 키보드와 라이트 바를 실기 프로토콜에 맞춰 재적응(정적, 끄기, 4색 브리딩, 7색 플로우, 레인보우 웨이브, 메테오, 온도 연동), 동일 시리즈 SteelSeries HID 장치도 지원.
-- **고급 기능**: Thunderbolt(OpenUSB4) 복구 범용화(마운트된 임의의 EFI/ESP 볼륨 이름 인식, 미마운트 시 후보 파티션 자동 스캔). 원클릭 스크립트가 OpenCore 설정에 쓰는 주석을 순수 ASCII로 통일해 "Comment에 잘못된 문자" 오류 수정, 쓰기 전 임시 저장 후 되읽어 검증하고 실패 시 자동 롤백. NVMe 최적화, 네이티브 키보드 백라이트, PS/2 스크립트도 함께 수정.
-- **UI·사용성**: "2027 설" 테마 추가. 사이드바를 모니터링 / 조정 / 유지관리 / 시스템 4그룹으로 정리. 앱 관리 크기 열이 실제 크기에 따라 B / KB / MB / GB 자동 선택. 아이콘 전용 버튼에 접근성 레이블 추가.
-- **라이선스**: 서면 허가 없이 본 소프트웨어나 그 기능·UI·프로토콜 구현을 Windows, Linux 등 다른 OS로 포팅하는 것을 명시적으로 금지.
+- **인앱 업데이트 속도 개선**: 구버전 종료 정리가 멈춰 업데이트 헬퍼가 약 60초를 기다리며 "검증 및 설치 중" 화면이 오래 멈춰 있던 문제를 수정했습니다. 마운트·스테이징·서명 검증을 백그라운드로 옮겨 설치 단계가 몇 초 만에 끝납니다.
+- **드라이버 알림 개선**: 새 센서 드라이버를 포함한 버전은 OpenCore EFI로 자동 동기화되며, 동기화가 끝나면 "드라이버 업데이트 재시작 대기"로 바뀌어 재시작만 하면 된다고 안내합니다. "드라이버 업데이트"를 다시 누를 필요가 없습니다.
 
 ## 기능 상세
 
