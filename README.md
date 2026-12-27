@@ -8,7 +8,7 @@
 
 系统监控 · 性能与风扇 · AlienFX 灯效 · 驱动更新 · 手机互联
 
-![version](https://img.shields.io/badge/version-2.3.439-green)
+![version](https://img.shields.io/badge/version-2.3.440-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下载](https://github.com/yimaochem/MacButler/releases) · [Issues 反馈](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下载最新版 2.3.439**](https://github.com/yimaochem/MacButler/releases/download/v2.3.439/MacButler-2.3.439.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.439) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下载最新版 2.3.440**](https://github.com/yimaochem/MacButler/releases/download/v2.3.440/MacButler-2.3.440.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.440) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,11 +63,12 @@ Mac 管家（MacButler）是一款面向黑苹果与原装 Mac（Intel / Apple S
 
 > **数据口径**：GPU 占用率 / 显存 / 编解码依赖对应驱动通道与系统 IOAccelerator；通道不可用时界面标「不可用 / 无读数」并说明原因，不显示假数值。
 
-## 本版更新 · 2.3.439
+## 本版更新 · 2.3.440
 
-- **在线更新提速**：修复旧版退出收尾卡住、安装助手空等约 60 秒导致「正在校验并安装新版」长时间不动的问题；挂载、暂存、验签移到后台，安装阶段缩短到数秒。
-- **驱动提醒更准确**：新版内置传感器驱动后会自动同步到 OpenCore EFI，同步完成时提醒更新为「传感器驱动更新待重启」，说明只需重启电脑即可生效，不再提示重复点「更新驱动」。
+- **在线更新下载提速**：安装包分片按连接数均分，59MB 的包从 4 个分片增加到 16 个分片并行下载；线路测速更准，不再偏袒变慢的直连；下载中途线路持续过慢会自动保留分片、切换下一条线路断点续传。
+- **更新日志**：新增 `~/Library/Logs/MacButler/update.log`，记录每次在线更新的测速排序、选中线路与耗时。
 
+## 功能详解
 ## 功能详解
 
 ### 监控

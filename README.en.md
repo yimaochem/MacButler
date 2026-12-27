@@ -8,7 +8,7 @@
 
 System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Connection
 
-![version](https://img.shields.io/badge/version-2.3.439-green)
+![version](https://img.shields.io/badge/version-2.3.440-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ Download 2.3.439**](https://github.com/yimaochem/MacButler/releases/download/v2.3.439/MacButler-2.3.439.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.439) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ Download 2.3.440**](https://github.com/yimaochem/MacButler/releases/download/v2.3.440/MacButler-2.3.440.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.440) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,11 +63,12 @@ Readings come from real hardware channels wherever the machine supports them: fa
 
 > **Data note**: GPU utilization / VRAM / encode-decode metrics depend on the corresponding driver channel and system IOAccelerator statistics. When unavailable, the UI marks "Unavailable / No reading" with the reason instead of showing invented numbers.
 
-## What's new in 2.3.439
+## What's new in 2.3.440
 
-- **Faster in-app update**: fixed the old version taking about 60 seconds to exit during its shutdown cleanup, which left the update helper waiting on "verifying and installing"; mounting, staging and signature checks now run off the main thread and the install phase completes in seconds.
-- **Clearer driver prompt**: when a new version bundles a newer sensor driver it is synced to the OpenCore EFI automatically; once synced, the prompt changes to "driver update pending restart" and explains that only a reboot is needed — no repeated "Update driver" step.
+- **Faster update downloads**: the installer package is now split evenly across all connections — a 59 MB package uses 16 parallel segments instead of 4; route probing is more reliable and no longer prefers a slower direct GitHub connection; if a route becomes persistently slow mid-download the parts already fetched are kept and the download resumes on the next route.
+- **Update log**: `~/Library/Logs/MacButler/update.log` records the probe ranking, chosen route and timings of each in-app update.
 
+## Feature guide
 ## Feature guide
 
 ### Monitor

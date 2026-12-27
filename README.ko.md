@@ -8,7 +8,7 @@
 
 시스템 모니터링 · 성능 및 팬 · AlienFX 조명 · 드라이버 업데이트 · 휴대폰 연결
 
-![version](https://img.shields.io/badge/version-2.3.439-green)
+![version](https://img.shields.io/badge/version-2.3.440-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 최신 버전 2.3.439 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.439/MacButler-2.3.439.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.439) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 최신 버전 2.3.440 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.440/MacButler-2.3.440.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.440) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,11 +63,12 @@ Mac管家(MacButler)는 Hackintosh와 정품 Mac(Intel / Apple Silicon)을 위�
 
 > **데이터 기준**: GPU 사용률 / VRAM / 인코딩·디코딩은 해당 드라이버 채널과 시스템 IOAccelerator 통계에 의존합니다. 채널을 사용할 수 없으면 "사용 불가 / 읽기 없음"과 이유를 표시하며 가짜 수치를 보여주지 않습니다.
 
-## 버전 2.3.439 업데이트
+## 버전 2.3.440 업데이트
 
-- **인앱 업데이트 속도 개선**: 구버전 종료 정리가 멈춰 업데이트 헬퍼가 약 60초를 기다리며 "검증 및 설치 중" 화면이 오래 멈춰 있던 문제를 수정했습니다. 마운트·스테이징·서명 검증을 백그라운드로 옮겨 설치 단계가 몇 초 만에 끝납니다.
-- **드라이버 알림 개선**: 새 센서 드라이버를 포함한 버전은 OpenCore EFI로 자동 동기화되며, 동기화가 끝나면 "드라이버 업데이트 재시작 대기"로 바뀌어 재시작만 하면 된다고 안내합니다. "드라이버 업데이트"를 다시 누를 필요가 없습니다.
+- **인앱 업데이트 다운로드 속도 개선**: 설치 패키지 분할을 연결 수에 맞게 균등 분배하여 59MB 패키지가 4개에서 16개 병렬 분할로 내려받습니다. 회선 속도 측정이 더 정확해졌고, 느려진 직접 연결을 우선하지 않습니다. 다운로드 중 회선이 지속적으로 느려지면 받은 조각을 유지한 채 다음 회선에서 이어 받습니다.
+- **업데이트 로그**: `~/Library/Logs/MacButler/update.log`에 업데이트별 측정 순위·선택 회선·소요 시간을 기록합니다.
 
+## 기능 상세
 ## 기능 상세
 
 ### 모니터링

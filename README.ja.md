@@ -8,7 +8,7 @@
 
 システム監視 · パフォーマンスとファン · AlienFX ライティング · ドライバー更新 · スマートフォン連携
 
-![version](https://img.shields.io/badge/version-2.3.439-green)
+![version](https://img.shields.io/badge/version-2.3.440-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 最新版 2.3.439 をダウンロード**](https://github.com/yimaochem/MacButler/releases/download/v2.3.439/MacButler-2.3.439.dmg) · [更新情報](https://github.com/yimaochem/MacButler/releases/tag/v2.3.439) · [変更履歴](CHANGELOG.md) · [QQ グループからダウンロード](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 最新版 2.3.440 をダウンロード**](https://github.com/yimaochem/MacButler/releases/download/v2.3.440/MacButler-2.3.440.dmg) · [更新情報](https://github.com/yimaochem/MacButler/releases/tag/v2.3.440) · [変更履歴](CHANGELOG.md) · [QQ グループからダウンロード](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,11 +63,12 @@ Mac管家（MacButler）は、Hackintosh と純正 Mac（Intel / Apple Silicon�
 
 > **データ方針**：GPU 使用率 / VRAM / エンコード・デコードは対応するドライバーチャネルとシステム IOAccelerator の統計に依存します。利用不可の場合は「利用不可 / 読み取りなし」と理由を表示し、偽の数値は表示しません。
 
-## バージョン 2.3.439 の更新内容
+## バージョン 2.3.440 の更新内容
 
-- **アプリ内アップデートの高速化**：旧版の終了処理が詰まって更新ヘルパーが約 60 秒待たされ、「検証とインストール中」のまま止まって見える問題を修正。マウント・ステージング・署名検証をバックグラウンドに移し、インストールは数秒で完了します。
-- **ドライバー通知の改善**：新しいセンサードライバーを同梱した版では OpenCore EFI へ自動同期し、同期完了後は「ドライバー更新は再起動待ち」と表示して再起動だけで有効になることを案内します。「ドライバーを更新」の再操作は不要です。
+- **アプリ内アップデートのダウンロード高速化**：インストーラの分割を接続数で均等に割り当て、59MB のパッケージは 4 分割から 16 分割の並列ダウンロードに。回線速度の計測精度を上げ、遅くなった直通接続を優遇しないようにしました。ダウンロード中に回線が持続的に遅くなった場合は、取得済みの分割を保持したまま次の回線へ引き継ぎます。
+- **アップデートログ**：`~/Library/Logs/MacButler/update.log` に、各アップデートの計測順位・選択回線・所要時間を記録します。
 
+## 機能ガイド
 ## 機能ガイド
 
 ### 監視
