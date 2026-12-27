@@ -8,7 +8,7 @@
 
 系统监控 · 性能与风扇 · AlienFX 灯效 · 驱动更新 · 手机互联
 
-![version](https://img.shields.io/badge/version-2.3.431-green)
+![version](https://img.shields.io/badge/version-2.3.438-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下载](https://github.com/yimaochem/MacButler/releases) · [Issues 反馈](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下载最新版 2.3.431**](https://github.com/yimaochem/MacButler/releases/download/v2.3.431/MacButler-2.3.431.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.431) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下载最新版 2.3.438**](https://github.com/yimaochem/MacButler/releases/download/v2.3.438/MacButler-2.3.438.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.438) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -25,9 +25,9 @@
 
 Mac 管家（MacButler）是一款面向黑苹果与原装 Mac（Intel / Apple Silicon）的 macOS 系统管理与硬件控制工具。它把常用系统能力收进一个原生 SwiftUI 应用：**实时监控、性能模式与风扇调速、灯光控制、驱动更新、一键诊断、EFI 备份、手机互联**，共 15 个功能页，侧栏可自定义显隐。
 
-各项读数尽量直连真实硬件通道：风扇、传感器、键盘背光、电池与显卡遥测均按机型能力提供。项目从 Alienware 实机调校起步，现已覆盖 **37 个机型档案**（Alienware、联想拯救者、戴尔、荣耀、华硕天选、原装 Mac 及台式机）。不同机型能力不同——能读就如实显示，读不到就标「不可用 / 不适用」并说明原因，不伪装、不填假数据。欢迎其他机型用户通过「一键诊断」导出诊断包，一起把适配做全。
+各项读数尽量直连真实硬件通道：风扇、传感器、键盘背光、电池与显卡遥测均按机型能力提供。项目从 Alienware 实机调校起步，现已覆盖 **38 个机型档案**（Alienware、联想拯救者、戴尔、荣耀、华硕天选、原装 Mac 及台式机）。不同机型能力不同——能读就如实显示，读不到就标「不可用 / 不适用」并说明原因，不伪装、不填假数据。欢迎其他机型用户通过「一键诊断」导出诊断包，一起把适配做全。
 
-**15** 个功能页 · **37** 个机型档案 · **x86_64 + arm64** 通用二进制 · 全量单元测试通过
+**15** 个功能页 · **38** 个机型档案 · **x86_64 + arm64** 通用二进制 · 全量单元测试通过
 
 > **安装提示**：首次打开若被 Gatekeeper 拦截，右键 `Mac管家.app` →「打开」即可；安装包为开发者自签名、未公证。详细步骤见下方「安装与首次使用」。
 
@@ -63,10 +63,14 @@ Mac 管家（MacButler）是一款面向黑苹果与原装 Mac（Intel / Apple S
 
 > **数据口径**：GPU 占用率 / 显存 / 编解码依赖对应驱动通道与系统 IOAccelerator；通道不可用时界面标「不可用 / 无读数」并说明原因，不显示假数值。
 
-## 本版更新 · 2.3.431
+## 本版更新 · 2.3.438（汇总 2.3.432 ～ 2.3.438）
 
-- **首次设置修复**：解决首次安装设置引导在“安装必要组件”阶段可能长时间停留在安装中的问题；安装完成后可正常进入完成页并开始使用。
-- **流程优化**：引导展示期间不再提前恢复主窗口或触发更新提示，点击“开始使用”后正常进入主界面。
+- **风扇与传感器适配**：新增 ITE IT8688E 传感器芯片支持（6 路转速读取 + 6 路 PWM 调速；仅实测转动的通道开放，写入回读校验失败自动回滚，租约到期自动恢复固件原策略）；新增「技嘉 B460 AORUS PRO AC（i5-10400 + RTX 4060 Ti）」机型档案（共 38 个机型档案）；戴尔 Precision Tower 5810 恢复风扇调速并按 4 路真实风扇显示。
+- **驱动更新修复**：修复多 EFI 分区时误选不含 OpenCore 的分区、报「找不到 EFI/OC/config.plist」的问题；挂载后校验可读可写并区分失败原因；一键诊断包新增「EFI 分区与挂载」报告。
+- **灯光控制**：MSI GE66 11UE 键盘与灯条按该机型实机协议重新适配，支持静态、关闭、四色呼吸、七色流光、彩虹波浪、流星与温度联动，并兼容同系列 SteelSeries HID 设备。
+- **高级功能**：雷电接口修复通用化（识别任意已挂载 EFI/ESP 卷名，未挂载时自动扫描候选分区）；一键脚本写入 OpenCore 配置的注释统一为纯 ASCII，修复「Comment 包含非法字符」，写入前暂存回读校验、失败自动回滚；NVMe 优化、原生键盘背光、PS/2 键鼠脚本同步修正。
+- **界面与体验**：新增「2027 新春」主题（深宫红描金侧栏与宫灯、鞭炮挂饰）；左侧导航整理为 监控 / 调节 / 维护 / 系统 四组；应用管理体积列按实际大小自适应 B / KB / MB / GB；纯图标按钮补齐无障碍标签。
+- **许可协议**：明确禁止未经书面授权将本软件或其功能、界面、协议实现移植到 Windows、Linux 等其他操作系统。
 
 ## 功能详解
 

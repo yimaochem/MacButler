@@ -8,7 +8,7 @@
 
 시스템 모니터링 · 성능 및 팬 · AlienFX 조명 · 드라이버 업데이트 · 휴대폰 연결
 
-![version](https://img.shields.io/badge/version-2.3.431-green)
+![version](https://img.shields.io/badge/version-2.3.438-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 최신 버전 2.3.431 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.431/MacButler-2.3.431.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.431) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 최신 버전 2.3.438 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.438/MacButler-2.3.438.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.438) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -25,7 +25,7 @@
 
 Mac管家(MacButler)는 Hackintosh와 정품 Mac(Intel / Apple Silicon)을 위한 macOS 시스템 관리 및 하드웨어 제어 도구입니다. **실시간 모니터링, 성능 모드와 팬 제어, 조명 제어, 드라이버 업데이트, 원클릭 진단, EFI 백업, 휴대폰 연결**을 하나의 네이티브 SwiftUI 앱에 담았습니다. 총 15개 기능 페이지이며 사이드바 항목은 자유롭게 표시/숨김할 수 있습니다.
 
-팬, 센서, 키보드 백라이트, 배터리, GPU 텔레메트리 등 읽기 값은 가능한 한 실제 하드웨어 채널에서 직접 가져오며 기종 지원 범위에 따라 제공됩니다. Alienware 실기 튜닝에서 출발해 현재 **33개 기종 프로필**(Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, 정품 Mac, 데스크톱)을 지원합니다. 기종마다 지원 범위가 다르며, 읽을 수 있는 값은 그대로 표시하고 읽을 수 없는 항목은 "사용 불가 / 해당 없음"과 이유를 표시하며 가짜 값으로 채우지 않습니다. 다른 기종 사용자는 "원클릭 진단"으로 진단 패키지를 보내 지원 범위 확장에 참여할 수 있습니다.
+팬, 센서, 키보드 백라이트, 배터리, GPU 텔레메트리 등 읽기 값은 가능한 한 실제 하드웨어 채널에서 직접 가져오며 기종 지원 범위에 따라 제공됩니다. Alienware 실기 튜닝에서 출발해 현재 **38개 기종 프로필**(Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, 정품 Mac, 데스크톱)을 지원합니다. 기종마다 지원 범위가 다르며, 읽을 수 있는 값은 그대로 표시하고 읽을 수 없는 항목은 "사용 불가 / 해당 없음"과 이유를 표시하며 가짜 값으로 채우지 않습니다. 다른 기종 사용자는 "원클릭 진단"으로 진단 패키지를 보내 지원 범위 확장에 참여할 수 있습니다.
 
 **15**개 기능 페이지 · **37**개 기종 프로필 · **x86_64 + arm64** 유니버설 바이너리 · 전체 단위 테스트 통과
 
@@ -63,10 +63,14 @@ Mac管家(MacButler)는 Hackintosh와 정품 Mac(Intel / Apple Silicon)을 위�
 
 > **데이터 기준**: GPU 사용률 / VRAM / 인코딩·디코딩은 해당 드라이버 채널과 시스템 IOAccelerator 통계에 의존합니다. 채널을 사용할 수 없으면 "사용 불가 / 읽기 없음"과 이유를 표시하며 가짜 수치를 보여주지 않습니다.
 
-## 버전 2.3.431 업데이트
+## 버전 2.3.438 업데이트 (2.3.432 ~ 2.3.438 통합)
 
-- **첫 실행 설정 수정**: 첫 설치 설정 안내의 "필수 구성 요소 설치" 단계에서 오래 멈춰 있을 수 있던 문제를 수정해 완료 페이지로 정상 진행되도록 했습니다.
-- **흐름 개선**: 설정 안내가 표시되는 동안 메인 창과 업데이트 알림이 먼저 나타나지 않으며, "시작하기"를 누르면 메인 화면으로 이동합니다.
+- **팬·센서 지원**: ITE IT8688E 센서 칩 지원 추가(6채널 회전수 읽기 + 6채널 PWM 제어, 실제로 회전하는 채널만 활성화, 쓰기 후 되읽어 검증하고 실패 시 자동 롤백, 리스 만료 시 펌웨어 기본값 복원). Gigabyte B460 AORUS PRO AC(i5-10400 + RTX 4060 Ti) 기종 프로필 추가(총 38개 기종). Dell Precision Tower 5810 팬 제어 복구 및 실제 4개 팬 표시로 수정.
+- **드라이버 업데이트 수정**: EFI 파티션이 여러 개일 때 OpenCore가 없는 파티션을 잘못 선택해 "EFI/OC/config.plist를 찾을 수 없음" 오류가 나던 문제 수정. 마운트 후 읽기/쓰기 가능 여부를 검증하고 실패 원인을 구분해 표시. 진단 패키지에 "EFI 파티션과 마운트" 보고서 추가.
+- **조명 제어**: MSI GE66 11UE 키보드와 라이트 바를 실기 프로토콜에 맞춰 재적응(정적, 끄기, 4색 브리딩, 7색 플로우, 레인보우 웨이브, 메테오, 온도 연동), 동일 시리즈 SteelSeries HID 장치도 지원.
+- **고급 기능**: Thunderbolt(OpenUSB4) 복구 범용화(마운트된 임의의 EFI/ESP 볼륨 이름 인식, 미마운트 시 후보 파티션 자동 스캔). 원클릭 스크립트가 OpenCore 설정에 쓰는 주석을 순수 ASCII로 통일해 "Comment에 잘못된 문자" 오류 수정, 쓰기 전 임시 저장 후 되읽어 검증하고 실패 시 자동 롤백. NVMe 최적화, 네이티브 키보드 백라이트, PS/2 스크립트도 함께 수정.
+- **UI·사용성**: "2027 설" 테마 추가. 사이드바를 모니터링 / 조정 / 유지관리 / 시스템 4그룹으로 정리. 앱 관리 크기 열이 실제 크기에 따라 B / KB / MB / GB 자동 선택. 아이콘 전용 버튼에 접근성 레이블 추가.
+- **라이선스**: 서면 허가 없이 본 소프트웨어나 그 기능·UI·프로토콜 구현을 Windows, Linux 등 다른 OS로 포팅하는 것을 명시적으로 금지.
 
 ## 기능 상세
 
