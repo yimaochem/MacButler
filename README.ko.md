@@ -8,7 +8,7 @@
 
 시스템 모니터링 · 성능 및 팬 · AlienFX 조명 · 드라이버 업데이트 · 휴대폰 연결
 
-![version](https://img.shields.io/badge/version-2.3.430-green)
+![version](https://img.shields.io/badge/version-2.3.431-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 최신 버전 2.3.430 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.430/MacButler-2.3.430.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.430) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 최신 버전 2.3.431 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.431/MacButler-2.3.431.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.431) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -27,7 +27,7 @@ Mac管家(MacButler)는 Hackintosh와 정품 Mac(Intel / Apple Silicon)을 위�
 
 팬, 센서, 키보드 백라이트, 배터리, GPU 텔레메트리 등 읽기 값은 가능한 한 실제 하드웨어 채널에서 직접 가져오며 기종 지원 범위에 따라 제공됩니다. Alienware 실기 튜닝에서 출발해 현재 **33개 기종 프로필**(Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, 정품 Mac, 데스크톱)을 지원합니다. 기종마다 지원 범위가 다르며, 읽을 수 있는 값은 그대로 표시하고 읽을 수 없는 항목은 "사용 불가 / 해당 없음"과 이유를 표시하며 가짜 값으로 채우지 않습니다. 다른 기종 사용자는 "원클릭 진단"으로 진단 패키지를 보내 지원 범위 확장에 참여할 수 있습니다.
 
-**15**개 기능 페이지 · **33**개 기종 프로필 · **x86_64 + arm64** 유니버설 바이너리 · 전체 단위 테스트 통과
+**15**개 기능 페이지 · **37**개 기종 프로필 · **x86_64 + arm64** 유니버설 바이너리 · 전체 단위 테스트 통과
 
 > **설치 팁**: 첫 실행 시 Gatekeeper에 의해 차단되면 `Mac管家.app`을 마우스 오른쪽 버튼으로 클릭 → "열기"를 선택하세요. 빌드는 개발자 자체 서명이며 공증되지 않았습니다. 자세한 단계는 아래 "설치 및 첫 실행"을 참고하세요.
 
@@ -63,14 +63,10 @@ Mac管家(MacButler)는 Hackintosh와 정품 Mac(Intel / Apple Silicon)을 위�
 
 > **데이터 기준**: GPU 사용률 / VRAM / 인코딩·디코딩은 해당 드라이버 채널과 시스템 IOAccelerator 통계에 의존합니다. 채널을 사용할 수 없으면 "사용 불가 / 읽기 없음"과 이유를 표시하며 가짜 수치를 보여주지 않습니다.
 
-## 버전 2.3.430 업데이트
+## 버전 2.3.431 업데이트
 
-- **개인정보 보호**: 카메라, 마이크, 화면, 자동화 4채널 보호 스위치와 실시간 상태, 로컬 접근 기록. 자주 쓰는 권한 관리와 미리보기 / 허용 / 취소 지원(쓰기 전 자동 백업, 기록은 이 Mac에만 저장).
-- **앱 스토어**: 앱 관리에 "앱 스토어" 추가. 매일 GitHub 오픈소스 macOS 앱을 선별하며 최신 릴리스 받기 또는 프로젝트 페이지로 이동을 한 번에 할 수 있습니다.
-- **새로운 디자인**: 새 설치 시 밝은 "아침 햇살" 테마가 기본이며 팔레트에서 자유롭게 변경할 수 있습니다. 창 컨트롤, 사이드바 접힘 상태, 전체 간격을 더 일관되게 정리했고 설정 페이지를 재구성해 면책 조항을 요약 항목으로 정리했습니다.
-- **첫 실행 안내**: 신규 사용자는 첫 실행 시 파일 접근 권한과 필수 구성 요소 설치를 단계별로 진행하며, 기존 사용자는 자동으로 건너뜁니다.
-- **유지 관리 및 백업**: 백업 센터에 "EFI 정리" 추가. 부팅 파티션의 임시·잔여 파일을 정리하면서 핵심 부팅 파일을 보호합니다. 이 앱을 삭제하면 함께 제공된 센서 드라이버도 자동으로 제거됩니다.
-- **드라이버 및 업데이트**: 업데이트 다운로드의 이어받기, 실시간 진행률, 검증 후 자동 설치를 지원합니다. 설치된 NVIDIA 드라이버 브랜치를 자동 감지하고 센서 드라이버 업데이트 진입점을 통일했습니다. 모델 프로필을 37개로 확장하고 여러 노트북과 데스크톱의 팬 읽기, 온도 호환성, GPU 조명 지원을 개선했습니다.
+- **첫 실행 설정 수정**: 첫 설치 설정 안내의 "필수 구성 요소 설치" 단계에서 오래 멈춰 있을 수 있던 문제를 수정해 완료 페이지로 정상 진행되도록 했습니다.
+- **흐름 개선**: 설정 안내가 표시되는 동안 메인 창과 업데이트 알림이 먼저 나타나지 않으며, "시작하기"를 누르면 메인 화면으로 이동합니다.
 
 ## 기능 상세
 

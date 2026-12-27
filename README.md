@@ -8,7 +8,7 @@
 
 系统监控 · 性能与风扇 · AlienFX 灯效 · 驱动更新 · 手机互联
 
-![version](https://img.shields.io/badge/version-2.3.430-green)
+![version](https://img.shields.io/badge/version-2.3.431-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下载](https://github.com/yimaochem/MacButler/releases) · [Issues 反馈](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下载最新版 2.3.430**](https://github.com/yimaochem/MacButler/releases/download/v2.3.430/MacButler-2.3.430.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.430) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下载最新版 2.3.431**](https://github.com/yimaochem/MacButler/releases/download/v2.3.431/MacButler-2.3.431.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.431) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -27,7 +27,7 @@ Mac 管家（MacButler）是一款面向黑苹果与原装 Mac（Intel / Apple S
 
 各项读数尽量直连真实硬件通道：风扇、传感器、键盘背光、电池与显卡遥测均按机型能力提供。项目从 Alienware 实机调校起步，现已覆盖 **37 个机型档案**（Alienware、联想拯救者、戴尔、荣耀、华硕天选、原装 Mac 及台式机）。不同机型能力不同——能读就如实显示，读不到就标「不可用 / 不适用」并说明原因，不伪装、不填假数据。欢迎其他机型用户通过「一键诊断」导出诊断包，一起把适配做全。
 
-**15** 个功能页 · **33** 个机型档案 · **x86_64 + arm64** 通用二进制 · 全量单元测试通过
+**15** 个功能页 · **37** 个机型档案 · **x86_64 + arm64** 通用二进制 · 全量单元测试通过
 
 > **安装提示**：首次打开若被 Gatekeeper 拦截，右键 `Mac管家.app` →「打开」即可；安装包为开发者自签名、未公证。详细步骤见下方「安装与首次使用」。
 
@@ -63,14 +63,10 @@ Mac 管家（MacButler）是一款面向黑苹果与原装 Mac（Intel / Apple S
 
 > **数据口径**：GPU 占用率 / 显存 / 编解码依赖对应驱动通道与系统 IOAccelerator；通道不可用时界面标「不可用 / 无读数」并说明原因，不显示假数值。
 
-## 本版更新 · 2.3.430
+## 本版更新 · 2.3.431
 
-- **隐私保护**：摄像头、麦克风、屏幕、自动化四通道保护开关与实时状态、本机访问记录；提供常用权限管理与预演 / 授权 / 撤销操作（写入前自动备份，记录仅保存在本机）。
-- **应用商店**：应用管理新增「应用商店」，每日精选 GitHub 开源 macOS 应用，支持一键获取最新安装包或前往项目主页。
-- **全新界面**：首次安装默认使用浅色「晨光」主题，可在调色板自由更换；主窗口控件、侧栏收起状态与整体间距进一步统一；设置页重新梳理，免责声明收纳为摘要入口。
-- **首次设置引导**：新用户首次打开按步骤完成文件访问授权与必要组件安装，老用户自动跳过。
-- **维护与备份**：备份中心新增「整理 EFI」，一键清理引导分区中的临时与残留文件并保护核心引导文件；删除本应用后自动移除随附传感器驱动。
-- **驱动与升级**：升级下载支持断点续传、实时进度与验签后自动安装；驱动更新页自动识别已安装的 NVIDIA 驱动分支，并统一传感器驱动更新入口；机型档案扩展至 37 个，改进了多款笔记本与台式机的风扇读取、温控兼容与显卡灯光支持。
+- **首次设置修复**：解决首次安装设置引导在“安装必要组件”阶段可能长时间停留在安装中的问题；安装完成后可正常进入完成页并开始使用。
+- **流程优化**：引导展示期间不再提前恢复主窗口或触发更新提示，点击“开始使用”后正常进入主界面。
 
 ## 功能详解
 

@@ -8,7 +8,7 @@
 
 System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Connection
 
-![version](https://img.shields.io/badge/version-2.3.430-green)
+![version](https://img.shields.io/badge/version-2.3.431-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ Download 2.3.430**](https://github.com/yimaochem/MacButler/releases/download/v2.3.430/MacButler-2.3.430.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.430) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ Download 2.3.431**](https://github.com/yimaochem/MacButler/releases/download/v2.3.431/MacButler-2.3.431.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.431) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -27,7 +27,7 @@ MacButler is a native macOS system management and hardware control toolkit for H
 
 Readings come from real hardware channels wherever the machine supports them: fans, sensors, keyboard backlight, battery and GPU telemetry. What began as hands-on tuning on Alienware laptops now covers **37 model profiles** (Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, genuine Macs and desktops). Capabilities differ by model — supported readings are shown as-is, and unavailable items are labelled "Unavailable / Not applicable" with the reason instead of invented values. One-click diagnostic bundles from other models are welcome to extend coverage.
 
-**15** feature pages · **33** model profiles · **x86_64 + arm64** universal binary · full unit test suite passing
+**15** feature pages · **37** model profiles · **x86_64 + arm64** universal binary · full unit test suite passing
 
 > **Install tip**: if Gatekeeper blocks the first launch, right-click `Mac管家.app` → Open. The build is developer self-signed and not notarized. Full steps are in "Installation & first run" below.
 
@@ -63,14 +63,10 @@ Readings come from real hardware channels wherever the machine supports them: fa
 
 > **Data note**: GPU utilization / VRAM / encode-decode metrics depend on the corresponding driver channel and system IOAccelerator statistics. When unavailable, the UI marks "Unavailable / No reading" with the reason instead of showing invented numbers.
 
-## What's new in 2.3.430
+## What's new in 2.3.431
 
-- **Privacy Protection**: camera, microphone, screen and automation protection switches with live status and local access history; common permission management with preview / grant / revoke actions (automatic backup before writes, records kept on this Mac only).
-- **App Store**: a new App Store tab in App Management featuring daily open-source macOS picks from GitHub, with one-click access to the latest release or the project page.
-- **Fresh look**: new installs default to the light "Morning" theme, changeable in the palette; window controls, saved sidebar state and spacing are more consistent; Settings is reorganised with the disclaimer condensed into a summary entry.
-- **First-run setup**: a step-by-step guide for file access and required components on first launch, skipped automatically for existing users.
-- **Maintenance & backup**: Backup Center adds "Clean EFI" to remove temporary and leftover files from the boot partition while protecting core boot files; removing the app also removes its bundled sensor driver.
-- **Drivers & updates**: resumable update downloads with live progress and automatic install after verification; automatic detection of the installed NVIDIA driver branch and a unified sensor driver update entry; model profiles expanded to 37, with improved fan reading, thermal compatibility and GPU lighting support for more laptops and desktops.
+- **First-run setup fix**: fixed an issue where the first-run setup guide could stay on "installing required components" for a long time; setup now reaches the completion page normally.
+- **Flow refinement**: the main window and update prompts no longer appear during the setup guide; the main interface opens after choosing "Get Started".
 
 ## Feature guide
 
