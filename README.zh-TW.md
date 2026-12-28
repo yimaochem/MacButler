@@ -8,7 +8,7 @@
 
 系統監控 · 效能與風扇 · AlienFX 燈效 · 驅動程式更新 · 手機互聯
 
-![version](https://img.shields.io/badge/version-2.3.444-green)
+![version](https://img.shields.io/badge/version-2.3.447-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下載](https://github.com/yimaochem/MacButler/releases) · [Issues 回饋](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下載最新版 2.3.444**](https://github.com/yimaochem/MacButler/releases/download/v2.3.444/MacButler-2.3.444.dmg) · [更新說明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.444) · [更新日誌](CHANGELOG.md) · [QQ 群內下載](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下載最新版 2.3.447**](https://github.com/yimaochem/MacButler/releases/download/v2.3.447/MacButler-2.3.447.dmg) · [更新說明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.447) · [更新日誌](CHANGELOG.md) · [QQ 群內下載](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,16 +63,14 @@ Mac管家（MacButler）是一款面向黑蘋果與原裝 Mac（Intel / Apple Si
 
 > **資料口徑**：GPU 使用率 / 顯示記憶體 / 編解碼依賴對應驅動通道與系統 IOAccelerator；通道不可用時介面標示「不可用 / 無讀數」並說明原因，不顯示假數值。
 
-## 本版更新 · 2.3.444
+## 本版更新 · 2.3.447
 
-- **一鍵背景工作**：頂欄狀態膠囊左側新增「背景工作」按鈕，點擊後所有螢幕蓋上黑幕並把背光壓到 0、隱藏指標，鍵盤燈、機身燈（含 AlienFX 與 App 接管的桌上型燈效）和 AW610M 滑鼠燈一併熄滅；不鎖屏、不睡眠，機器繼續運作。移動或點擊滑鼠、滾輪或按任意鍵立即恢復原本的螢幕背光與燈光。
-- **修復強制更新視窗無法關閉**：在 dmg 卷內直接執行時自動安裝到「應用程式」，失敗狀態新增「退出」按鈕與操作指引。
-- **點 Dock 圖示來回切換視窗**：主視窗在最前面時再單擊一次 Dock 圖示即收起到 Dock 圖示（不產生最小化縮圖），再點一次還原。
-- **修復頂欄截圖失敗**：改用新的視窗快照實作，截圖正常寫入剪貼簿。
-- **修復風扇上下數值不對應**：頂部卡片與逐風扇列統一轉速來源與各通道上限，可讀 EC 機型每 1.5 秒同步刷新，僅手動編輯過的通道保留草稿。
-- **修復 Intel 機型手機互聯 Wi-Fi 二維碼配對一直轉圈**：由 App 自行尋找手機配對服務後直接配對並自動連線。
-- **修復左上角紅綠燈位置回退**：工具列版面完成後記錄基準座標並依標題列方向正確上移，看門狗新增位置檢查。
-
+- **左側功能欄收起後視窗大小不變（再次修復）**：收起後視窗縮到 1060×812，展開恢復 1180×812，右邊緣與頂邊保持不動；收起狀態同步儲存，啟動與最小化恢復不再回彈。
+- **戴爾 Precision 5810 自動風扇進度條跟隨即時轉速**：韌體自動且未手動編輯時，進度條與讀數直接顯示即時轉速；手動與草稿仍顯示目標。
+- **增強手機互聯 Wi‑Fi 二維碼配對**：依 Android 官方無線偵錯要求檢查配對服務狀態，二維碼產生後保持原生監聽並保留應用內多重發現備援，新增配對事件記錄便於排障。
+- **修復手機互聯頁內投屏偶發空白**：改用系統推薦的後台渲染通道，視窗可見時若連續 7 秒有影格但未上螢幕會自動重新拉流。
+- **適配榮耀 MagicBook 14 Pro 2023 與聯想 ThinkPad X1 Yoga 3rd Gen（2018）**：榮耀支援識別驅動待重啟、修正音訊接管誤報、唯讀雙風扇轉速；ThinkPad 新增機型檔案（風扇控制暫唯讀）。內建感測器驅動更新至 5.9.30。
+- **修復部分機型 EFI 驅動項目缺架構欄位導致驅動不載入**，以及無線適配報告對已綁定 PCI 無線網卡的誤報。
 
 ## 功能詳解
 ## 功能詳解

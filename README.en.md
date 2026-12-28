@@ -8,7 +8,7 @@
 
 System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Connection
 
-![version](https://img.shields.io/badge/version-2.3.444-green)
+![version](https://img.shields.io/badge/version-2.3.447-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ Download 2.3.444**](https://github.com/yimaochem/MacButler/releases/download/v2.3.444/MacButler-2.3.444.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.444) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ Download 2.3.447**](https://github.com/yimaochem/MacButler/releases/download/v2.3.447/MacButler-2.3.447.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.447) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,16 +63,14 @@ Readings come from real hardware channels wherever the machine supports them: fa
 
 > **Data note**: GPU utilization / VRAM / encode-decode metrics depend on the corresponding driver channel and system IOAccelerator statistics. When unavailable, the UI marks "Unavailable / No reading" with the reason instead of showing invented numbers.
 
-## What's new in 2.3.444
+## What's new in 2.3.447
 
-- **One-click background work**: a new "Background Work" button left of the status pill in the top bar blanks every screen, lowers backlight to zero and hides the pointer, and switches off keyboard lighting, chassis lighting (including AlienFX and desktop lighting controlled by the app) and AW610M mouse lighting. The Mac stays awake without locking and keeps running; moving or clicking the mouse, scrolling, or pressing any key immediately restores the previous screen brightness and lighting.
-- **Fixed the force-update window that could not be closed**: when run directly from the DMG volume it now installs to Applications automatically, and the failure state offers an Exit button with guidance.
-- **Dock icon toggles the window**: clicking the Dock icon again while the main window is frontmost hides the app to its Dock icon without creating a minimized-window thumbnail; clicking again restores it.
-- **Fixed top-bar screenshot failure**: a new window snapshot implementation copies the capture to the clipboard reliably.
-- **Fixed mismatched fan readings**: the top cards and per-fan rows share one live RPM source and per-channel limits; EC-readable Macs refresh every 1.5 seconds, and only manually edited channels keep a draft.
-- **Fixed Wi-Fi QR pairing spinning on some Intel Macs**: the app now discovers the phone's pairing service itself, pairs directly and connects automatically.
-- **Fixed traffic-light position reverting**: baseline coordinates are recorded after the toolbar layout settles and offset in the correct title-bar direction, with a position check in the watchdog.
-
+- **Fixed window size not changing after collapsing the sidebar (again)**: the window now shrinks to 1060×812 when collapsed and restores to 1180×812 when expanded, keeping the right and top edges fixed. The collapsed state is saved in the same action, and launch or minimize-restore no longer reverts it.
+- **Dell Precision 5810 auto fan bars follow live RPM**: in firmware-auto mode with no manual edit, the bar and reading show live RPM; manual mode and pending edits still show the target.
+- **Improved Wi‑Fi QR phone pairing**: pairing-service status is checked as required by Android's official wireless-debugging guidance, the native listener stays alive after QR generation with in-app multi-path discovery as fallback, and pairing events are logged for troubleshooting.
+- **Fixed occasional blank in-window phone mirroring**: decoding now uses the recommended background renderer, and a visible window that has frames but nothing on screen for 7 seconds automatically restarts the stream.
+- **Added HONOR MagicBook 14 Pro 2023 and Lenovo ThinkPad X1 Yoga 3rd Gen (2018) support**: HONOR recognizes a pending-reboot driver state, avoids a false audio-takeover warning, and reports dual fans read-only; ThinkPad gains a new model profile with fan control read-only for now. Built-in sensor driver updated to 5.9.30.
+- **Fixed missing architecture field in EFI driver entries preventing the driver from loading**, and a false "Wi‑Fi not driven" warning in the wireless report for bound PCI Wi‑Fi cards.
 
 ## Feature guide
 ## Feature guide

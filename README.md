@@ -8,7 +8,7 @@
 
 系统监控 · 性能与风扇 · AlienFX 灯效 · 驱动更新 · 手机互联
 
-![version](https://img.shields.io/badge/version-2.3.444-green)
+![version](https://img.shields.io/badge/version-2.3.447-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下载](https://github.com/yimaochem/MacButler/releases) · [Issues 反馈](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下载最新版 2.3.444**](https://github.com/yimaochem/MacButler/releases/download/v2.3.444/MacButler-2.3.444.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.444) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下载最新版 2.3.447**](https://github.com/yimaochem/MacButler/releases/download/v2.3.447/MacButler-2.3.447.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.447) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,16 +63,14 @@ Mac 管家（MacButler）是一款面向黑苹果与原装 Mac（Intel / Apple S
 
 > **数据口径**：GPU 占用率 / 显存 / 编解码依赖对应驱动通道与系统 IOAccelerator；通道不可用时界面标「不可用 / 无读数」并说明原因，不显示假数值。
 
-## 本版更新 · 2.3.444
+## 本版更新 · 2.3.447
 
-- **一键后台工作**：顶栏状态胶囊左侧新增「后台工作」按钮，点击后所有屏幕盖黑幕并把背光压到 0、隐藏指针，键盘灯、机身灯（含 AlienFX 与 App 接管的台式灯效）和 AW610M 鼠标灯一并熄灭；不锁屏、不睡眠，机器继续运行。移动或点击鼠标、滚轮或按任意键立即恢复原来的屏幕背光与灯光。
-- **修复强制更新窗口无法关闭**：在 dmg 卷内直接运行时自动安装到「应用程序」，失败态增加「退出」按钮和操作指引。
-- **点 Dock 图标来回切换窗口**：主窗口在最前面时再单击一次 Dock 图标即收起到 Dock 图标（不生成最小化缩略图），再点一次还原。
-- **修复顶栏截图失败**：改用新的窗口快照实现，截图正常写入剪贴板。
-- **修复风扇上下数值不对应**：顶部卡片与逐风扇行统一转速来源和各通道上限，可读 EC 机型每 1.5 秒同步刷新，仅手动编辑过的通道保留草稿。
-- **修复 Intel 机型手机互联 Wi-Fi 二维码配对一直转圈**：由 App 自行查找手机配对服务后直接配对并自动连接。
-- **修复左上角红绿灯位置回退**：工具栏布局完成后记录基准坐标并按标题栏方向正确上移，看门狗新增位置检查。
-
+- **左侧功能栏收起后窗口大小不变（再次修复）**：收起后窗口缩到 1060×812，展开恢复 1180×812，右边缘与顶边保持不动；收起状态同步保存，启动与最小化恢复不再回弹。
+- **戴尔 Precision 5810 自动风扇进度条跟随实时转速**：固件自动且未手动编辑时，进度条与读数直接显示实时转速；手动与草稿仍显示目标。
+- **增强手机互联 Wi‑Fi 二维码配对**：按 Android 官方无线调试要求检查配对服务状态，二维码生成后保持原生监听并保留应用内多重发现兜底，新增配对事件记录便于排障。
+- **修复手机互联页内投屏偶发空白**：改用系统推荐的后台渲染通道，窗口可见时若连续 7 秒有帧但未上屏会自动重新拉流。
+- **适配荣耀 MagicBook 14 Pro 2023 与联想 ThinkPad X1 Yoga 3rd Gen（2018）**：荣耀支持识别驱动待重启、修正音频接管误报、只读双风扇转速；ThinkPad 新增机型档案（风扇控制暂只读）。内置传感器驱动更新至 5.9.30。
+- **修复部分机型 EFI 驱动条目缺架构字段导致驱动不加载**，以及无线适配报告对已绑定 PCI 无线网卡的误报。
 
 ## 功能详解
 ## 功能详解
