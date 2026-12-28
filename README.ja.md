@@ -8,7 +8,7 @@
 
 システム監視 · パフォーマンスとファン · AlienFX ライティング · ドライバー更新 · スマートフォン連携
 
-![version](https://img.shields.io/badge/version-2.3.440-green)
+![version](https://img.shields.io/badge/version-2.3.444-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 最新版 2.3.440 をダウンロード**](https://github.com/yimaochem/MacButler/releases/download/v2.3.440/MacButler-2.3.440.dmg) · [更新情報](https://github.com/yimaochem/MacButler/releases/tag/v2.3.440) · [変更履歴](CHANGELOG.md) · [QQ グループからダウンロード](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 最新版 2.3.444 をダウンロード**](https://github.com/yimaochem/MacButler/releases/download/v2.3.444/MacButler-2.3.444.dmg) · [更新情報](https://github.com/yimaochem/MacButler/releases/tag/v2.3.444) · [変更履歴](CHANGELOG.md) · [QQ グループからダウンロード](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,10 +63,16 @@ Mac管家（MacButler）は、Hackintosh と純正 Mac（Intel / Apple Silicon�
 
 > **データ方針**：GPU 使用率 / VRAM / エンコード・デコードは対応するドライバーチャネルとシステム IOAccelerator の統計に依存します。利用不可の場合は「利用不可 / 読み取りなし」と理由を表示し、偽の数値は表示しません。
 
-## バージョン 2.3.440 の更新内容
+## バージョン 2.3.444 の更新内容
 
-- **アプリ内アップデートのダウンロード高速化**：インストーラの分割を接続数で均等に割り当て、59MB のパッケージは 4 分割から 16 分割の並列ダウンロードに。回線速度の計測精度を上げ、遅くなった直通接続を優遇しないようにしました。ダウンロード中に回線が持続的に遅くなった場合は、取得済みの分割を保持したまま次の回線へ引き継ぎます。
-- **アップデートログ**：`~/Library/Logs/MacButler/update.log` に、各アップデートの計測順位・選択回線・所要時間を記録します。
+- **ワンクリックでバックグラウンド作業**：トップバーのステータスピルの左側に「バックグラウンド作業」ボタンを追加しました。クリックすると全画面を黒く覆ってバックライトを 0 にし、ポインタを隠し、キーボード照明・本体照明（AlienFX およびアプリが制御するデスクトップ照明を含む）・AW610M マウス照明をすべて消灯します。ロックもスリープもせず、マシンは動き続けます。マウスの移動・クリック・スクロール、または任意のキーを押すと、元の画面の明るさと照明がすぐに復元されます。
+- **強制アップデート画面を閉じられない問題を修正**：dmg ボリュームから直接起動した場合も「アプリケーション」へ自動インストールし、失敗時には「終了」ボタンと案内を表示します。
+- **Dock アイコンでウィンドウを切り替え**：メインウィンドウが最前面のときに Dock アイコンをもう一度クリックすると、最小化サムネイルを作らず Dock アイコンへ格納され、再クリックで復元します。
+- **トップバーのスクリーンショット失敗を修正**：新しいウィンドウスナップショット実装により、撮影結果がクリップボードへ正常に保存されます。
+- **ファンの上下の数値が一致しない問題を修正**：上部カードとファンごとの行で回転数ソースと各チャネルの上限を統一し、EC を読める Mac では 1.5 秒ごとに更新します。手動編集したチャネルのみ下書きを保持します。
+- **一部の Intel Mac で Wi-Fi QR ペアリングが回り続ける問題を修正**：アプリ自身がスマートフォンのペアリングサービスを見つけて直接ペアリングし、自動接続します。
+- **左上の信号機ボタンの位置が戻る問題を修正**：ツールバーのレイアウト確定後に基準座標を記録し、タイトルバーの座標方向に合わせて正しく上へ移動します。ウォッチドッグに位置チェックも追加しました。
+
 
 ## 機能ガイド
 ## 機能ガイド

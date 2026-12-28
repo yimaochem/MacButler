@@ -8,7 +8,7 @@
 
 시스템 모니터링 · 성능 및 팬 · AlienFX 조명 · 드라이버 업데이트 · 휴대폰 연결
 
-![version](https://img.shields.io/badge/version-2.3.440-green)
+![version](https://img.shields.io/badge/version-2.3.444-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 최신 버전 2.3.440 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.440/MacButler-2.3.440.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.440) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 최신 버전 2.3.444 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.444/MacButler-2.3.444.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.444) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,10 +63,16 @@ Mac管家(MacButler)는 Hackintosh와 정품 Mac(Intel / Apple Silicon)을 위�
 
 > **데이터 기준**: GPU 사용률 / VRAM / 인코딩·디코딩은 해당 드라이버 채널과 시스템 IOAccelerator 통계에 의존합니다. 채널을 사용할 수 없으면 "사용 불가 / 읽기 없음"과 이유를 표시하며 가짜 수치를 보여주지 않습니다.
 
-## 버전 2.3.440 업데이트
+## 버전 2.3.444 업데이트
 
-- **인앱 업데이트 다운로드 속도 개선**: 설치 패키지 분할을 연결 수에 맞게 균등 분배하여 59MB 패키지가 4개에서 16개 병렬 분할로 내려받습니다. 회선 속도 측정이 더 정확해졌고, 느려진 직접 연결을 우선하지 않습니다. 다운로드 중 회선이 지속적으로 느려지면 받은 조각을 유지한 채 다음 회선에서 이어 받습니다.
-- **업데이트 로그**: `~/Library/Logs/MacButler/update.log`에 업데이트별 측정 순위·선택 회선·소요 시간을 기록합니다.
+- **원클릭 백그라운드 작업**: 상단바 상태 알약 왼쪽에 "백그라운드 작업" 버튼을 추가했습니다. 클릭하면 모든 화면을 검게 덮고 백라이트를 0으로 낮추며 포인터를 숨기고, 키보드 조명·본체 조명(AlienFX 및 앱이 제어하는 데스크톱 조명 포함)·AW610M 마우스 조명을 모두 끕니다. 잠금이나 절전 없이 기기는 계속 동작합니다. 마우스를 움직이거나 클릭·스크롤하거나 아무 키나 누르면 이전 화면 밝기와 조명이 즉시 복원됩니다.
+- **강제 업데이트 창을 닫을 수 없던 문제 수정**: dmg 볼륨에서 바로 실행해도 "응용 프로그램"으로 자동 설치하며, 실패 상태에 "종료" 버튼과 안내를 추가했습니다.
+- **Dock 아이콘으로 창 전환**: 메인 창이 맨 앞에 있을 때 Dock 아이콘을 다시 클릭하면 최소화 썸네일을 만들지 않고 Dock 아이콘으로 숨겨지며, 다시 클릭하면 복원됩니다.
+- **상단바 스크린샷 실패 수정**: 새로운 창 스냅샷 구현으로 캡처가 클립보드에 정상 저장됩니다.
+- **팬 상단·하단 수치 불일치 수정**: 상단 카드와 개별 팬 행이 같은 실시간 회전수 소스와 채널별 상한을 사용하며, EC를 읽을 수 있는 Mac은 1.5초마다 갱신하고 수동 편집한 채널만 초안을 유지합니다.
+- **일부 Intel Mac에서 Wi-Fi QR 페어링이 계속 도는 문제 수정**: 앱이 휴대폰 페어링 서비스를 직접 찾아 바로 페어링하고 자동 연결합니다.
+- **왼쪽 위 신호등 버튼 위치가 되돌아가는 문제 수정**: 툴바 레이아웃이 끝난 뒤 기준 좌표를 기록하고 제목 표시줄 방향에 맞게 올바로 위로 이동하며, 감시자가 위치를 점검합니다.
+
 
 ## 기능 상세
 ## 기능 상세

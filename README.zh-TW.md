@@ -8,7 +8,7 @@
 
 系統監控 · 效能與風扇 · AlienFX 燈效 · 驅動程式更新 · 手機互聯
 
-![version](https://img.shields.io/badge/version-2.3.440-green)
+![version](https://img.shields.io/badge/version-2.3.444-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下載](https://github.com/yimaochem/MacButler/releases) · [Issues 回饋](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下載最新版 2.3.440**](https://github.com/yimaochem/MacButler/releases/download/v2.3.440/MacButler-2.3.440.dmg) · [更新說明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.440) · [更新日誌](CHANGELOG.md) · [QQ 群內下載](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下載最新版 2.3.444**](https://github.com/yimaochem/MacButler/releases/download/v2.3.444/MacButler-2.3.444.dmg) · [更新說明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.444) · [更新日誌](CHANGELOG.md) · [QQ 群內下載](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,10 +63,16 @@ Mac管家（MacButler）是一款面向黑蘋果與原裝 Mac（Intel / Apple Si
 
 > **資料口徑**：GPU 使用率 / 顯示記憶體 / 編解碼依賴對應驅動通道與系統 IOAccelerator；通道不可用時介面標示「不可用 / 無讀數」並說明原因，不顯示假數值。
 
-## 本版更新 · 2.3.440
+## 本版更新 · 2.3.444
 
-- **線上更新下載提速**：安裝包分片按連線數均分，59MB 的包從 4 個分片增加到 16 個分片並行下載；線路測速更準，不再偏袒變慢的直接連線；下載中途線路持續過慢會自動保留分片、切換下一條線路斷點續傳。
-- **更新日誌**：新增 `~/Library/Logs/MacButler/update.log`，記錄每次線上更新的測速排序、選中線路與耗時。
+- **一鍵背景工作**：頂欄狀態膠囊左側新增「背景工作」按鈕，點擊後所有螢幕蓋上黑幕並把背光壓到 0、隱藏指標，鍵盤燈、機身燈（含 AlienFX 與 App 接管的桌上型燈效）和 AW610M 滑鼠燈一併熄滅；不鎖屏、不睡眠，機器繼續運作。移動或點擊滑鼠、滾輪或按任意鍵立即恢復原本的螢幕背光與燈光。
+- **修復強制更新視窗無法關閉**：在 dmg 卷內直接執行時自動安裝到「應用程式」，失敗狀態新增「退出」按鈕與操作指引。
+- **點 Dock 圖示來回切換視窗**：主視窗在最前面時再單擊一次 Dock 圖示即收起到 Dock 圖示（不產生最小化縮圖），再點一次還原。
+- **修復頂欄截圖失敗**：改用新的視窗快照實作，截圖正常寫入剪貼簿。
+- **修復風扇上下數值不對應**：頂部卡片與逐風扇列統一轉速來源與各通道上限，可讀 EC 機型每 1.5 秒同步刷新，僅手動編輯過的通道保留草稿。
+- **修復 Intel 機型手機互聯 Wi-Fi 二維碼配對一直轉圈**：由 App 自行尋找手機配對服務後直接配對並自動連線。
+- **修復左上角紅綠燈位置回退**：工具列版面完成後記錄基準座標並依標題列方向正確上移，看門狗新增位置檢查。
+
 
 ## 功能詳解
 ## 功能詳解

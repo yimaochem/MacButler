@@ -8,7 +8,7 @@
 
 系统监控 · 性能与风扇 · AlienFX 灯效 · 驱动更新 · 手机互联
 
-![version](https://img.shields.io/badge/version-2.3.440-green)
+![version](https://img.shields.io/badge/version-2.3.444-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下载](https://github.com/yimaochem/MacButler/releases) · [Issues 反馈](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下载最新版 2.3.440**](https://github.com/yimaochem/MacButler/releases/download/v2.3.440/MacButler-2.3.440.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.440) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下载最新版 2.3.444**](https://github.com/yimaochem/MacButler/releases/download/v2.3.444/MacButler-2.3.444.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.444) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,10 +63,16 @@ Mac 管家（MacButler）是一款面向黑苹果与原装 Mac（Intel / Apple S
 
 > **数据口径**：GPU 占用率 / 显存 / 编解码依赖对应驱动通道与系统 IOAccelerator；通道不可用时界面标「不可用 / 无读数」并说明原因，不显示假数值。
 
-## 本版更新 · 2.3.440
+## 本版更新 · 2.3.444
 
-- **在线更新下载提速**：安装包分片按连接数均分，59MB 的包从 4 个分片增加到 16 个分片并行下载；线路测速更准，不再偏袒变慢的直连；下载中途线路持续过慢会自动保留分片、切换下一条线路断点续传。
-- **更新日志**：新增 `~/Library/Logs/MacButler/update.log`，记录每次在线更新的测速排序、选中线路与耗时。
+- **一键后台工作**：顶栏状态胶囊左侧新增「后台工作」按钮，点击后所有屏幕盖黑幕并把背光压到 0、隐藏指针，键盘灯、机身灯（含 AlienFX 与 App 接管的台式灯效）和 AW610M 鼠标灯一并熄灭；不锁屏、不睡眠，机器继续运行。移动或点击鼠标、滚轮或按任意键立即恢复原来的屏幕背光与灯光。
+- **修复强制更新窗口无法关闭**：在 dmg 卷内直接运行时自动安装到「应用程序」，失败态增加「退出」按钮和操作指引。
+- **点 Dock 图标来回切换窗口**：主窗口在最前面时再单击一次 Dock 图标即收起到 Dock 图标（不生成最小化缩略图），再点一次还原。
+- **修复顶栏截图失败**：改用新的窗口快照实现，截图正常写入剪贴板。
+- **修复风扇上下数值不对应**：顶部卡片与逐风扇行统一转速来源和各通道上限，可读 EC 机型每 1.5 秒同步刷新，仅手动编辑过的通道保留草稿。
+- **修复 Intel 机型手机互联 Wi-Fi 二维码配对一直转圈**：由 App 自行查找手机配对服务后直接配对并自动连接。
+- **修复左上角红绿灯位置回退**：工具栏布局完成后记录基准坐标并按标题栏方向正确上移，看门狗新增位置检查。
+
 
 ## 功能详解
 ## 功能详解
