@@ -8,7 +8,7 @@
 
 システム監視 · パフォーマンスとファン · AlienFX ライティング · ドライバー更新 · スマートフォン連携
 
-![version](https://img.shields.io/badge/version-2.3.448-green)
+![version](https://img.shields.io/badge/version-2.3.449-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 最新版 2.3.448 をダウンロード**](https://github.com/yimaochem/MacButler/releases/download/v2.3.448/MacButler-2.3.448.dmg) · [更新情報](https://github.com/yimaochem/MacButler/releases/tag/v2.3.448) · [変更履歴](CHANGELOG.md) · [QQ グループからダウンロード](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 最新版 2.3.449 をダウンロード**](https://github.com/yimaochem/MacButler/releases/download/v2.3.449/MacButler-2.3.449.dmg) · [更新情報](https://github.com/yimaochem/MacButler/releases/tag/v2.3.449) · [変更履歴](CHANGELOG.md) · [QQ グループからダウンロード](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,11 +63,10 @@ Mac管家（MacButler）は、Hackintosh と純正 Mac（Intel / Apple Silicon�
 
 > **データ方針**：GPU 使用率 / VRAM / エンコード・デコードは対応するドライバーチャネルとシステム IOAccelerator の統計に依存します。利用不可の場合は「利用不可 / 読み取りなし」と理由を表示し、偽の数値は表示しません。
 
-## バージョン 2.3.448 の更新内容
+## バージョン 2.3.449 の更新内容
 
-- **ASUS B85（i5-4590 + RX 460/560）デスクトップ向け機種プロファイルを追加**：CPU・GPU・マザーボード識別子を組み合わせて識別し、CPU 温度、消費電力、GPU 温度、ファン回転数を表示します。機種プロファイルは 40 件になり、ファン制御は当面読み取り専用です。
-- **複数パーティションの Hackintosh における起動 EFI パーティション検出を改善**：ドライバ書き込み時は実際の EFI システムパーティションまたは明示された起動パーティションのみを対象にし、通常のデータパーティション内の EFI バックアップフォルダを誤って使用しなくなりました。
-- **Alienware AW610M マウスの接続検出を修正**：USB ケーブル、2.4GHz USB レシーバー、または両方を同時接続した場合に応答のある経路を自動選択します。「マウス未検出」の断続的な発生、レシーバー未接続時の 100% 誤表示、ページ切り替え後にハンドルが非同期で閉じられる問題を修正しました。
+- **設定ページに「Mac管家を応援」カードを追加**：アプリの紹介、スポンサー支援、GitHub スターの入口を表示します。「スポンサー支援」から WeChat 贊賞 QR コードのシートを開き、「GitHub で Mac管家にスター」からリポジトリを開けます。
+- **Dock の終了動作を調整**：メインウィンドウを閉じるか Cmd+Q を押すと、ウィンドウを隠して Dock アイコンを外し、メニューバーアイコンは残します。メニューバーアイコンから明示的に終了するか、メニューバーアイコンをオフにしたときだけアプリを終了します。再度起動するとメインウィンドウと Dock アイコンが復元されます。
 
 ## 機能ガイド
 ## 機能ガイド
