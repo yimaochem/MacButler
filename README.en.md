@@ -8,7 +8,7 @@
 
 System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Connection
 
-![version](https://img.shields.io/badge/version-2.3.448-green)
+![version](https://img.shields.io/badge/version-2.3.449-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ Download 2.3.448**](https://github.com/yimaochem/MacButler/releases/download/v2.3.448/MacButler-2.3.448.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.448) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ Download 2.3.449**](https://github.com/yimaochem/MacButler/releases/download/v2.3.449/MacButler-2.3.449.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.449) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,11 +63,10 @@ Readings come from real hardware channels wherever the machine supports them: fa
 
 > **Data note**: GPU utilization / VRAM / encode-decode metrics depend on the corresponding driver channel and system IOAccelerator statistics. When unavailable, the UI marks "Unavailable / No reading" with the reason instead of showing invented numbers.
 
-## What's new in 2.3.448
+## What's new in 2.3.449
 
-- **New ASUS B85 (i5-4590 + RX 460/560) desktop profile**: identifies the machine by CPU, GPU and motherboard identifiers together, reports CPU temperature, power, GPU temperature and fan RPM, and brings the profile count to 40; fan control remains read-only for now.
-- **Improved boot EFI partition detection on multi-partition Hackintosh systems**: driver writes now target only a real EFI system partition or a clearly marked boot partition instead of an EFI backup folder on a regular data volume.
-- **Fixed Alienware AW610M mouse detection**: automatically picks the channel that responds when connected by USB cable, 2.4GHz USB receiver or both; fixes intermittent "mouse not detected", a false 100% battery reading when the receiver has no mouse connection, and the mouse handle being closed asynchronously after switching pages.
+- **New "Support MacButler" card in Settings**: shows a short introduction plus Sponsor and GitHub star entries. "Sponsor" opens the WeChat donation QR sheet; "Star MacButler on GitHub" opens the project repository.
+- **Adjusted Dock exit behavior**: closing the main window or pressing Cmd+Q now hides the window and removes the Dock icon while keeping the menu bar icon; the app quits only when you explicitly quit from the menu bar icon or turn off the menu bar icon. Reopening the app restores the main window and Dock icon.
 
 ## Feature guide
 ## Feature guide
