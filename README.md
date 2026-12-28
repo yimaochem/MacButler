@@ -8,7 +8,7 @@
 
 系统监控 · 性能与风扇 · AlienFX 灯效 · 驱动更新 · 手机互联
 
-![version](https://img.shields.io/badge/version-2.3.448-green)
+![version](https://img.shields.io/badge/version-2.3.449-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下载](https://github.com/yimaochem/MacButler/releases) · [Issues 反馈](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下载最新版 2.3.448**](https://github.com/yimaochem/MacButler/releases/download/v2.3.448/MacButler-2.3.448.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.448) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下载最新版 2.3.449**](https://github.com/yimaochem/MacButler/releases/download/v2.3.449/MacButler-2.3.449.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.449) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,11 +63,10 @@ Mac 管家（MacButler）是一款面向黑苹果与原装 Mac（Intel / Apple S
 
 > **数据口径**：GPU 占用率 / 显存 / 编解码依赖对应驱动通道与系统 IOAccelerator；通道不可用时界面标「不可用 / 无读数」并说明原因，不显示假数值。
 
-## 本版更新 · 2.3.448
+## 本版更新 · 2.3.449
 
-- **新增华硕 B85（i5-4590 + RX 460/560）台式机机型档案**：按处理器、显卡与主板标识联合识别，支持 CPU 温度、功耗、GPU 温度与风扇转速读数，机型档案扩充至 40 个；风扇控制暂为只读。
-- **修复多分区黑苹果机器的启动 EFI 分区识别**：驱动写入前只选择真正的 EFI 系统分区或明确标记的引导分区，不再误用普通数据分区里的 EFI 备份目录。
-- **修复 Alienware AW610M 鼠标连接识别**：USB 有线、2.4GHz USB 接收器或两者同时连接时自动选择有响应的通道；修复偶发「未检测到鼠标」、接收器未连时误报 100% 电量，以及切换页面后鼠标句柄被异步关闭的问题。
+- **设置页新增「支持 Mac管家」卡片**：包含应用简介、赞助支持与 GitHub 点星入口。点击「赞助支持」可打开微信赞赏码弹窗；点击「在 GitHub 为 Mac管家点星」可跳转到项目仓库。
+- **调整程序坞退出行为**：关闭主窗口或按 Cmd+Q 时仅隐藏窗口并收起 Dock 图标，菜单栏图标继续保留；在菜单栏图标中明确退出或关闭菜单栏图标时才真正结束程序。再次打开应用时恢复主窗口与 Dock 图标。
 
 ## 功能详解
 ## 功能详解
