@@ -8,7 +8,7 @@
 
 시스템 모니터링 · 성능 및 팬 · AlienFX 조명 · 드라이버 업데이트 · 휴대폰 연결
 
-![version](https://img.shields.io/badge/version-2.3.448-green)
+![version](https://img.shields.io/badge/version-2.3.449-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 최신 버전 2.3.448 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.448/MacButler-2.3.448.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.448) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 최신 버전 2.3.449 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.449/MacButler-2.3.449.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.449) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,11 +63,10 @@ Mac管家(MacButler)는 Hackintosh와 정품 Mac(Intel / Apple Silicon)을 위�
 
 > **데이터 기준**: GPU 사용률 / VRAM / 인코딩·디코딩은 해당 드라이버 채널과 시스템 IOAccelerator 통계에 의존합니다. 채널을 사용할 수 없으면 "사용 불가 / 읽기 없음"과 이유를 표시하며 가짜 수치를 보여주지 않습니다.
 
-## 버전 2.3.448 업데이트
+## 버전 2.3.449 업데이트
 
-- **ASUS B85(i5-4590 + RX 460/560) 데스크톱 기종 프로필 추가**: CPU, GPU, 메인보드 식별자를 함께 사용해 식별하며 CPU 온도, 전력, GPU 온도, 팬 회전수를 표시합니다. 기종 프로필은 40개로 늘어났고 팬 제어는 당분간 읽기 전용입니다.
-- **멀티 파티션 Hackintosh의 부팅 EFI 파티션 감지 개선**: 드라이버 기록 시 실제 EFI 시스템 파티션 또는 명확히 표시된 부팅 파티션만 대상으로 하며, 일반 데이터 파티션의 EFI 백업 폴더를 더 이상 잘못 사용하지 않습니다.
-- **Alienware AW610M 마우스 연결 감지 수정**: USB 케이블, 2.4GHz USB 리시버 또는 둘을 동시에 연결했을 때 응답하는 경로를 자동으로 선택합니다. 간헐적인 "마우스 미검출", 리시버 미연결 시 100% 배터리 오표시, 페이지 전환 후 핸들이 비동기로 닫히는 문제를 수정했습니다.
+- **설정 페이지에 "Mac管家 응원하기" 카드 추가**: 앱 소개, 후원, GitHub 스타 진입점을 표시합니다. "후원하기"를 누르면 WeChat 후원 QR 코드 시트가 열리고, "GitHub에서 Mac管家에 스타"를 누르면 저장소가 열립니다.
+- **Dock 종료 동작 조정**: 메인 창을 닫거나 Cmd+Q를 누르면 창을 숨기고 Dock 아이콘을 제거하되 메뉴 막대 아이콘은 유지합니다. 메뉴 막대 아이콘에서 명시적으로 종료하거나 메뉴 막대 아이콘을 끌 때만 앱이 종료됩니다. 다시 열면 메인 창과 Dock 아이콘이 복원됩니다.
 
 ## 기능 상세
 ## 기능 상세
