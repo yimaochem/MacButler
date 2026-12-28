@@ -8,7 +8,7 @@
 
 시스템 모니터링 · 성능 및 팬 · AlienFX 조명 · 드라이버 업데이트 · 휴대폰 연결
 
-![version](https://img.shields.io/badge/version-2.3.447-green)
+![version](https://img.shields.io/badge/version-2.3.448-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 최신 버전 2.3.447 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.447/MacButler-2.3.447.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.447) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 최신 버전 2.3.448 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.448/MacButler-2.3.448.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.448) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -25,9 +25,9 @@
 
 Mac管家(MacButler)는 Hackintosh와 정품 Mac(Intel / Apple Silicon)을 위한 macOS 시스템 관리 및 하드웨어 제어 도구입니다. **실시간 모니터링, 성능 모드와 팬 제어, 조명 제어, 드라이버 업데이트, 원클릭 진단, EFI 백업, 휴대폰 연결**을 하나의 네이티브 SwiftUI 앱에 담았습니다. 총 15개 기능 페이지이며 사이드바 항목은 자유롭게 표시/숨김할 수 있습니다.
 
-팬, 센서, 키보드 백라이트, 배터리, GPU 텔레메트리 등 읽기 값은 가능한 한 실제 하드웨어 채널에서 직접 가져오며 기종 지원 범위에 따라 제공됩니다. Alienware 실기 튜닝에서 출발해 현재 **38개 기종 프로필**(Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, 정품 Mac, 데스크톱)을 지원합니다. 기종마다 지원 범위가 다르며, 읽을 수 있는 값은 그대로 표시하고 읽을 수 없는 항목은 "사용 불가 / 해당 없음"과 이유를 표시하며 가짜 값으로 채우지 않습니다. 다른 기종 사용자는 "원클릭 진단"으로 진단 패키지를 보내 지원 범위 확장에 참여할 수 있습니다.
+팬, 센서, 키보드 백라이트, 배터리, GPU 텔레메트리 등 읽기 값은 가능한 한 실제 하드웨어 채널에서 직접 가져오며 기종 지원 범위에 따라 제공됩니다. Alienware 실기 튜닝에서 출발해 현재 **40개 기종 프로필**(Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, 정품 Mac, 데스크톱)을 지원합니다. 기종마다 지원 범위가 다르며, 읽을 수 있는 값은 그대로 표시하고 읽을 수 없는 항목은 "사용 불가 / 해당 없음"과 이유를 표시하며 가짜 값으로 채우지 않습니다. 다른 기종 사용자는 "원클릭 진단"으로 진단 패키지를 보내 지원 범위 확장에 참여할 수 있습니다.
 
-**15**개 기능 페이지 · **37**개 기종 프로필 · **x86_64 + arm64** 유니버설 바이너리 · 전체 단위 테스트 통과
+**15**개 기능 페이지 · **40**개 기종 프로필 · **x86_64 + arm64** 유니버설 바이너리 · 전체 단위 테스트 통과
 
 > **설치 팁**: 첫 실행 시 Gatekeeper에 의해 차단되면 `Mac管家.app`을 마우스 오른쪽 버튼으로 클릭 → "열기"를 선택하세요. 빌드는 개발자 자체 서명이며 공증되지 않았습니다. 자세한 단계는 아래 "설치 및 첫 실행"을 참고하세요.
 
@@ -63,14 +63,11 @@ Mac管家(MacButler)는 Hackintosh와 정품 Mac(Intel / Apple Silicon)을 위�
 
 > **데이터 기준**: GPU 사용률 / VRAM / 인코딩·디코딩은 해당 드라이버 채널과 시스템 IOAccelerator 통계에 의존합니다. 채널을 사용할 수 없으면 "사용 불가 / 읽기 없음"과 이유를 표시하며 가짜 수치를 보여주지 않습니다.
 
-## 버전 2.3.447 업데이트
+## 버전 2.3.448 업데이트
 
-- **왼쪽 사이드바를 접어도 창 크기가 변하지 않던 문제 재수정**: 접으면 1060×812, 펼치면 1180×812로 전환되며 오른쪽과 위쪽 가장자리는 고정됩니다. 접힘 상태는 동일한 동작에서 저장되고, 실행 시나 최소화 복원 시 다시 되돌아가지 않습니다.
-- **Dell Precision 5810 자동 팬 막대가 실시간 회전속도를 따라감**: 펌웨어 자동이고 수동 편집이 없을 때 막대와 수치는 실시간 회전속도를 표시하며, 수동 모드와 임시 편집값은 목표값을 표시합니다.
-- **Wi‑Fi QR 페어링 개선**: Android 공식 무선 디버깅 안내에 따라 페어링 서비스 상태를 확인하고, QR 생성 후에도 네이티브 감시를 유지하며 앱 내 다중 경로 탐색을 백업으로 병행합니다. 페어링 이벤트 기록도 추가했습니다.
-- **페이지 내 화면 미러링이 간헐적으로 비던 문제 수정**: 권장 백그라운드 렌더링 경로를 사용하고, 창이 보이는 상태에서 프레임은 있으나 7초 동안 화면에 나오지 않으면 자동으로 스트림을 다시 시작합니다.
-- **HONOR MagicBook 14 Pro 2023 및 Lenovo ThinkPad X1 Yoga 3rd Gen(2018) 지원 추가**: HONOR는 재시동 대기 드라이버 상태를 인식하고 오디오 점유 오경고를 수정하며 듀얼 팬을 읽기 전용으로 표시합니다. ThinkPad는 새 기종 프로필 추가(팬 제어는 당분간 읽기 전용). 내장 센서 드라이버를 5.9.30으로 업데이트했습니다.
-- **일부 기종에서 EFI 드라이버 항목에 아키텍처 필드가 없어 로드되지 않던 문제**와 바인딩된 PCI Wi‑Fi 카드에 대한 무선 보고서 오경고를 수정했습니다.
+- **ASUS B85(i5-4590 + RX 460/560) 데스크톱 기종 프로필 추가**: CPU, GPU, 메인보드 식별자를 함께 사용해 식별하며 CPU 온도, 전력, GPU 온도, 팬 회전수를 표시합니다. 기종 프로필은 40개로 늘어났고 팬 제어는 당분간 읽기 전용입니다.
+- **멀티 파티션 Hackintosh의 부팅 EFI 파티션 감지 개선**: 드라이버 기록 시 실제 EFI 시스템 파티션 또는 명확히 표시된 부팅 파티션만 대상으로 하며, 일반 데이터 파티션의 EFI 백업 폴더를 더 이상 잘못 사용하지 않습니다.
+- **Alienware AW610M 마우스 연결 감지 수정**: USB 케이블, 2.4GHz USB 리시버 또는 둘을 동시에 연결했을 때 응답하는 경로를 자동으로 선택합니다. 간헐적인 "마우스 미검출", 리시버 미연결 시 100% 배터리 오표시, 페이지 전환 후 핸들이 비동기로 닫히는 문제를 수정했습니다.
 
 ## 기능 상세
 ## 기능 상세

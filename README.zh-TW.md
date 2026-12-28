@@ -8,7 +8,7 @@
 
 系統監控 · 效能與風扇 · AlienFX 燈效 · 驅動程式更新 · 手機互聯
 
-![version](https://img.shields.io/badge/version-2.3.447-green)
+![version](https://img.shields.io/badge/version-2.3.448-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下載](https://github.com/yimaochem/MacButler/releases) · [Issues 回饋](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下載最新版 2.3.447**](https://github.com/yimaochem/MacButler/releases/download/v2.3.447/MacButler-2.3.447.dmg) · [更新說明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.447) · [更新日誌](CHANGELOG.md) · [QQ 群內下載](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下載最新版 2.3.448**](https://github.com/yimaochem/MacButler/releases/download/v2.3.448/MacButler-2.3.448.dmg) · [更新說明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.448) · [更新日誌](CHANGELOG.md) · [QQ 群內下載](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -25,9 +25,9 @@
 
 Mac管家（MacButler）是一款面向黑蘋果與原裝 Mac（Intel / Apple Silicon）的 macOS 系統管理與硬體控制工具。它將常用系統能力整合進一個原生 SwiftUI 應用：**即時監控、效能模式與風扇調速、燈光控制、驅動程式更新、一鍵診斷、EFI 備份、手機互聯**，共 15 個功能頁，側邊欄可自訂顯示項目。
 
-各項讀數盡量直連真實硬體通道：風扇、感測器、鍵盤背光、電池與顯示卡遙測均依機型能力提供。專案從 Alienware 實機調校起步，現已涵蓋 **38 個機型檔案**（Alienware、聯想拯救者、Dell、榮耀、華碩天選、原裝 Mac 與桌上型電腦）。不同機型能力不同——能讀取就如實顯示，讀不到就標示「不可用 / 不適用」並說明原因，不偽造、不填入假資料。歡迎其他機型使用者透過「一鍵診斷」匯出診斷包，一起完善適配。
+各項讀數盡量直連真實硬體通道：風扇、感測器、鍵盤背光、電池與顯示卡遙測均依機型能力提供。專案從 Alienware 實機調校起步，現已涵蓋 **40 個機型檔案**（Alienware、聯想拯救者、Dell、榮耀、華碩天選、原裝 Mac 與桌上型電腦）。不同機型能力不同——能讀取就如實顯示，讀不到就標示「不可用 / 不適用」並說明原因，不偽造、不填入假資料。歡迎其他機型使用者透過「一鍵診斷」匯出診斷包，一起完善適配。
 
-**15** 個功能頁 · **37** 個機型檔案 · **x86_64 + arm64** 通用二進位 · 全套單元測試通過
+**15** 個功能頁 · **40** 個機型檔案 · **x86_64 + arm64** 通用二進位 · 全套單元測試通過
 
 > **安裝提示**：首次開啟若被 Gatekeeper 攔截，請右鍵 `Mac管家.app` →「開啟」即可；安裝包為開發者自簽章、未公證。詳細步驟見下方「安裝與首次使用」。
 
@@ -63,14 +63,11 @@ Mac管家（MacButler）是一款面向黑蘋果與原裝 Mac（Intel / Apple Si
 
 > **資料口徑**：GPU 使用率 / 顯示記憶體 / 編解碼依賴對應驅動通道與系統 IOAccelerator；通道不可用時介面標示「不可用 / 無讀數」並說明原因，不顯示假數值。
 
-## 本版更新 · 2.3.447
+## 本版更新 · 2.3.448
 
-- **左側功能欄收起後視窗大小不變（再次修復）**：收起後視窗縮到 1060×812，展開恢復 1180×812，右邊緣與頂邊保持不動；收起狀態同步儲存，啟動與最小化恢復不再回彈。
-- **戴爾 Precision 5810 自動風扇進度條跟隨即時轉速**：韌體自動且未手動編輯時，進度條與讀數直接顯示即時轉速；手動與草稿仍顯示目標。
-- **增強手機互聯 Wi‑Fi 二維碼配對**：依 Android 官方無線偵錯要求檢查配對服務狀態，二維碼產生後保持原生監聽並保留應用內多重發現備援，新增配對事件記錄便於排障。
-- **修復手機互聯頁內投屏偶發空白**：改用系統推薦的後台渲染通道，視窗可見時若連續 7 秒有影格但未上螢幕會自動重新拉流。
-- **適配榮耀 MagicBook 14 Pro 2023 與聯想 ThinkPad X1 Yoga 3rd Gen（2018）**：榮耀支援識別驅動待重啟、修正音訊接管誤報、唯讀雙風扇轉速；ThinkPad 新增機型檔案（風扇控制暫唯讀）。內建感測器驅動更新至 5.9.30。
-- **修復部分機型 EFI 驅動項目缺架構欄位導致驅動不載入**，以及無線適配報告對已綁定 PCI 無線網卡的誤報。
+- **新增華碩 B85（i5-4590 + RX 460/560）桌上型機種檔案**：依處理器、顯示卡與主機板識別碼聯合辨識，支援 CPU 溫度、功耗、GPU 溫度與風扇轉速讀數，機種檔案增至 40 個；風扇控制暫為唯讀。
+- **修復多分割區黑蘋果機器的啟動 EFI 分割區辨識**：寫入驅動前只選擇真正的 EFI 系統分割區或明確標記的引導分割區，不再誤用一般資料分割區裡的 EFI 備份目錄。
+- **修復 Alienware AW610M 滑鼠連線辨識**：USB 有線、2.4GHz USB 接收器或兩者同時連線時自動選擇有回應的通道；修復偶發「未偵測到滑鼠」、接收器未連線時誤報 100% 電量，以及切換頁面後滑鼠控制代碼被非同步關閉的問題。
 
 ## 功能詳解
 ## 功能詳解

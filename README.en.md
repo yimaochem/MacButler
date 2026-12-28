@@ -8,7 +8,7 @@
 
 System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Connection
 
-![version](https://img.shields.io/badge/version-2.3.447-green)
+![version](https://img.shields.io/badge/version-2.3.448-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ Download 2.3.447**](https://github.com/yimaochem/MacButler/releases/download/v2.3.447/MacButler-2.3.447.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.447) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ Download 2.3.448**](https://github.com/yimaochem/MacButler/releases/download/v2.3.448/MacButler-2.3.448.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.448) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -25,9 +25,9 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 MacButler is a native macOS system management and hardware control toolkit for Hackintosh and genuine Macs (Intel / Apple Silicon). Fifteen focused pages bring **real-time monitoring, performance modes and fan control, AlienFX lighting, driver updates, one-click diagnosis, EFI backup and phone mirroring** into one SwiftUI app with a customizable sidebar.
 
-Readings come from real hardware channels wherever the machine supports them: fans, sensors, keyboard backlight, battery and GPU telemetry. What began as hands-on tuning on Alienware laptops now covers **38 model profiles** (Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, genuine Macs and desktops). Capabilities differ by model — supported readings are shown as-is, and unavailable items are labelled "Unavailable / Not applicable" with the reason instead of invented values. One-click diagnostic bundles from other models are welcome to extend coverage.
+Readings come from real hardware channels wherever the machine supports them: fans, sensors, keyboard backlight, battery and GPU telemetry. What began as hands-on tuning on Alienware laptops now covers **40 model profiles** (Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, genuine Macs and desktops). Capabilities differ by model — supported readings are shown as-is, and unavailable items are labelled "Unavailable / Not applicable" with the reason instead of invented values. One-click diagnostic bundles from other models are welcome to extend coverage.
 
-**15** feature pages · **37** model profiles · **x86_64 + arm64** universal binary · full unit test suite passing
+**15** feature pages · **40** model profiles · **x86_64 + arm64** universal binary · full unit test suite passing
 
 > **Install tip**: if Gatekeeper blocks the first launch, right-click `Mac管家.app` → Open. The build is developer self-signed and not notarized. Full steps are in "Installation & first run" below.
 
@@ -63,14 +63,11 @@ Readings come from real hardware channels wherever the machine supports them: fa
 
 > **Data note**: GPU utilization / VRAM / encode-decode metrics depend on the corresponding driver channel and system IOAccelerator statistics. When unavailable, the UI marks "Unavailable / No reading" with the reason instead of showing invented numbers.
 
-## What's new in 2.3.447
+## What's new in 2.3.448
 
-- **Fixed window size not changing after collapsing the sidebar (again)**: the window now shrinks to 1060×812 when collapsed and restores to 1180×812 when expanded, keeping the right and top edges fixed. The collapsed state is saved in the same action, and launch or minimize-restore no longer reverts it.
-- **Dell Precision 5810 auto fan bars follow live RPM**: in firmware-auto mode with no manual edit, the bar and reading show live RPM; manual mode and pending edits still show the target.
-- **Improved Wi‑Fi QR phone pairing**: pairing-service status is checked as required by Android's official wireless-debugging guidance, the native listener stays alive after QR generation with in-app multi-path discovery as fallback, and pairing events are logged for troubleshooting.
-- **Fixed occasional blank in-window phone mirroring**: decoding now uses the recommended background renderer, and a visible window that has frames but nothing on screen for 7 seconds automatically restarts the stream.
-- **Added HONOR MagicBook 14 Pro 2023 and Lenovo ThinkPad X1 Yoga 3rd Gen (2018) support**: HONOR recognizes a pending-reboot driver state, avoids a false audio-takeover warning, and reports dual fans read-only; ThinkPad gains a new model profile with fan control read-only for now. Built-in sensor driver updated to 5.9.30.
-- **Fixed missing architecture field in EFI driver entries preventing the driver from loading**, and a false "Wi‑Fi not driven" warning in the wireless report for bound PCI Wi‑Fi cards.
+- **New ASUS B85 (i5-4590 + RX 460/560) desktop profile**: identifies the machine by CPU, GPU and motherboard identifiers together, reports CPU temperature, power, GPU temperature and fan RPM, and brings the profile count to 40; fan control remains read-only for now.
+- **Improved boot EFI partition detection on multi-partition Hackintosh systems**: driver writes now target only a real EFI system partition or a clearly marked boot partition instead of an EFI backup folder on a regular data volume.
+- **Fixed Alienware AW610M mouse detection**: automatically picks the channel that responds when connected by USB cable, 2.4GHz USB receiver or both; fixes intermittent "mouse not detected", a false 100% battery reading when the receiver has no mouse connection, and the mouse handle being closed asynchronously after switching pages.
 
 ## Feature guide
 ## Feature guide
