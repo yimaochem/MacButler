@@ -8,7 +8,7 @@
 
 系統監控 · 效能與風扇 · AlienFX 燈效 · 驅動程式更新 · 手機互聯
 
-![version](https://img.shields.io/badge/version-2.3.449-green)
+![version](https://img.shields.io/badge/version-2.3.458-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下載](https://github.com/yimaochem/MacButler/releases) · [Issues 回饋](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下載最新版 2.3.449**](https://github.com/yimaochem/MacButler/releases/download/v2.3.449/MacButler-2.3.449.dmg) · [更新說明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.449) · [更新日誌](CHANGELOG.md) · [QQ 群內下載](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下載最新版 2.3.458**](https://github.com/yimaochem/MacButler/releases/download/v2.3.458/MacButler-2.3.458.dmg) · [更新說明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.458) · [更新日誌](CHANGELOG.md) · [QQ 群內下載](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -25,7 +25,7 @@
 
 Mac管家（MacButler）是一款面向黑蘋果與原裝 Mac（Intel / Apple Silicon）的 macOS 系統管理與硬體控制工具。它將常用系統能力整合進一個原生 SwiftUI 應用：**即時監控、效能模式與風扇調速、燈光控制、驅動程式更新、一鍵診斷、EFI 備份、手機互聯**，共 15 個功能頁，側邊欄可自訂顯示項目。
 
-各項讀數盡量直連真實硬體通道：風扇、感測器、鍵盤背光、電池與顯示卡遙測均依機型能力提供。專案從 Alienware 實機調校起步，現已涵蓋 **40 個機型檔案**（Alienware、聯想拯救者、Dell、榮耀、華碩天選、原裝 Mac 與桌上型電腦）。不同機型能力不同——能讀取就如實顯示，讀不到就標示「不可用 / 不適用」並說明原因，不偽造、不填入假資料。歡迎其他機型使用者透過「一鍵診斷」匯出診斷包，一起完善適配。
+各項讀數盡量直連真實硬體通道：風扇、感測器、鍵盤背光、電池與顯示卡遙測均依機型能力提供。專案從 Alienware 實機調校起步，現已涵蓋 **41 個機型檔案**（Alienware、聯想拯救者、Dell、榮耀、華碩天選、原裝 Mac 與桌上型電腦）。不同機型能力不同——能讀取就如實顯示，讀不到就標示「不可用 / 不適用」並說明原因，不偽造、不填入假資料。歡迎其他機型使用者透過「一鍵診斷」匯出診斷包，一起完善適配。
 
 **15** 個功能頁 · **40** 個機型檔案 · **x86_64 + arm64** 通用二進位 · 全套單元測試通過
 
@@ -63,10 +63,13 @@ Mac管家（MacButler）是一款面向黑蘋果與原裝 Mac（Intel / Apple Si
 
 > **資料口徑**：GPU 使用率 / 顯示記憶體 / 編解碼依賴對應驅動通道與系統 IOAccelerator；通道不可用時介面標示「不可用 / 無讀數」並說明原因，不顯示假數值。
 
-## 本版更新 · 2.3.449
+## 本版更新 · 2.3.458
 
-- **設定頁新增「支持 Mac管家」卡片**：包含應用簡介、贊助支持與 GitHub 點星入口。點擊「贊助支持」可開啟微信贊賞碼彈窗；點擊「在 GitHub 為 Mac管家點星」可跳轉至專案倉庫。
-- **調整程式塢結束行為**：關閉主視窗或按 Cmd+Q 時僅隱藏視窗並收起 Dock 圖示，選單列圖示繼續保留；在選單列圖示中明確結束或關閉選單列圖示時才真正結束程式。再次開啟應用時恢復主視窗與 Dock 圖示。
+- **選單列監控彈窗新增「電池」與「功耗去向」**：電池卡顯示百分比、充電狀態、適配器功率及電池功率／電壓／溫度／循環次數；功耗去向以「適配器／電池 → 整機 → CPU／GPU」顯示即時功率，無實測時明確標示估算。
+- **選單列彈窗重做並跟隨主題**：雙欄監控卡片搭配近 60 秒即時曲線，底色、描邊與文字會跟隨主題包與深淺外觀切換；參數曲線配色與主應用一致；彈窗依內容自然高度展開，不再出現多餘捲軸。
+- **控制面板與選單列工具頁整合**：工具設定完整內嵌控制面板，維持 1180×812 不另開視窗；選單列工具頁在同一個彈窗內顯示完整控制項，不再出現第二個圖示或彈窗。
+- **修正**：應用管理封面動畫首次進入空白、主視窗紅綠燈偶發上移不可見、點擊選單列工具頁籤空白、效能模式自動檔逐風扇佔空比顯示錯誤、Dell 5810 Tesla P40 計算卡識別、一鍵診斷包多項誤報。
+- **其他**：清理垃圾新增 iOS 本機備份掃描（預設不勾選）；新增華碩 K555L／X555L 唯讀檔案（機型檔案達 41 個）；選單列圖示支援自訂選擇。
 
 ## 功能詳解
 ## 功能詳解

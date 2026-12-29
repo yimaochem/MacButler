@@ -8,7 +8,7 @@
 
 시스템 모니터링 · 성능 및 팬 · AlienFX 조명 · 드라이버 업데이트 · 휴대폰 연결
 
-![version](https://img.shields.io/badge/version-2.3.449-green)
+![version](https://img.shields.io/badge/version-2.3.458-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 최신 버전 2.3.449 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.449/MacButler-2.3.449.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.449) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 최신 버전 2.3.458 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.458/MacButler-2.3.458.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.458) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -25,9 +25,9 @@
 
 Mac管家(MacButler)는 Hackintosh와 정품 Mac(Intel / Apple Silicon)을 위한 macOS 시스템 관리 및 하드웨어 제어 도구입니다. **실시간 모니터링, 성능 모드와 팬 제어, 조명 제어, 드라이버 업데이트, 원클릭 진단, EFI 백업, 휴대폰 연결**을 하나의 네이티브 SwiftUI 앱에 담았습니다. 총 15개 기능 페이지이며 사이드바 항목은 자유롭게 표시/숨김할 수 있습니다.
 
-팬, 센서, 키보드 백라이트, 배터리, GPU 텔레메트리 등 읽기 값은 가능한 한 실제 하드웨어 채널에서 직접 가져오며 기종 지원 범위에 따라 제공됩니다. Alienware 실기 튜닝에서 출발해 현재 **40개 기종 프로필**(Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, 정품 Mac, 데스크톱)을 지원합니다. 기종마다 지원 범위가 다르며, 읽을 수 있는 값은 그대로 표시하고 읽을 수 없는 항목은 "사용 불가 / 해당 없음"과 이유를 표시하며 가짜 값으로 채우지 않습니다. 다른 기종 사용자는 "원클릭 진단"으로 진단 패키지를 보내 지원 범위 확장에 참여할 수 있습니다.
+팬, 센서, 키보드 백라이트, 배터리, GPU 텔레메트리 등 읽기 값은 가능한 한 실제 하드웨어 채널에서 직접 가져오며 기종 지원 범위에 따라 제공됩니다. Alienware 실기 튜닝에서 출발해 현재 **41개 기종 프로필**(Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, 정품 Mac, 데스크톱)을 지원합니다. 기종마다 지원 범위가 다르며, 읽을 수 있는 값은 그대로 표시하고 읽을 수 없는 항목은 "사용 불가 / 해당 없음"과 이유를 표시하며 가짜 값으로 채우지 않습니다. 다른 기종 사용자는 "원클릭 진단"으로 진단 패키지를 보내 지원 범위 확장에 참여할 수 있습니다.
 
-**15**개 기능 페이지 · **40**개 기종 프로필 · **x86_64 + arm64** 유니버설 바이너리 · 전체 단위 테스트 통과
+**15**개 기능 페이지 · **41**개 기종 프로필 · **x86_64 + arm64** 유니버설 바이너리 · 전체 단위 테스트 통과
 
 > **설치 팁**: 첫 실행 시 Gatekeeper에 의해 차단되면 `Mac管家.app`을 마우스 오른쪽 버튼으로 클릭 → "열기"를 선택하세요. 빌드는 개발자 자체 서명이며 공증되지 않았습니다. 자세한 단계는 아래 "설치 및 첫 실행"을 참고하세요.
 
@@ -63,10 +63,13 @@ Mac管家(MacButler)는 Hackintosh와 정품 Mac(Intel / Apple Silicon)을 위�
 
 > **데이터 기준**: GPU 사용률 / VRAM / 인코딩·디코딩은 해당 드라이버 채널과 시스템 IOAccelerator 통계에 의존합니다. 채널을 사용할 수 없으면 "사용 불가 / 읽기 없음"과 이유를 표시하며 가짜 수치를 보여주지 않습니다.
 
-## 버전 2.3.449 업데이트
+## 버전 2.3.458 업데이트
 
-- **설정 페이지에 "Mac管家 응원하기" 카드 추가**: 앱 소개, 후원, GitHub 스타 진입점을 표시합니다. "후원하기"를 누르면 WeChat 후원 QR 코드 시트가 열리고, "GitHub에서 Mac管家에 스타"를 누르면 저장소가 열립니다.
-- **Dock 종료 동작 조정**: 메인 창을 닫거나 Cmd+Q를 누르면 창을 숨기고 Dock 아이콘을 제거하되 메뉴 막대 아이콘은 유지합니다. 메뉴 막대 아이콘에서 명시적으로 종료하거나 메뉴 막대 아이콘을 끌 때만 앱이 종료됩니다. 다시 열면 메인 창과 Dock 아이콘이 복원됩니다.
+- **메뉴 막대 모니터 팝오버에 "배터리"와 "전력 흐름" 추가**: 배터리 카드는 잔량, 충전 상태, 어댑터 정격, 배터리 전력·전압·온도·사이클 수를 표시합니다. 전력 흐름은 어댑터/배터리 → 본체 → CPU/GPU 순서로 실시간 전력을 보여주며, 실측값이 없는 항목은 "추정"으로 명시합니다.
+- **메뉴 막대 팝오버를 새로 디자인하고 테마 지원**: 2열 측정 카드와 최근 60초 실시간 곡선을 표시하며 배경, 테두리, 텍스트가 테마와 라이트/다크 외관을 따라갑니다. 곡선 색상은 본 앱과 통일하고, 내용에 맞춰 자연스러운 높이로 열리며 불필요한 스크롤바를 표시하지 않습니다.
+- **제어판과 메뉴 막대 도구 통합**: 도구 설정을 제어판 안에 완전히 내장하고 1180×812 크기 그대로 유지하며 별도 창을 열지 않습니다. 메뉴 막대 도구 페이지도 같은 팝오버 안에서 전체 컨트롤을 표시하며 아이콘과 창이 중복되지 않습니다.
+- **수정**: 앱 관리 커버 애니메이션이 처음에 비어 있던 문제, 창의 빨강/노랑 버튼이 위로 벗어나 보이지 않던 문제, 메뉴 막대 도구 페이지가 비어 보이던 문제, 성능 모드 자동의 팬별 목표값 표시, Dell 5810 Tesla P40 계산 카드 처리, 원클릭 진단의 여러 오탐을 수정했습니다.
+- **기타**: 정리 기능에 iOS 백업 스캔 추가(기본 미선택), ASUS K555L/X555L 읽기 전용 프로필 추가(총 41개 기종), 메뉴 막대 아이콘 사용자 지정 선택 지원.
 
 ## 기능 상세
 ## 기능 상세

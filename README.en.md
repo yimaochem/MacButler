@@ -8,7 +8,7 @@
 
 System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Connection
 
-![version](https://img.shields.io/badge/version-2.3.449-green)
+![version](https://img.shields.io/badge/version-2.3.458-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ Download 2.3.449**](https://github.com/yimaochem/MacButler/releases/download/v2.3.449/MacButler-2.3.449.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.449) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ Download 2.3.458**](https://github.com/yimaochem/MacButler/releases/download/v2.3.458/MacButler-2.3.458.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.458) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -25,7 +25,7 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 MacButler is a native macOS system management and hardware control toolkit for Hackintosh and genuine Macs (Intel / Apple Silicon). Fifteen focused pages bring **real-time monitoring, performance modes and fan control, AlienFX lighting, driver updates, one-click diagnosis, EFI backup and phone mirroring** into one SwiftUI app with a customizable sidebar.
 
-Readings come from real hardware channels wherever the machine supports them: fans, sensors, keyboard backlight, battery and GPU telemetry. What began as hands-on tuning on Alienware laptops now covers **40 model profiles** (Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, genuine Macs and desktops). Capabilities differ by model — supported readings are shown as-is, and unavailable items are labelled "Unavailable / Not applicable" with the reason instead of invented values. One-click diagnostic bundles from other models are welcome to extend coverage.
+Readings come from real hardware channels wherever the machine supports them: fans, sensors, keyboard backlight, battery and GPU telemetry. What began as hands-on tuning on Alienware laptops now covers **41 model profiles** (Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, genuine Macs and desktops). Capabilities differ by model — supported readings are shown as-is, and unavailable items are labelled "Unavailable / Not applicable" with the reason instead of invented values. One-click diagnostic bundles from other models are welcome to extend coverage.
 
 **15** feature pages · **40** model profiles · **x86_64 + arm64** universal binary · full unit test suite passing
 
@@ -63,10 +63,13 @@ Readings come from real hardware channels wherever the machine supports them: fa
 
 > **Data note**: GPU utilization / VRAM / encode-decode metrics depend on the corresponding driver channel and system IOAccelerator statistics. When unavailable, the UI marks "Unavailable / No reading" with the reason instead of showing invented numbers.
 
-## What's new in 2.3.449
+## What's new in 2.3.458
 
-- **New "Support MacButler" card in Settings**: shows a short introduction plus Sponsor and GitHub star entries. "Sponsor" opens the WeChat donation QR sheet; "Star MacButler on GitHub" opens the project repository.
-- **Adjusted Dock exit behavior**: closing the main window or pressing Cmd+Q now hides the window and removes the Dock icon while keeping the menu bar icon; the app quits only when you explicitly quit from the menu bar icon or turn off the menu bar icon. Reopening the app restores the main window and Dock icon.
+- **Battery and Power Flow cards in the menu bar monitor**: the battery card shows percentage, charging state, adapter rating, battery power/voltage/temperature and cycle count; Power Flow shows live power along Adapter/Battery → System → CPU/GPU, clearly marking estimates when no direct sensor reading exists.
+- **Redesigned menu bar popover that follows the theme**: two-column metric cards with 60-second live curves; background, strokes and text follow the selected theme and light/dark appearance; curve colors match the main app; the popover sizes naturally to its content without unnecessary scrollbars.
+- **Control Panel and menu bar tools integrated**: full tool settings are embedded in the Control Panel at the same 1180×812 size without a second window; tool pages open inside the same menu bar popover with full controls and no duplicate icon or window.
+- **Fixes**: blank app-management cover animation on first open, traffic-light buttons occasionally moving out of view, blank menu bar tool pages, wrong per-fan target in automatic performance mode, Tesla P40 compute-card handling on Dell 5810, and several one-click diagnostics false positives.
+- **Also**: iOS device backup scan in Clean Junk (unchecked by default); new ASUS K555L/X555L read-only profile (41 profiles total); customizable menu bar icon selection.
 
 ## Feature guide
 ## Feature guide
