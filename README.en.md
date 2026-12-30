@@ -8,7 +8,7 @@
 
 System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Connection
 
-![version](https://img.shields.io/badge/version-2.3.462-green)
+![version](https://img.shields.io/badge/version-2.3.463-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ Download 2.3.462**](https://github.com/yimaochem/MacButler/releases/download/v2.3.462/MacButler-2.3.462.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.462) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ Download 2.3.463**](https://github.com/yimaochem/MacButler/releases/download/v2.3.463/MacButler-2.3.463.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.463) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,14 +63,12 @@ Readings come from real hardware channels wherever the machine supports them: fa
 
 > **Data note**: GPU utilization / VRAM / encode-decode metrics depend on the corresponding driver channel and system IOAccelerator statistics. When unavailable, the UI marks "Unavailable / No reading" with the reason instead of showing invented numbers.
 
-## What's new in 2.3.462
+## What's new in 2.3.463
 
-- **Menu bar monitor refresh**: the popover is widened to 392pt, with the brand icon and bottom three shortcut buttons removed; Power Flow is centered and auto-sizes to available branches, using smooth curved ribbons whose inner glow travels left to right at a speed scaled by power.
-- **System monitor upgrades**: larger rings and a new GPU load curve — GPU on top in teal, CPU below in purple.
-- **Power and theme fixes**: added CPU core / GPU / package power readings with fallback for occasional zero samples, and the Other branch is hidden when no measured remainder exists; fixed washed-out text in light-theme menu bar tool settings and white highlights on black-blue theme cards.
-- **Driver updates and first-run permissions**: driver downloads now use mirror speed tests, parallel chunks and resumable transfers; Quick Setup also grants Accessibility and Screen Recording for the menu bar tools.
-- **Companion**: XiaoZhi AI supports press-and-hold on the pet or the default right Option / Alt key to talk and release to send; double-click the pet to toggle auto chat.
-
+- **Faster menu bar popover**: the monitor popover is prepared in the background while idle, so clicking the status item shows it immediately; measured click-to-window time is about 1 ms (previously about 111 ms on first open and 41 ms on later opens).
+- **Smoother tab switching**: when switching tool tabs, the model card and tab bar stay fixed and the content below eases downward from under the tabs; no more height jumps when Reduce Motion is enabled, and each section measures its own height so returning to System Monitor restores the right height.
+- **No password prompt for double-click cleanup**: double-clicking the menu bar icon to clear file cache now uses the passwordless channel only; if authorization is not ready, cleanup is skipped with a message instead of showing an administrator password prompt.
+- **Dock icon switch**: added a "Dock Icon" switch in Icon settings to keep or hide the Dock icon after closing the main window (shown by default).
 
 ## Feature guide
 ## Feature guide

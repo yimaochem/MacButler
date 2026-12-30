@@ -8,7 +8,7 @@
 
 系統監控 · 效能與風扇 · AlienFX 燈效 · 驅動程式更新 · 手機互聯
 
-![version](https://img.shields.io/badge/version-2.3.462-green)
+![version](https://img.shields.io/badge/version-2.3.463-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下載](https://github.com/yimaochem/MacButler/releases) · [Issues 回饋](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下載最新版 2.3.462**](https://github.com/yimaochem/MacButler/releases/download/v2.3.462/MacButler-2.3.462.dmg) · [更新說明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.462) · [更新日誌](CHANGELOG.md) · [QQ 群內下載](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下載最新版 2.3.463**](https://github.com/yimaochem/MacButler/releases/download/v2.3.463/MacButler-2.3.463.dmg) · [更新說明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.463) · [更新日誌](CHANGELOG.md) · [QQ 群內下載](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,14 +63,12 @@ Mac管家（MacButler）是一款面向黑蘋果與原裝 Mac（Intel / Apple Si
 
 > **資料口徑**：GPU 使用率 / 顯示記憶體 / 編解碼依賴對應驅動通道與系統 IOAccelerator；通道不可用時介面標示「不可用 / 無讀數」並說明原因，不顯示假數值。
 
-## 本版更新 · 2.3.462
+## 本版更新 · 2.3.463
 
-- **選單列監控升級**：彈窗寬度增至 392pt，移除頂部品牌圖示與底部三個快捷按鈕；功耗去向置中並依可用分項自適應，連線改為自然曲線緞帶，線內亮光由左向右依功耗高低變速流動。
-- **系統監控增強**：三個圓環放大，新增 GPU 負載曲線——GPU 負載在上（青色）、CPU 負載在下（紫色），便於區分。
-- **功耗與主題修復**：補齊 CPU 核心 / GPU / 整包功耗讀取與偶發 0 值回退，偵測不到餘量時不顯示「其他」；修復淺色主題選單列工具設定頁文字發白、黑藍主題卡片頂部高光異常。
-- **驅動更新與首次授權**：驅動下載統一支援鏡像測速、並行分片與斷點續傳；首次安裝快速設定一併完成選單列工具的「輔助使用」「螢幕錄製」授權。
-- **管家陪伴**：小智 AI 支援左鍵長按桌寵說話、鬆開發送，雙擊桌寵切換自動對話；預設快捷鍵改為按住右側 Option / Alt 說話、鬆開發送。
-
+- **選單列彈窗開啟更快**：改為在背景閒置時預先準備監控彈窗，點擊狀態列圖示直接定位顯示；實測從點擊到視窗顯示約 1ms（最佳化前首次約 111ms、再次約 41ms）。
+- **頁籤切換更穩定**：切換工具頁籤時頂部機型卡與頁籤列固定不動，下方內容由頁籤下方向下緩動展開；系統開啟「減少動態效果」時不再高度瞬跳閃爍，每個分區獨立量測高度，切回系統監控頁高度更準確。
+- **雙擊清理快取不再要求密碼**：雙擊選單列圖示清理檔案快取改走免密通道；授權未就緒時略過清理並提示，不再跳出管理員密碼框。
+- **程式塢圖示開關**：在圖示設定中新增「程式塢圖示」開關，可設定關閉主視窗後是否在程式塢保留圖示，預設保留。
 
 ## 功能詳解
 ## 功能詳解

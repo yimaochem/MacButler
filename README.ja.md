@@ -8,7 +8,7 @@
 
 システム監視 · パフォーマンスとファン · AlienFX ライティング · ドライバー更新 · スマートフォン連携
 
-![version](https://img.shields.io/badge/version-2.3.462-green)
+![version](https://img.shields.io/badge/version-2.3.463-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 最新版 2.3.462 をダウンロード**](https://github.com/yimaochem/MacButler/releases/download/v2.3.462/MacButler-2.3.462.dmg) · [更新情報](https://github.com/yimaochem/MacButler/releases/tag/v2.3.462) · [変更履歴](CHANGELOG.md) · [QQ グループからダウンロード](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 最新版 2.3.463 をダウンロード**](https://github.com/yimaochem/MacButler/releases/download/v2.3.463/MacButler-2.3.463.dmg) · [更新情報](https://github.com/yimaochem/MacButler/releases/tag/v2.3.463) · [変更履歴](CHANGELOG.md) · [QQ グループからダウンロード](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,14 +63,12 @@ Mac管家（MacButler）は、Hackintosh と純正 Mac（Intel / Apple Silicon�
 
 > **データ方針**：GPU 使用率 / VRAM / エンコード・デコードは対応するドライバーチャネルとシステム IOAccelerator の統計に依存します。利用不可の場合は「利用不可 / 読み取りなし」と理由を表示し、偽の数値は表示しません。
 
-## バージョン 2.3.462 の更新内容
+## バージョン 2.3.463 の更新内容
 
-- **メニューバーモニターの刷新**：ポップオーバーを 392pt に拡大し、上部のブランドアイコンと下部の 3 つのショートカットボタンを削除。電力の流れは中央揃えで利用可能な分岐に合わせて自動調整され、滑らかな曲線リボンと、電力に応じて速度が変わる左から右への発光アニメーションを採用しました。
-- **システムモニターの強化**：3 つのリングを拡大し、GPU 負荷グラフを追加（上段 GPU はティール、下段 CPU はパープル）。
-- **電力とテーマの修正**：CPU コア / GPU / パッケージ電力の読み取りと一時的な 0 値のフォールバックを追加し、余剰電力が取得できない場合は「その他」を非表示に。ライトテーマのツール設定で文字が白く見える問題と、ブラックブルーテーマのカード上部ハイライト異常を修正しました。
-- **ドライバー更新と初回権限**：ドライバーダウンロードがミラー速度測定、並列分割、レジュームに対応。初回セットアップでメニューバーツールの「アクセシビリティ」「画面収録」もまとめて許可します。
-- **コンパニオン**：小智 AI はペットまたは既定の右 Option / Alt キーを長押しして話し、離すと送信。ペットをダブルクリックすると自動会話を切り替えます。
-
+- **メニューバーポップオーバーを高速化**：アイドル時にバックグラウンドでモニターポップオーバーを事前準備し、ステータス項目をクリックすると即座に表示します。クリックからウィンドウ表示まで実測約 1ms（以前は初回約 111ms、2回目以降約 41ms）。
+- **タブ切り替えの安定化**：ツールタブを切り替えても上部のモデルカードとタブバーは固定され、下のコンテンツがタブの下から滑らかに展開します。「視差効果を減らす」が有効でも高さが急に飛ばず、各セクションが個別に高さを計測するためシステムモニターへ戻った際の高さも正確です。
+- **ダブルクリック掃除でパスワード不要**：メニューバーアイコンのダブルクリックによるファイルキャッシュ削除はパスワードレス経路のみを使用します。認証が未準備の場合は管理者パスワード欄を出さず、削除をスキップして案内を表示します。
+- **Dock アイコンの切り替え**：アイコン設定に「Dock アイコン」スイッチを追加し、メインウィンドウを閉じた後に Dock アイコンを残すか隠すかを選べます（既定は表示）。
 
 ## 機能ガイド
 ## 機能ガイド

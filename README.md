@@ -8,7 +8,7 @@
 
 系统监控 · 性能与风扇 · AlienFX 灯效 · 驱动更新 · 手机互联
 
-![version](https://img.shields.io/badge/version-2.3.462-green)
+![version](https://img.shields.io/badge/version-2.3.463-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下载](https://github.com/yimaochem/MacButler/releases) · [Issues 反馈](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下载最新版 2.3.462**](https://github.com/yimaochem/MacButler/releases/download/v2.3.462/MacButler-2.3.462.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.462) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下载最新版 2.3.463**](https://github.com/yimaochem/MacButler/releases/download/v2.3.463/MacButler-2.3.463.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.463) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,14 +63,12 @@ Mac 管家（MacButler）是一款面向黑苹果与原装 Mac（Intel / Apple S
 
 > **数据口径**：GPU 占用率 / 显存 / 编解码依赖对应驱动通道与系统 IOAccelerator；通道不可用时界面标「不可用 / 无读数」并说明原因，不显示假数值。
 
-## 本版更新 · 2.3.462
+## 本版更新 · 2.3.463
 
-- **菜单栏监控升级**：弹窗宽度增至 392pt，移除顶部品牌图标与底部三个快捷按钮；功耗去向居中并按可用分项自适应，连线改为自然曲线丝带，线内亮光从左向右按功耗高低变速流动。
-- **系统监控增强**：三个圆环放大，新增 GPU 负载曲线——GPU 负载在上（青色）、CPU 负载在下（紫色），便于区分。
-- **功耗与主题修复**：补齐 CPU 核心 / GPU / 整包功耗读取与偶发 0 值回退，检测不到余量时不显示「其他」；修复浅色主题菜单栏工具设置页文字发白、黑蓝主题卡片顶部高光异常。
-- **驱动更新与首次授权**：驱动下载统一支持镜像测速、并行分片与断点续传；首次安装快速设置一并完成菜单栏工具的「辅助功能」「屏幕录制」授权。
-- **管家陪伴**：小智 AI 支持左键长按桌宠说话、松开发送，双击桌宠切换自动对话；默认快捷键改为按住右侧 Option / Alt 说话、松开发送。
-
+- **菜单栏弹窗打开更快**：改为后台空闲时预先准备监控弹窗，点击状态栏图标直接定位显示；实测从点击到窗口显示约 1ms（优化前首次约 111ms、再次约 41ms）。
+- **页签切换更稳定**：切换工具页签时顶部机型卡与页签条固定不动，下方内容从页签下方向下缓动展开；系统开启「减弱动态效果」时不再高度瞬跳闪烁，每个分区独立测量高度，切回系统监控页高度更准确。
+- **双击清理缓存不再要求密码**：双击菜单栏图标清理文件缓存改走免密通道；授权未就绪时跳过清理并提示，不再弹出管理员密码框。
+- **程序坞图标开关**：在图标设置中新增「程序坞图标」开关，可设置关闭主窗口后是否在程序坞保留图标，默认保留。
 
 ## 功能详解
 ## 功能详解
