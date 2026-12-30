@@ -8,7 +8,7 @@
 
 系統監控 · 效能與風扇 · AlienFX 燈效 · 驅動程式更新 · 手機互聯
 
-![version](https://img.shields.io/badge/version-2.3.458-green)
+![version](https://img.shields.io/badge/version-2.3.462-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下載](https://github.com/yimaochem/MacButler/releases) · [Issues 回饋](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下載最新版 2.3.458**](https://github.com/yimaochem/MacButler/releases/download/v2.3.458/MacButler-2.3.458.dmg) · [更新說明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.458) · [更新日誌](CHANGELOG.md) · [QQ 群內下載](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下載最新版 2.3.462**](https://github.com/yimaochem/MacButler/releases/download/v2.3.462/MacButler-2.3.462.dmg) · [更新說明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.462) · [更新日誌](CHANGELOG.md) · [QQ 群內下載](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,13 +63,14 @@ Mac管家（MacButler）是一款面向黑蘋果與原裝 Mac（Intel / Apple Si
 
 > **資料口徑**：GPU 使用率 / 顯示記憶體 / 編解碼依賴對應驅動通道與系統 IOAccelerator；通道不可用時介面標示「不可用 / 無讀數」並說明原因，不顯示假數值。
 
-## 本版更新 · 2.3.458
+## 本版更新 · 2.3.462
 
-- **選單列監控彈窗新增「電池」與「功耗去向」**：電池卡顯示百分比、充電狀態、適配器功率及電池功率／電壓／溫度／循環次數；功耗去向以「適配器／電池 → 整機 → CPU／GPU」顯示即時功率，無實測時明確標示估算。
-- **選單列彈窗重做並跟隨主題**：雙欄監控卡片搭配近 60 秒即時曲線，底色、描邊與文字會跟隨主題包與深淺外觀切換；參數曲線配色與主應用一致；彈窗依內容自然高度展開，不再出現多餘捲軸。
-- **控制面板與選單列工具頁整合**：工具設定完整內嵌控制面板，維持 1180×812 不另開視窗；選單列工具頁在同一個彈窗內顯示完整控制項，不再出現第二個圖示或彈窗。
-- **修正**：應用管理封面動畫首次進入空白、主視窗紅綠燈偶發上移不可見、點擊選單列工具頁籤空白、效能模式自動檔逐風扇佔空比顯示錯誤、Dell 5810 Tesla P40 計算卡識別、一鍵診斷包多項誤報。
-- **其他**：清理垃圾新增 iOS 本機備份掃描（預設不勾選）；新增華碩 K555L／X555L 唯讀檔案（機型檔案達 41 個）；選單列圖示支援自訂選擇。
+- **選單列監控升級**：彈窗寬度增至 392pt，移除頂部品牌圖示與底部三個快捷按鈕；功耗去向置中並依可用分項自適應，連線改為自然曲線緞帶，線內亮光由左向右依功耗高低變速流動。
+- **系統監控增強**：三個圓環放大，新增 GPU 負載曲線——GPU 負載在上（青色）、CPU 負載在下（紫色），便於區分。
+- **功耗與主題修復**：補齊 CPU 核心 / GPU / 整包功耗讀取與偶發 0 值回退，偵測不到餘量時不顯示「其他」；修復淺色主題選單列工具設定頁文字發白、黑藍主題卡片頂部高光異常。
+- **驅動更新與首次授權**：驅動下載統一支援鏡像測速、並行分片與斷點續傳；首次安裝快速設定一併完成選單列工具的「輔助使用」「螢幕錄製」授權。
+- **管家陪伴**：小智 AI 支援左鍵長按桌寵說話、鬆開發送，雙擊桌寵切換自動對話；預設快捷鍵改為按住右側 Option / Alt 說話、鬆開發送。
+
 
 ## 功能詳解
 ## 功能詳解

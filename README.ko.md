@@ -8,7 +8,7 @@
 
 시스템 모니터링 · 성능 및 팬 · AlienFX 조명 · 드라이버 업데이트 · 휴대폰 연결
 
-![version](https://img.shields.io/badge/version-2.3.458-green)
+![version](https://img.shields.io/badge/version-2.3.462-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 최신 버전 2.3.458 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.458/MacButler-2.3.458.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.458) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 최신 버전 2.3.462 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.462/MacButler-2.3.462.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.462) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,13 +63,13 @@ Mac管家(MacButler)는 Hackintosh와 정품 Mac(Intel / Apple Silicon)을 위�
 
 > **데이터 기준**: GPU 사용률 / VRAM / 인코딩·디코딩은 해당 드라이버 채널과 시스템 IOAccelerator 통계에 의존합니다. 채널을 사용할 수 없으면 "사용 불가 / 읽기 없음"과 이유를 표시하며 가짜 수치를 보여주지 않습니다.
 
-## 버전 2.3.458 업데이트
+## 버전 2.3.462 업데이트
 
-- **메뉴 막대 모니터 팝오버에 "배터리"와 "전력 흐름" 추가**: 배터리 카드는 잔량, 충전 상태, 어댑터 정격, 배터리 전력·전압·온도·사이클 수를 표시합니다. 전력 흐름은 어댑터/배터리 → 본체 → CPU/GPU 순서로 실시간 전력을 보여주며, 실측값이 없는 항목은 "추정"으로 명시합니다.
-- **메뉴 막대 팝오버를 새로 디자인하고 테마 지원**: 2열 측정 카드와 최근 60초 실시간 곡선을 표시하며 배경, 테두리, 텍스트가 테마와 라이트/다크 외관을 따라갑니다. 곡선 색상은 본 앱과 통일하고, 내용에 맞춰 자연스러운 높이로 열리며 불필요한 스크롤바를 표시하지 않습니다.
-- **제어판과 메뉴 막대 도구 통합**: 도구 설정을 제어판 안에 완전히 내장하고 1180×812 크기 그대로 유지하며 별도 창을 열지 않습니다. 메뉴 막대 도구 페이지도 같은 팝오버 안에서 전체 컨트롤을 표시하며 아이콘과 창이 중복되지 않습니다.
-- **수정**: 앱 관리 커버 애니메이션이 처음에 비어 있던 문제, 창의 빨강/노랑 버튼이 위로 벗어나 보이지 않던 문제, 메뉴 막대 도구 페이지가 비어 보이던 문제, 성능 모드 자동의 팬별 목표값 표시, Dell 5810 Tesla P40 계산 카드 처리, 원클릭 진단의 여러 오탐을 수정했습니다.
-- **기타**: 정리 기능에 iOS 백업 스캔 추가(기본 미선택), ASUS K555L/X555L 읽기 전용 프로필 추가(총 41개 기종), 메뉴 막대 아이콘 사용자 지정 선택 지원.
+- **메뉴 막대 모니터 개편**: 팝오버 폭을 392pt로 넓히고 상단 브랜드 아이콘과 하단의 바로 가기 버튼 3개를 제거했습니다. 전력 흐름은 가운데 정렬되며 표시 가능한 분기 수에 맞춰 자동 조정되고, 부드러운 곡선 리본과 전력량에 따라 속도가 달라지는 왼쪽→오른쪽 발광 애니메이션을 적용했습니다.
+- **시스템 모니터 강화**: 세 개의 링을 확대하고 GPU 부하 그래프를 추가했습니다(위쪽 GPU는 청록색, 아래쪽 CPU는 보라색).
+- **전력 및 테마 수정**: CPU 코어 / GPU / 패키지 전력 읽기와 간헐적 0값 폴백을 추가했으며, 측정된 여유 전력이 없으면 '기타'를 숨깁니다. 밝은 테마의 도구 설정 글자가 하얗게 보이는 문제와 블랙블루 테마 카드 상단 하이라이트 이상을 수정했습니다.
+- **드라이버 업데이트 및 첫 실행 권한**: 드라이버 다운로드가 미러 속도 측정, 병렬 분할, 이어받기를 지원합니다. 첫 설치 빠른 설정에서 메뉴 막대 도구의 '손쉬운 사용'과 '화면 기록' 권한도 함께 요청합니다.
+- **컴패니언**: 샤오즈 AI가 펫 또는 기본 오른쪽 Option / Alt 키를 길게 눌러 말하고 떼면 전송하며, 펫을 두 번 클릭하면 자동 대화를 전환합니다.
 
 ## 기능 상세
 ## 기능 상세

@@ -8,7 +8,7 @@
 
 System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Connection
 
-![version](https://img.shields.io/badge/version-2.3.458-green)
+![version](https://img.shields.io/badge/version-2.3.462-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ Download 2.3.458**](https://github.com/yimaochem/MacButler/releases/download/v2.3.458/MacButler-2.3.458.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.458) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ Download 2.3.462**](https://github.com/yimaochem/MacButler/releases/download/v2.3.462/MacButler-2.3.462.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.462) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,13 +63,14 @@ Readings come from real hardware channels wherever the machine supports them: fa
 
 > **Data note**: GPU utilization / VRAM / encode-decode metrics depend on the corresponding driver channel and system IOAccelerator statistics. When unavailable, the UI marks "Unavailable / No reading" with the reason instead of showing invented numbers.
 
-## What's new in 2.3.458
+## What's new in 2.3.462
 
-- **Battery and Power Flow cards in the menu bar monitor**: the battery card shows percentage, charging state, adapter rating, battery power/voltage/temperature and cycle count; Power Flow shows live power along Adapter/Battery → System → CPU/GPU, clearly marking estimates when no direct sensor reading exists.
-- **Redesigned menu bar popover that follows the theme**: two-column metric cards with 60-second live curves; background, strokes and text follow the selected theme and light/dark appearance; curve colors match the main app; the popover sizes naturally to its content without unnecessary scrollbars.
-- **Control Panel and menu bar tools integrated**: full tool settings are embedded in the Control Panel at the same 1180×812 size without a second window; tool pages open inside the same menu bar popover with full controls and no duplicate icon or window.
-- **Fixes**: blank app-management cover animation on first open, traffic-light buttons occasionally moving out of view, blank menu bar tool pages, wrong per-fan target in automatic performance mode, Tesla P40 compute-card handling on Dell 5810, and several one-click diagnostics false positives.
-- **Also**: iOS device backup scan in Clean Junk (unchecked by default); new ASUS K555L/X555L read-only profile (41 profiles total); customizable menu bar icon selection.
+- **Menu bar monitor refresh**: the popover is widened to 392pt, with the brand icon and bottom three shortcut buttons removed; Power Flow is centered and auto-sizes to available branches, using smooth curved ribbons whose inner glow travels left to right at a speed scaled by power.
+- **System monitor upgrades**: larger rings and a new GPU load curve — GPU on top in teal, CPU below in purple.
+- **Power and theme fixes**: added CPU core / GPU / package power readings with fallback for occasional zero samples, and the Other branch is hidden when no measured remainder exists; fixed washed-out text in light-theme menu bar tool settings and white highlights on black-blue theme cards.
+- **Driver updates and first-run permissions**: driver downloads now use mirror speed tests, parallel chunks and resumable transfers; Quick Setup also grants Accessibility and Screen Recording for the menu bar tools.
+- **Companion**: XiaoZhi AI supports press-and-hold on the pet or the default right Option / Alt key to talk and release to send; double-click the pet to toggle auto chat.
+
 
 ## Feature guide
 ## Feature guide
