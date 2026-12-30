@@ -8,7 +8,7 @@
 
 System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Connection
 
-![version](https://img.shields.io/badge/version-2.3.463-green)
+![version](https://img.shields.io/badge/version-2.3.464-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ Download 2.3.463**](https://github.com/yimaochem/MacButler/releases/download/v2.3.463/MacButler-2.3.463.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.463) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ Download 2.3.464**](https://github.com/yimaochem/MacButler/releases/download/v2.3.464/MacButler-2.3.464.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.464) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -25,9 +25,9 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 MacButler is a native macOS system management and hardware control toolkit for Hackintosh and genuine Macs (Intel / Apple Silicon). Fifteen focused pages bring **real-time monitoring, performance modes and fan control, AlienFX lighting, driver updates, one-click diagnosis, EFI backup and phone mirroring** into one SwiftUI app with a customizable sidebar.
 
-Readings come from real hardware channels wherever the machine supports them: fans, sensors, keyboard backlight, battery and GPU telemetry. What began as hands-on tuning on Alienware laptops now covers **41 model profiles** (Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, genuine Macs and desktops). Capabilities differ by model — supported readings are shown as-is, and unavailable items are labelled "Unavailable / Not applicable" with the reason instead of invented values. One-click diagnostic bundles from other models are welcome to extend coverage.
+Readings come from real hardware channels wherever the machine supports them: fans, sensors, keyboard backlight, battery and GPU telemetry. What began as hands-on tuning on Alienware laptops now covers **44 model profiles** (Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, genuine Macs and desktops). Capabilities differ by model — supported readings are shown as-is, and unavailable items are labelled "Unavailable / Not applicable" with the reason instead of invented values. One-click diagnostic bundles from other models are welcome to extend coverage.
 
-**15** feature pages · **40** model profiles · **x86_64 + arm64** universal binary · full unit test suite passing
+**15** feature pages · **44** model profiles · **x86_64 + arm64** universal binary · full unit test suite passing
 
 > **Install tip**: if Gatekeeper blocks the first launch, right-click `Mac管家.app` → Open. The build is developer self-signed and not notarized. Full steps are in "Installation & first run" below.
 
@@ -63,12 +63,11 @@ Readings come from real hardware channels wherever the machine supports them: fa
 
 > **Data note**: GPU utilization / VRAM / encode-decode metrics depend on the corresponding driver channel and system IOAccelerator statistics. When unavailable, the UI marks "Unavailable / No reading" with the reason instead of showing invented numbers.
 
-## What's new in 2.3.463
+## What's new in 2.3.464
 
-- **Faster menu bar popover**: the monitor popover is prepared in the background while idle, so clicking the status item shows it immediately; measured click-to-window time is about 1 ms (previously about 111 ms on first open and 41 ms on later opens).
-- **Smoother tab switching**: when switching tool tabs, the model card and tab bar stay fixed and the content below eases downward from under the tabs; no more height jumps when Reduce Motion is enabled, and each section measures its own height so returning to System Monitor restores the right height.
-- **No password prompt for double-click cleanup**: double-clicking the menu bar icon to clear file cache now uses the passwordless channel only; if authorization is not ready, cleanup is skipped with a message instead of showing an administrator password prompt.
-- **Dock icon switch**: added a "Dock Icon" switch in Icon settings to keep or hide the Dock icon after closing the main window (shown by default).
+- **New model profiles**: added Colorful CVN B460M GAMING PRO, Huoying T6AD and HONOR MagicBook X16 Pro 2023 (i5-13500H), bringing the total to 44 profiles; also fixed fan-related misjudgments on Colorful B760M and Dell Inspiron 15-5568 2-in-1.
+- **Display and diagnostics fixes**: fixed single-fan HONOR laptops being shown as dual-fan, Intel integrated GPU usage staying at 0%, and AMD GPU temperature being mislabeled as NVIDIA; corrected keyboard backlight false alarms on non-Alienware models and false warnings in diagnostic bundles and boot log reading.
+- **Built-in sensor driver updated to 5.9.32**, fixing CPU temperature reading on Huoying T6AD and mirrored fan channel detection on Lenovo Legion R9000P 2023.
 
 ## Feature guide
 ## Feature guide

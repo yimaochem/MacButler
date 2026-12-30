@@ -8,7 +8,7 @@
 
 システム監視 · パフォーマンスとファン · AlienFX ライティング · ドライバー更新 · スマートフォン連携
 
-![version](https://img.shields.io/badge/version-2.3.463-green)
+![version](https://img.shields.io/badge/version-2.3.464-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 最新版 2.3.463 をダウンロード**](https://github.com/yimaochem/MacButler/releases/download/v2.3.463/MacButler-2.3.463.dmg) · [更新情報](https://github.com/yimaochem/MacButler/releases/tag/v2.3.463) · [変更履歴](CHANGELOG.md) · [QQ グループからダウンロード](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 最新版 2.3.464 をダウンロード**](https://github.com/yimaochem/MacButler/releases/download/v2.3.464/MacButler-2.3.464.dmg) · [更新情報](https://github.com/yimaochem/MacButler/releases/tag/v2.3.464) · [変更履歴](CHANGELOG.md) · [QQ グループからダウンロード](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -25,9 +25,9 @@
 
 Mac管家（MacButler）は、Hackintosh と純正 Mac（Intel / Apple Silicon）向けの macOS システム管理・ハードウェア制御ツールです。**リアルタイム監視、パフォーマンスモードとファン制御、ライティング、ドライバー更新、ワンクリック診断、EFI バックアップ、スマートフォン連携**を 1 つのネイティブ SwiftUI アプリにまとめています。全 15 ページ、サイドバーの表示項目はカスタマイズ可能です。
 
-読み取り値は可能な限り実ハードウェアのチャネルから直接取得します。ファン、センサー、キーボードバックライト、バッテリー、GPU テレメトリは機種の対応範囲に応じて提供されます。Alienware 実機での調整から始まり、現在は **41 機種のプロファイル**（Alienware、Lenovo Legion、Dell、HONOR、ASUS TUF、純正 Mac、デスクトップ）に対応しています。読み取れない項目は「利用不可 / 対象外」と理由を表示し、偽の値で埋めません。他の機種のユーザーは「ワンクリック診断」で診断パッケージを送っていただければ適応拡張に役立ちます。
+読み取り値は可能な限り実ハードウェアのチャネルから直接取得します。ファン、センサー、キーボードバックライト、バッテリー、GPU テレメトリは機種の対応範囲に応じて提供されます。Alienware 実機での調整から始まり、現在は **44 機種のプロファイル**（Alienware、Lenovo Legion、Dell、HONOR、ASUS TUF、純正 Mac、デスクトップ）に対応しています。読み取れない項目は「利用不可 / 対象外」と理由を表示し、偽の値で埋めません。他の機種のユーザーは「ワンクリック診断」で診断パッケージを送っていただければ適応拡張に役立ちます。
 
-**15** 機能ページ · **41** 機種プロファイル · **x86_64 + arm64** ユニバーサルバイナリ · 全ユニットテスト合格
+**15** 機能ページ · **44** 機種プロファイル · **x86_64 + arm64** ユニバーサルバイナリ · 全ユニットテスト合格
 
 > **インストールのヒント**：初回起動時に Gatekeeper にブロックされた場合は、`Mac管家.app` を右クリック →「開く」を選択してください。ビルドは開発者による自己署名で、公証は未取得です。詳しい手順は下の「インストールと初回起動」を参照してください。
 
@@ -63,12 +63,11 @@ Mac管家（MacButler）は、Hackintosh と純正 Mac（Intel / Apple Silicon�
 
 > **データ方針**：GPU 使用率 / VRAM / エンコード・デコードは対応するドライバーチャネルとシステム IOAccelerator の統計に依存します。利用不可の場合は「利用不可 / 読み取りなし」と理由を表示し、偽の数値は表示しません。
 
-## バージョン 2.3.463 の更新内容
+## バージョン 2.3.464 の更新内容
 
-- **メニューバーポップオーバーを高速化**：アイドル時にバックグラウンドでモニターポップオーバーを事前準備し、ステータス項目をクリックすると即座に表示します。クリックからウィンドウ表示まで実測約 1ms（以前は初回約 111ms、2回目以降約 41ms）。
-- **タブ切り替えの安定化**：ツールタブを切り替えても上部のモデルカードとタブバーは固定され、下のコンテンツがタブの下から滑らかに展開します。「視差効果を減らす」が有効でも高さが急に飛ばず、各セクションが個別に高さを計測するためシステムモニターへ戻った際の高さも正確です。
-- **ダブルクリック掃除でパスワード不要**：メニューバーアイコンのダブルクリックによるファイルキャッシュ削除はパスワードレス経路のみを使用します。認証が未準備の場合は管理者パスワード欄を出さず、削除をスキップして案内を表示します。
-- **Dock アイコンの切り替え**：アイコン設定に「Dock アイコン」スイッチを追加し、メインウィンドウを閉じた後に Dock アイコンを残すか隠すかを選べます（既定は表示）。
+- **機種プロファイル追加**：Colorful CVN B460M GAMING PRO、Huoying T6AD、HONOR MagicBook X16 Pro 2023（i5-13500H）を追加し、合計 44 機種に。Colorful B760M と Dell Inspiron 15-5568 2-in-1 のファン関連の誤判定も修正しました。
+- **表示と診断の修正**：HONOR の単ファン機種がデュアルファンと表示される問題、Intel 内蔵 GPU 使用率が 0% のままになる問題、AMD GPU の温度取得元が NVIDIA と誤表示される問題を修正。非 Alienware 機種のキーボードバックライト誤検知、診断パッケージの異常項目リストと起動ログ読み取りの誤検知も修正しました。
+- **内蔵センサードライバーを 5.9.32 に更新**：Huoying T6AD の CPU 温度読み取り、Lenovo Legion R9000P 2023 のミラーファンチャネル判定などを修正しました。
 
 ## 機能ガイド
 ## 機能ガイド

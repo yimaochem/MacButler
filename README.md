@@ -8,7 +8,7 @@
 
 系统监控 · 性能与风扇 · AlienFX 灯效 · 驱动更新 · 手机互联
 
-![version](https://img.shields.io/badge/version-2.3.463-green)
+![version](https://img.shields.io/badge/version-2.3.464-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下载](https://github.com/yimaochem/MacButler/releases) · [Issues 反馈](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下载最新版 2.3.463**](https://github.com/yimaochem/MacButler/releases/download/v2.3.463/MacButler-2.3.463.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.463) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下载最新版 2.3.464**](https://github.com/yimaochem/MacButler/releases/download/v2.3.464/MacButler-2.3.464.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.464) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -25,9 +25,9 @@
 
 Mac 管家（MacButler）是一款面向黑苹果与原装 Mac（Intel / Apple Silicon）的 macOS 系统管理与硬件控制工具。它把常用系统能力收进一个原生 SwiftUI 应用：**实时监控、性能模式与风扇调速、灯光控制、驱动更新、一键诊断、EFI 备份、手机互联**，共 15 个功能页，侧栏可自定义显隐。
 
-各项读数尽量直连真实硬件通道：风扇、传感器、键盘背光、电池与显卡遥测均按机型能力提供。项目从 Alienware 实机调校起步，现已覆盖 **41 个机型档案**（Alienware、联想拯救者、戴尔、荣耀、华硕天选、原装 Mac 及台式机）。不同机型能力不同——能读就如实显示，读不到就标「不可用 / 不适用」并说明原因，不伪装、不填假数据。欢迎其他机型用户通过「一键诊断」导出诊断包，一起把适配做全。
+各项读数尽量直连真实硬件通道：风扇、传感器、键盘背光、电池与显卡遥测均按机型能力提供。项目从 Alienware 实机调校起步，现已覆盖 **44 个机型档案**（Alienware、联想拯救者、戴尔、荣耀、华硕天选、原装 Mac 及台式机）。不同机型能力不同——能读就如实显示，读不到就标「不可用 / 不适用」并说明原因，不伪装、不填假数据。欢迎其他机型用户通过「一键诊断」导出诊断包，一起把适配做全。
 
-**15** 个功能页 · **40** 个机型档案 · **x86_64 + arm64** 通用二进制 · 全量单元测试通过
+**15** 个功能页 · **44** 个机型档案 · **x86_64 + arm64** 通用二进制 · 全量单元测试通过
 
 > **安装提示**：首次打开若被 Gatekeeper 拦截，右键 `Mac管家.app` →「打开」即可；安装包为开发者自签名、未公证。详细步骤见下方「安装与首次使用」。
 
@@ -63,12 +63,11 @@ Mac 管家（MacButler）是一款面向黑苹果与原装 Mac（Intel / Apple S
 
 > **数据口径**：GPU 占用率 / 显存 / 编解码依赖对应驱动通道与系统 IOAccelerator；通道不可用时界面标「不可用 / 无读数」并说明原因，不显示假数值。
 
-## 本版更新 · 2.3.463
+## 本版更新 · 2.3.464
 
-- **菜单栏弹窗打开更快**：改为后台空闲时预先准备监控弹窗，点击状态栏图标直接定位显示；实测从点击到窗口显示约 1ms（优化前首次约 111ms、再次约 41ms）。
-- **页签切换更稳定**：切换工具页签时顶部机型卡与页签条固定不动，下方内容从页签下方向下缓动展开；系统开启「减弱动态效果」时不再高度瞬跳闪烁，每个分区独立测量高度，切回系统监控页高度更准确。
-- **双击清理缓存不再要求密码**：双击菜单栏图标清理文件缓存改走免密通道；授权未就绪时跳过清理并提示，不再弹出管理员密码框。
-- **程序坞图标开关**：在图标设置中新增「程序坞图标」开关，可设置关闭主窗口后是否在程序坞保留图标，默认保留。
+- **新增机型档案**：补充七彩虹 CVN B460M GAMING PRO、火影 T6AD、荣耀 MagicBook X16 Pro 2023（i5-13500H）三个机型档案，机型档案总数达到 44 个；并修正七彩虹 B760M 与戴尔 Inspiron 15-5568 二合一的风扇相关误判。
+- **显示与诊断修复**：修复荣耀单风扇机型被误显示为双风扇、Intel 核显 GPU 占用率固定 0%、AMD 显卡温度来源被误标为 NVIDIA 的问题；修正非外星人机型键盘背光误报，以及诊断包异常项清单与启动日志读取误报。
+- **内置传感器驱动更新至 5.9.32**，并同步修正火影 T6AD CPU 温度、联想拯救者 R9000P 2023 风扇通道镜像识别等问题。
 
 ## 功能详解
 ## 功能详解
