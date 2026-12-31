@@ -8,7 +8,7 @@
 
 시스템 모니터링 · 성능 및 팬 · AlienFX 조명 · 드라이버 업데이트 · 휴대폰 연결
 
-![version](https://img.shields.io/badge/version-2.3.464-green)
+![version](https://img.shields.io/badge/version-2.3.475-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 최신 버전 2.3.464 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.464/MacButler-2.3.464.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.464) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 최신 버전 2.3.475 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.475/MacButler-2.3.475.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.475) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -25,9 +25,9 @@
 
 Mac管家(MacButler)는 Hackintosh와 정품 Mac(Intel / Apple Silicon)을 위한 macOS 시스템 관리 및 하드웨어 제어 도구입니다. **실시간 모니터링, 성능 모드와 팬 제어, 조명 제어, 드라이버 업데이트, 원클릭 진단, EFI 백업, 휴대폰 연결**을 하나의 네이티브 SwiftUI 앱에 담았습니다. 총 15개 기능 페이지이며 사이드바 항목은 자유롭게 표시/숨김할 수 있습니다.
 
-팬, 센서, 키보드 백라이트, 배터리, GPU 텔레메트리 등 읽기 값은 가능한 한 실제 하드웨어 채널에서 직접 가져오며 기종 지원 범위에 따라 제공됩니다. Alienware 실기 튜닝에서 출발해 현재 **44개 기종 프로필**(Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, 정품 Mac, 데스크톱)을 지원합니다. 기종마다 지원 범위가 다르며, 읽을 수 있는 값은 그대로 표시하고 읽을 수 없는 항목은 "사용 불가 / 해당 없음"과 이유를 표시하며 가짜 값으로 채우지 않습니다. 다른 기종 사용자는 "원클릭 진단"으로 진단 패키지를 보내 지원 범위 확장에 참여할 수 있습니다.
+팬, 센서, 키보드 백라이트, 배터리, GPU 텔레메트리 등 읽기 값은 가능한 한 실제 하드웨어 채널에서 직접 가져오며 기종 지원 범위에 따라 제공됩니다. Alienware 실기 튜닝에서 출발해 현재 **46개 기종 프로필**(Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, 정품 Mac, 데스크톱)을 지원합니다. 기종마다 지원 범위가 다르며, 읽을 수 있는 값은 그대로 표시하고 읽을 수 없는 항목은 "사용 불가 / 해당 없음"과 이유를 표시하며 가짜 값으로 채우지 않습니다. 다른 기종 사용자는 "원클릭 진단"으로 진단 패키지를 보내 지원 범위 확장에 참여할 수 있습니다.
 
-**15**개 기능 페이지 · **44**개 기종 프로필 · **x86_64 + arm64** 유니버설 바이너리 · 전체 단위 테스트 통과
+**15**개 기능 페이지 · **46**개 기종 프로필 · **x86_64 + arm64** 유니버설 바이너리 · 전체 단위 테스트 통과
 
 > **설치 팁**: 첫 실행 시 Gatekeeper에 의해 차단되면 `Mac管家.app`을 마우스 오른쪽 버튼으로 클릭 → "열기"를 선택하세요. 빌드는 개발자 자체 서명이며 공증되지 않았습니다. 자세한 단계는 아래 "설치 및 첫 실행"을 참고하세요.
 
@@ -63,11 +63,13 @@ Mac管家(MacButler)는 Hackintosh와 정품 Mac(Intel / Apple Silicon)을 위�
 
 > **데이터 기준**: GPU 사용률 / VRAM / 인코딩·디코딩은 해당 드라이버 채널과 시스템 IOAccelerator 통계에 의존합니다. 채널을 사용할 수 없으면 "사용 불가 / 읽기 없음"과 이유를 표시하며 가짜 수치를 보여주지 않습니다.
 
-## 버전 2.3.464 업데이트
+## 버전 2.3.475 업데이트
 
-- **기종 프로필 추가**: Colorful CVN B460M GAMING PRO, Huoying T6AD, HONOR MagicBook X16 Pro 2023(i5-13500H)을 추가해 총 44개 기종 프로필을 지원합니다. Colorful B760M과 Dell Inspiron 15-5568 2-in-1의 팬 관련 오판정도 수정했습니다.
-- **표시 및 진단 수정**: HONOR 단일 팬 기종이 듀얼 팬으로 표시되던 문제, Intel 내장 GPU 사용률이 0%로 고정되던 문제, AMD GPU 온도 출처가 NVIDIA로 잘못 표시되던 문제를 수정했습니다. 비 Alienware 기종의 키보드 백라이트 오경보와 진단 패키지의 이상 항목 목록·부팅 로그 읽기 오경보도 수정했습니다.
-- **내장 센서 드라이버를 5.9.32로 업데이트**: Huoying T6AD의 CPU 온도 읽기, Lenovo Legion R9000P 2023의 미러 팬 채널 판별 등을 수정했습니다.
+- **기본 테마 «2027 설» 적용**: 테마를 저장한 적 없는 사용자(새 설치 포함)는 진홍·금장 2027 설 테마가 기본으로 적용됩니다. 이미 테마를 선택한 사용자는 기존 선택을 유지합니다.
+- **메뉴 막대와 제어판**: 시스템 모니터에 프로세스 순위, 코어 부하, 가동 시간, 배터리 건강도, 외장 기기 배터리를 통합했습니다. 배경화면 페이지는 내장 읽기 전용 추천 미리보기를 2열 2행으로 표시하고 0.5x–1.5x 재생 속도를 지원합니다. 스타일 및 미리보기 / 메뉴 막대 및 표시 항목을 두 개의 최상위 항목으로 통합하고 CPU / GPU 팬 카드를 한 줄에 고정했으며 고해상도 화면의 여백과 잘림을 수정했습니다.
+- **수정 사항**: ⌘Q를 시스템 스크린샷 단축키로 반환했습니다. 업그레이드 시 자동 종료 스위치를 한 번 끄고 MacButler 자체를 예외로 추가해 다른 앱의 마지막 창을 닫아도 종료되지 않습니다. Dynamic Island는 껐다가 다시 켜면 정상 표시됩니다. 읽기 전용 팬 기종의 잘못된 표시, 성능 모드 문구와 상한, 데스크톱 절전 오탐, 드라이버 자가 진단 오탐을 수정했습니다.
+- **기종 지원**: Lenovo XiaoXin Pro 16 GT 2025와 Mechrevo Kuangshi X Pro 프로필을 추가(총 46개)하고 ASUS TUF GAMING B760M-PLUS D4의 팬 채널 정보를 보완했습니다. XiaoXin 듀얼 팬 미러 표시와 Alienware 전용 수정의 오적용을 수정했습니다.
+- **드라이버와 안정성**: 구형 Intel 내장 GPU OCLP 분기에서 OpenCore Legacy Patcher 확인·다운로드를 지원합니다(다운로드와 열기만 하며 EFI는 자동 수정하지 않음). 피드백 창을 단일 입력란으로 단순화했고 앱 관리의 아이콘 캐시와 스캔 콜백을 강화했습니다. 간헐적 충돌이 계속되면 시스템 충돌 보고서를 보내 주세요.
 
 ## 기능 상세
 ## 기능 상세

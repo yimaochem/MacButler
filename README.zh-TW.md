@@ -8,7 +8,7 @@
 
 系統監控 · 效能與風扇 · AlienFX 燈效 · 驅動程式更新 · 手機互聯
 
-![version](https://img.shields.io/badge/version-2.3.464-green)
+![version](https://img.shields.io/badge/version-2.3.475-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases 下載](https://github.com/yimaochem/MacButler/releases) · [Issues 回饋](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下載最新版 2.3.464**](https://github.com/yimaochem/MacButler/releases/download/v2.3.464/MacButler-2.3.464.dmg) · [更新說明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.464) · [更新日誌](CHANGELOG.md) · [QQ 群內下載](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下載最新版 2.3.475**](https://github.com/yimaochem/MacButler/releases/download/v2.3.475/MacButler-2.3.475.dmg) · [更新說明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.475) · [更新日誌](CHANGELOG.md) · [QQ 群內下載](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -63,11 +63,13 @@ Mac管家（MacButler）是一款面向黑蘋果與原裝 Mac（Intel / Apple Si
 
 > **資料口徑**：GPU 使用率 / 顯示記憶體 / 編解碼依賴對應驅動通道與系統 IOAccelerator；通道不可用時介面標示「不可用 / 無讀數」並說明原因，不顯示假數值。
 
-## 本版更新 · 2.3.464
+## 本版更新 · 2.3.475
 
-- **新增機型檔案**：補充七彩虹 CVN B460M GAMING PRO、火影 T6AD、榮耀 MagicBook X16 Pro 2023（i5-13500H）三個機型檔案，機型檔案總數達到 44 個；並修正七彩虹 B760M 與戴爾 Inspiron 15-5568 二合一的風扇相關誤判。
-- **顯示與診斷修復**：修復榮耀單風扇機型被誤顯示為雙風扇、Intel 核顯 GPU 使用率固定 0%、AMD 顯卡溫度來源被誤標為 NVIDIA 的問題；修正非外星人機型鍵盤背光誤報，以及診斷包異常項清單與啟動日誌讀取誤報。
-- **內建感測器驅動更新至 5.9.32**，並同步修正火影 T6AD CPU 溫度、聯想拯救者 R9000P 2023 風扇通道鏡像識別等問題。
+- **預設「2027 新春」主題**：未儲存過主題選擇的使用者（含新安裝）預設使用深宮紅描金側欄與新春掛飾；已手動選擇過主題的使用者保留原選擇。
+- **選單列與控制面板**：系統監控整合程序排行、核心負載、運行時間、電池與外接裝置電量；選單列桌布頁改為內建唯讀動態精選兩欄兩排預覽並支援 0.5x–1.5x 播放速度；「樣式與預覽」「選單列與顯示項」合併為兩個頂層入口，內嵌設定分類導覽移至頁頂，CPU / GPU 風扇卡固定同排，修正高解析度螢幕彈窗留白與裁切。
+- **問題修復**：釋放 ⌘Q 給系統截圖快捷鍵；關閉「自動退出」並加入自身例外，點擊其他應用程式紅色關閉按鈕不再自動退出；修復靈動島關閉後重開不顯示與懸浮窗殘留；唯讀風扇機型不再誤顯示可調速，修正效能模式唯讀文案與轉速上限、桌機睡眠誤報與驅動自檢誤報。
+- **機型適配**：新增聯想小新 Pro 16 GT 2025、機械革命曠世 X Pro 機型檔案（共 46 條），補全華碩 TUF GAMING B760M-PLUS D4 風扇通道資訊；修正小新雙風扇鏡像與 Alienware 專屬修復誤適用於其他機型。
+- **驅動與穩定性**：舊代 Intel 核顯支援 OCLP 分支檢查與下載（僅下載開啟，不自動改 EFI）；問題回報彈窗簡化為單一輸入框；應用管理加固圖示快取與掃描回呼，若仍遇偶發閃退請回報系統崩潰報告。
 
 ## 功能詳解
 ## 功能詳解

@@ -8,7 +8,7 @@
 
 System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Connection
 
-![version](https://img.shields.io/badge/version-2.3.464-green)
+![version](https://img.shields.io/badge/version-2.3.475-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ Download 2.3.464**](https://github.com/yimaochem/MacButler/releases/download/v2.3.464/MacButler-2.3.464.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.464) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ Download 2.3.475**](https://github.com/yimaochem/MacButler/releases/download/v2.3.475/MacButler-2.3.475.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.475) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -25,7 +25,7 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 MacButler is a native macOS system management and hardware control toolkit for Hackintosh and genuine Macs (Intel / Apple Silicon). Fifteen focused pages bring **real-time monitoring, performance modes and fan control, AlienFX lighting, driver updates, one-click diagnosis, EFI backup and phone mirroring** into one SwiftUI app with a customizable sidebar.
 
-Readings come from real hardware channels wherever the machine supports them: fans, sensors, keyboard backlight, battery and GPU telemetry. What began as hands-on tuning on Alienware laptops now covers **44 model profiles** (Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, genuine Macs and desktops). Capabilities differ by model — supported readings are shown as-is, and unavailable items are labelled "Unavailable / Not applicable" with the reason instead of invented values. One-click diagnostic bundles from other models are welcome to extend coverage.
+Readings come from real hardware channels wherever the machine supports them: fans, sensors, keyboard backlight, battery and GPU telemetry. What began as hands-on tuning on Alienware laptops now covers **46 model profiles** (Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, genuine Macs and desktops). Capabilities differ by model — supported readings are shown as-is, and unavailable items are labelled "Unavailable / Not applicable" with the reason instead of invented values. One-click diagnostic bundles from other models are welcome to extend coverage.
 
 **15** feature pages · **44** model profiles · **x86_64 + arm64** universal binary · full unit test suite passing
 
@@ -63,11 +63,13 @@ Readings come from real hardware channels wherever the machine supports them: fa
 
 > **Data note**: GPU utilization / VRAM / encode-decode metrics depend on the corresponding driver channel and system IOAccelerator statistics. When unavailable, the UI marks "Unavailable / No reading" with the reason instead of showing invented numbers.
 
-## What's new in 2.3.464
+## What's new in 2.3.475
 
-- **New model profiles**: added Colorful CVN B460M GAMING PRO, Huoying T6AD and HONOR MagicBook X16 Pro 2023 (i5-13500H), bringing the total to 44 profiles; also fixed fan-related misjudgments on Colorful B760M and Dell Inspiron 15-5568 2-in-1.
-- **Display and diagnostics fixes**: fixed single-fan HONOR laptops being shown as dual-fan, Intel integrated GPU usage staying at 0%, and AMD GPU temperature being mislabeled as NVIDIA; corrected keyboard backlight false alarms on non-Alienware models and false warnings in diagnostic bundles and boot log reading.
-- **Built-in sensor driver updated to 5.9.32**, fixing CPU temperature reading on Huoying T6AD and mirrored fan channel detection on Lenovo Legion R9000P 2023.
+- **New default theme — 2027 Lunar New Year**: fresh installs and users who have never saved a theme now start with the crimson-and-gold 2027 Lunar New Year theme; users who already picked a theme keep their choice.
+- **Menu bar & Control Panel**: System Monitor brings process rankings, core load, uptime, battery health and peripheral battery into one popover; the wallpapers page uses built-in read-only two-column featured previews with 0.5x–1.5x playback speed; Style & Preview and Menu Bar & Display Items are merged into two top-level entries, CPU / GPU fan cards stay on one row, and high-resolution popover clipping is fixed.
+- **Fixes**: ⌘Q is released back to the system screenshot shortcut; Auto Quit is turned off once on upgrade and MacButler is excluded, so closing another app's last window no longer quits it; Dynamic Island now reappears after toggling off and on; read-only fan models no longer show adjustable controls, with corrected read-only labels, RPM limits, desktop sleep and driver self-check false alarms.
+- **Model support**: added Lenovo XiaoXin Pro 16 GT 2025 and Mechrevo Kuangshi X Pro profiles (46 in total) and completed fan-channel data for ASUS TUF GAMING B760M-PLUS D4; fixed mirrored dual-fan readings on XiaoXin and narrowed Alienware-specific fixes to the intended models.
+- **Drivers & stability**: legacy Intel iGPU OCLP branch can check and download OpenCore Legacy Patcher (download/open only, no automatic EFI changes); the feedback dialog is simplified to one input; App Manager hardens icon caching and scan callbacks — if occasional crashes persist, please share a system crash report.
 
 ## Feature guide
 ## Feature guide

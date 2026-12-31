@@ -8,7 +8,7 @@
 
 システム監視 · パフォーマンスとファン · AlienFX ライティング · ドライバー更新 · スマートフォン連携
 
-![version](https://img.shields.io/badge/version-2.3.464-green)
+![version](https://img.shields.io/badge/version-2.3.475-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@
 
 [简体中文](README.md) · [English](README.en.md) · [繁體中文](README.zh-TW.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 最新版 2.3.464 をダウンロード**](https://github.com/yimaochem/MacButler/releases/download/v2.3.464/MacButler-2.3.464.dmg) · [更新情報](https://github.com/yimaochem/MacButler/releases/tag/v2.3.464) · [変更履歴](CHANGELOG.md) · [QQ グループからダウンロード](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 最新版 2.3.475 をダウンロード**](https://github.com/yimaochem/MacButler/releases/download/v2.3.475/MacButler-2.3.475.dmg) · [更新情報](https://github.com/yimaochem/MacButler/releases/tag/v2.3.475) · [変更履歴](CHANGELOG.md) · [QQ グループからダウンロード](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -25,7 +25,7 @@
 
 Mac管家（MacButler）は、Hackintosh と純正 Mac（Intel / Apple Silicon）向けの macOS システム管理・ハードウェア制御ツールです。**リアルタイム監視、パフォーマンスモードとファン制御、ライティング、ドライバー更新、ワンクリック診断、EFI バックアップ、スマートフォン連携**を 1 つのネイティブ SwiftUI アプリにまとめています。全 15 ページ、サイドバーの表示項目はカスタマイズ可能です。
 
-読み取り値は可能な限り実ハードウェアのチャネルから直接取得します。ファン、センサー、キーボードバックライト、バッテリー、GPU テレメトリは機種の対応範囲に応じて提供されます。Alienware 実機での調整から始まり、現在は **44 機種のプロファイル**（Alienware、Lenovo Legion、Dell、HONOR、ASUS TUF、純正 Mac、デスクトップ）に対応しています。読み取れない項目は「利用不可 / 対象外」と理由を表示し、偽の値で埋めません。他の機種のユーザーは「ワンクリック診断」で診断パッケージを送っていただければ適応拡張に役立ちます。
+読み取り値は可能な限り実ハードウェアのチャネルから直接取得します。ファン、センサー、キーボードバックライト、バッテリー、GPU テレメトリは機種の対応範囲に応じて提供されます。Alienware 実機での調整から始まり、現在は **46 機種のプロファイル**（Alienware、Lenovo Legion、Dell、HONOR、ASUS TUF、純正 Mac、デスクトップ）に対応しています。読み取れない項目は「利用不可 / 対象外」と理由を表示し、偽の値で埋めません。他の機種のユーザーは「ワンクリック診断」で診断パッケージを送っていただければ適応拡張に役立ちます。
 
 **15** 機能ページ · **44** 機種プロファイル · **x86_64 + arm64** ユニバーサルバイナリ · 全ユニットテスト合格
 
@@ -63,11 +63,13 @@ Mac管家（MacButler）は、Hackintosh と純正 Mac（Intel / Apple Silicon�
 
 > **データ方針**：GPU 使用率 / VRAM / エンコード・デコードは対応するドライバーチャネルとシステム IOAccelerator の統計に依存します。利用不可の場合は「利用不可 / 読み取りなし」と理由を表示し、偽の数値は表示しません。
 
-## バージョン 2.3.464 の更新内容
+## バージョン 2.3.475 の更新内容
 
-- **機種プロファイル追加**：Colorful CVN B460M GAMING PRO、Huoying T6AD、HONOR MagicBook X16 Pro 2023（i5-13500H）を追加し、合計 44 機種に。Colorful B760M と Dell Inspiron 15-5568 2-in-1 のファン関連の誤判定も修正しました。
-- **表示と診断の修正**：HONOR の単ファン機種がデュアルファンと表示される問題、Intel 内蔵 GPU 使用率が 0% のままになる問題、AMD GPU の温度取得元が NVIDIA と誤表示される問題を修正。非 Alienware 機種のキーボードバックライト誤検知、診断パッケージの異常項目リストと起動ログ読み取りの誤検知も修正しました。
-- **内蔵センサードライバーを 5.9.32 に更新**：Huoying T6AD の CPU 温度読み取り、Lenovo Legion R9000P 2023 のミラーファンチャネル判定などを修正しました。
+- **デフォルトテーマを「2027 新春」に変更**：テーマを保存したことがないユーザー（新規インストールを含む）は深紅と金の 2027 新春テーマがデフォルトになります。すでにテーマを選んだユーザーはその設定を保持します。
+- **メニューバーとコントロールパネル**：システム監視にプロセスランキング、コア負荷、稼働時間、バッテリー残量、外付けデバイスのバッテリーを統合。壁紙ページは内蔵の読み取り専用おすすめプレビューを 2 列 2 行で表示し、0.5x–1.5x の再生速度に対応。スタイルとプレビュー／メニューバーと表示項目を 2 つのトップレベル項目に統合し、CPU / GPU ファンカードを同じ行に固定、高解像度画面での余白と切れを修正しました。
+- **修正**：⌘Q をシステムのスクリーンショットショートカットに返却。自動終了スイッチをアップグレード時に一度オフにし MacButler 自身を除外したことで、他アプリの最後のウィンドウを閉じても終了しなくなりました。Dynamic Island はオフからオンに戻すと再表示されます。読み取り専用ファン機種の誤表示、パフォーマンスモードの表記と上限、デスクトップのスリープ誤報、ドライバー自己診断の誤報を修正しました。
+- **機種対応**：Lenovo XiaoXin Pro 16 GT 2025 と Mechrevo Kuangshi X Pro のプロファイルを追加（全 46 件）、ASUS TUF GAMING B760M-PLUS D4 のファンチャネル情報を補完。XiaoXin のデュアルファン鏡像表示と Alienware 専用修正の誤適用を修正しました。
+- **ドライバーと安定性**：旧世代 Intel 内蔵 GPU の OCLP ブランチで OpenCore Legacy Patcher の確認とダウンロードに対応（ダウンロードと表示のみ、EFI は自動変更しません）。フィードバックダイアログを単一入力欄に簡略化。アプリ管理のアイコンキャッシュとスキャンコールバックを強化しました。偶発的なクラッシュが続く場合はシステムのクラッシュレポートをお送りください。
 
 ## 機能ガイド
 ## 機能ガイド
