@@ -8,7 +8,7 @@
 
 System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Connection
 
-![version](https://img.shields.io/badge/version-2.3.475-green)
+![version](https://img.shields.io/badge/version-2.3.483-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -17,7 +17,7 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 [简体中文](README.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ Download 2.3.475**](https://github.com/yimaochem/MacButler/releases/download/v2.3.475/MacButler-2.3.475.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.475) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ Download 2.3.483**](https://github.com/yimaochem/MacButler/releases/download/v2.3.483/MacButler-2.3.483.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.483) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -25,9 +25,9 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 MacButler is a native macOS system management and hardware control toolkit for Hackintosh and genuine Macs (Intel / Apple Silicon). Fifteen focused pages bring **real-time monitoring, performance modes and fan control, AlienFX lighting, driver updates, one-click diagnosis, EFI backup and phone mirroring** into one SwiftUI app with a customizable sidebar.
 
-Readings come from real hardware channels wherever the machine supports them: fans, sensors, keyboard backlight, battery and GPU telemetry. What began as hands-on tuning on Alienware laptops now covers **46 model profiles** (Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, genuine Macs and desktops). Capabilities differ by model — supported readings are shown as-is, and unavailable items are labelled "Unavailable / Not applicable" with the reason instead of invented values. One-click diagnostic bundles from other models are welcome to extend coverage.
+Readings come from real hardware channels wherever the machine supports them: fans, sensors, keyboard backlight, battery and GPU telemetry. What began as hands-on tuning on Alienware laptops now covers **47 model profiles** (Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, genuine Macs and desktops). Capabilities differ by model — supported readings are shown as-is, and unavailable items are labelled "Unavailable / Not applicable" with the reason instead of invented values. One-click diagnostic bundles from other models are welcome to extend coverage.
 
-**15** feature pages · **44** model profiles · **x86_64 + arm64** universal binary · full unit test suite passing
+**15** feature pages · **47** model profiles · **x86_64 + arm64** universal binary · full unit test suite passing
 
 > **Install tip**: if Gatekeeper blocks the first launch, right-click `Mac管家.app` → Open. The build is developer self-signed and not notarized. Full steps are in "Installation & first run" below.
 
@@ -46,7 +46,7 @@ Readings come from real hardware channels wherever the machine supports them: fa
 <tr><th width="100">Group</th><th width="200">Feature</th><th width="560">What it does</th></tr>
 <tr><td width="100"><b>Monitor</b></td><td width="200"><b>System Overview</b><br><b>Real-time Monitor</b><br><b>One-click Diagnosis</b></td><td width="560">One-screen view of the model, CPU / GPU, fans, battery, disk and sampling-chain status.<br>15-minute temperature curves, live network throughput and process ranking; sampling stops after leaving the page.<br>Read-only check of system, tuning and driver channels, with reasons when a channel is unavailable.</td></tr>
 <tr><td width="100"><b>Tune</b></td><td width="200"><b>Performance Modes</b><br><b>Lighting Control</b><br><b>Control Panel</b><br><b>Privacy Protection</b><br><b>Network Repair</b></td><td width="560">Five thermal modes, smart automatic shifting, and manual / max fan control.<br>AlienFX zones for laptop, keyboard and mouse, brightness, mouse bindings and DPI.<br>Configure the menu-bar item, displayed metrics, ordering and live preview.<br>Cloudflare bandwidth test, read-only network diagnosis and item-by-item reversible fixes.<br>Camera / microphone / screen / automation protection switches, live status and local access history; common permission management, with records kept on this Mac only.</td></tr>
-<tr><td width="100"><b>Maintain</b></td><td width="200"><b>Cleanup</b><br><b>App Management</b><br><b>Driver Updates</b><br><b>Backup Center</b></td><td width="560">Scan system / browser / developer caches and logs, and release file cache.<br>Browse apps by size, reveal or uninstall them, and check available updates.<br>Check and update NullMoth / WhateverXe, and inspect AMD drivers plus NootedRed / NootRX state.<br>Read-only OC-ESP EFI backup, plus folder / APFS container imaging.</td></tr>
+<tr><td width="100"><b>Maintain</b></td><td width="200"><b>Cleanup</b><br><b>App Management</b><br><b>Driver Updates</b><br><b>Backup Center</b></td><td width="560">Scan system / browser / developer caches and logs, and release file cache.<br>Browse apps by size, reveal or uninstall them, and check available updates.<br>Update the MacButlerEC sensor driver plus NullMoth / WhateverXe / XeGfx drivers, check the legacy Intel iGPU OCLP branch, and review AMD driver, NootedRed / NootRX status.<br>Read-only OC-ESP EFI backup, plus folder / APFS container imaging.</td></tr>
 <tr><td width="100"><b>System</b></td><td width="200"><b>Phone Connection</b><br><b>Advanced Features</b><br><b>Settings</b></td><td width="560">Wired or wireless mirroring and control, desktop mode, screenshots and clipboard.<br>Display, boot, performance and input fixes with current state and rollback guidance.<br>Launch at login, sampling interval, alert thresholds, sidebar customization and diagnostics export.</td></tr>
 </table>
 
@@ -63,15 +63,16 @@ Readings come from real hardware channels wherever the machine supports them: fa
 
 > **Data note**: GPU utilization / VRAM / encode-decode metrics depend on the corresponding driver channel and system IOAccelerator statistics. When unavailable, the UI marks "Unavailable / No reading" with the reason instead of showing invented numbers.
 
-## What's new in 2.3.475
+## What's new in 2.3.483
 
-- **New default theme — 2027 Lunar New Year**: fresh installs and users who have never saved a theme now start with the crimson-and-gold 2027 Lunar New Year theme; users who already picked a theme keep their choice.
-- **Menu bar & Control Panel**: System Monitor brings process rankings, core load, uptime, battery health and peripheral battery into one popover; the wallpapers page uses built-in read-only two-column featured previews with 0.5x–1.5x playback speed; Style & Preview and Menu Bar & Display Items are merged into two top-level entries, CPU / GPU fan cards stay on one row, and high-resolution popover clipping is fixed.
-- **Fixes**: ⌘Q is released back to the system screenshot shortcut; Auto Quit is turned off once on upgrade and MacButler is excluded, so closing another app's last window no longer quits it; Dynamic Island now reappears after toggling off and on; read-only fan models no longer show adjustable controls, with corrected read-only labels, RPM limits, desktop sleep and driver self-check false alarms.
-- **Model support**: added Lenovo XiaoXin Pro 16 GT 2025 and Mechrevo Kuangshi X Pro profiles (46 in total) and completed fan-channel data for ASUS TUF GAMING B760M-PLUS D4; fixed mirrored dual-fan readings on XiaoXin and narrowed Alienware-specific fixes to the intended models.
-- **Drivers & stability**: legacy Intel iGPU OCLP branch can check and download OpenCore Legacy Patcher (download/open only, no automatic EFI changes); the feedback dialog is simplified to one input; App Manager hardens icon caching and scan callbacks — if occasional crashes persist, please share a system crash report.
+- **Driver updates**: added the XeGfx Intel iGPU driver branch with auto-detection, update checks, install, uninstall and rollback; faster Driver Updates page loading and sensor status reads.
+- **Sensor driver**: renamed to MacButlerEC, with one-click migration for users of the previous driver and automatic cleanup of legacy driver settings and historical backup leftovers on install or update.
+- **Menu bar & Dynamic Island**: with Dynamic Island enabled and the numeric style selected, values now appear to the left of the island and are no longer hidden; the icon style keeps its default position; up to 12 metrics are shown, new users default to the Alienware breathing-light style, and the settings page action bar stays fixed at the bottom.
+- **Control Panel**: returning to the Control Panel after saving now restores the last subpage; retired System and Power toggles are removed.
+- **Languages & compatibility**: 18 interface languages with instant switching; adaptive window layout for low-resolution displays; 47 model profiles, including read-only ASUS K555L / X555L and TERRANS S5 profiles.
+- **Experience & fixes**: added the Wish Pool and a Generate Diagnostics entry in the app menu; fixed XeGfx misdetection and incorrect version buttons; moved Exit to ⌥⌘Q so ⌘Q stays available for screenshots; background animations and sampling pause to reduce resource use.
+- **Known issues**: models without on-device write verification remain read-only for fan control; a few long sentences and technical terms may still read awkwardly in some translations.
 
-## Feature guide
 ## Feature guide
 
 ### Monitor
@@ -198,10 +199,11 @@ App size, locating and uninstalling.
 
 Driver version detection and download.
 
+- **Sensor Driver** (MacButlerEC): built-in fan and sensor driver showing installed version and load state; one-click install, update and uninstall, with automatic migration and cleanup from the previous driver (restart to take effect).
 - **NVIDIA Driver Updates** (NullMoth): installed vs latest version, release date, release notes; check now, open release page; auto-checks every 6 hours.
-- **Intel iGPU Driver Updates** (WhateverXe): installed / latest version, graphics component pairing, skip-gputicks patch, hybrid mode state.
+- **Intel iGPU Driver Updates** (WhateverXe / XeGfx): choose between XeGfx and WhateverXe branches with auto-detection, update checks, install, uninstall and rollback; shows installed / latest version, graphics component pairing, skip-gputicks patch, hybrid mode state, and supports legacy iGPU OCLP branch checks and downloads.
 - **AMD graphics status**: detects native drivers, NootRX (RX 6700 / 6750) or NootedRed (APU iGPU) requirements by GPU model, showing load and acceleration state; NootedRed offers update checks and NootRX shows injection guidance (never modifies EFI automatically).
-- **Driver components**: lists NullMoth kexts and WhateverXe components with versions and load state, plus "loaded n / total".
+- **Driver components**: lists MacButlerEC, NullMoth kexts and WhateverXe / XeGfx components with versions and load state, plus "loaded n / total".
 - Installing requires administrator authorization: compile first, then write, roll back automatically on failure; supports resume and one-click repair of missing components.
 
 #### Backup Center
