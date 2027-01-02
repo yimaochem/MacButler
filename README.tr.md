@@ -8,7 +8,7 @@
 
 Sistem izleyici · Fan kontrolü · AlienFX aydınlatma · Sürücü yönetimi · Telefon bağlantısı
 
-![version](https://img.shields.io/badge/version-2.3.483-green)
+![version](https://img.shields.io/badge/version-2.3.486-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -18,7 +18,7 @@ Sistem izleyici · Fan kontrolü · AlienFX aydınlatma · Sürücü yönetimi �
 [简体中文](README.md) · [繁體中文（台灣）](README.zh-TW.md) · [繁體中文（香港）](README.zh-HK.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Català](README.ca.md) · [Türkçe](README.tr.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Čeština](README.cs.md) · [Slovenčina](README.sk.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 2.3.483 indir 2.3.483**](https://github.com/yimaochem/MacButler/releases/download/v2.3.483/MacButler-2.3.483.dmg) · [Sürüm notları](https://github.com/yimaochem/MacButler/releases/tag/v2.3.483) · [Değişiklik günlüğü](CHANGELOG.md)
+[**⬇️ 2.3.486 indir**](https://github.com/yimaochem/MacButler/releases/download/v2.3.486/MacButler-2.3.486.dmg) · [Sürüm notları](https://github.com/yimaochem/MacButler/releases/tag/v2.3.486) · [Değişiklik günlüğü](CHANGELOG.md)
 
 </div>
 
@@ -26,7 +26,7 @@ Sistem izleyici · Fan kontrolü · AlienFX aydınlatma · Sürücü yönetimi �
 
 ## Genel bakış
 
-MacButler (Mac管家), macOS için yerel SwiftUI tabanlı bir araçtır; gerçek zamanlı izleme, performans modları, fan kontrolü, AlienFX aydınlatma, sürücü güncelleme, tanılama, EFI yedeği ve telefon bağlantısını 15 sayfada birleştirir. Değerler gerçek donanım kanallarından gelir; kullanılamayan öğeler uydurma sayılar yerine nedeniyle gösterilir. 47 model profili desteklenir.
+MacButler (Mac管家), macOS için yerel SwiftUI tabanlı bir araçtır; gerçek zamanlı izleme, performans modları, fan kontrolü, AlienFX aydınlatma, sürücü güncelleme, tanılama, EFI yedeği ve telefon bağlantısını 15 sayfada birleştirir. Değerler gerçek donanım kanallarından gelir; kullanılamayan öğeler uydurma sayılar yerine nedeniyle gösterilir. 48 model profili desteklenir.
 
 - **İzle**: sistem özeti, 15 dakikalık eğriler, canlı ağ, diskler ve işlem sıralaması.
 - **Ayarla**: beş performans/fan modu, manuel kontrol, aydınlatma, menü çubuğu ve gizlilik.

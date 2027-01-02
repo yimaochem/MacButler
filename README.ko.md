@@ -8,7 +8,7 @@
 
 시스템 모니터링 · 성능 및 팬 · AlienFX 조명 · 드라이버 업데이트 · 휴대폰 연결
 
-![version](https://img.shields.io/badge/version-2.3.483-green)
+![version](https://img.shields.io/badge/version-2.3.486-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -18,7 +18,7 @@
 [简体中文](README.md) · [繁體中文（台灣）](README.zh-TW.md) · [繁體中文（香港）](README.zh-HK.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Català](README.ca.md) · [Türkçe](README.tr.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Čeština](README.cs.md) · [Slovenčina](README.sk.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 최신 버전 2.3.483 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.483/MacButler-2.3.483.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.483) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 최신 버전 2.3.486 다운로드**](https://github.com/yimaochem/MacButler/releases/download/v2.3.486/MacButler-2.3.486.dmg) · [업데이트 노트](https://github.com/yimaochem/MacButler/releases/tag/v2.3.486) · [변경 로그](CHANGELOG.md) · [QQ 그룹에서 다운로드](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -26,9 +26,9 @@
 
 Mac管家(MacButler)는 Hackintosh와 정품 Mac(Intel / Apple Silicon)을 위한 macOS 시스템 관리 및 하드웨어 제어 도구입니다. **실시간 모니터링, 성능 모드와 팬 제어, 조명 제어, 드라이버 업데이트, 원클릭 진단, EFI 백업, 휴대폰 연결**을 하나의 네이티브 SwiftUI 앱에 담았습니다. 총 15개 기능 페이지이며 사이드바 항목은 자유롭게 표시/숨김할 수 있습니다.
 
-팬, 센서, 키보드 백라이트, 배터리, GPU 텔레메트리 등 읽기 값은 가능한 한 실제 하드웨어 채널에서 직접 가져오며 기종 지원 범위에 따라 제공됩니다. Alienware 실기 튜닝에서 출발해 현재 **47개 기종 프로필**(Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, 정품 Mac, 데스크톱)을 지원합니다. 기종마다 지원 범위가 다르며, 읽을 수 있는 값은 그대로 표시하고 읽을 수 없는 항목은 "사용 불가 / 해당 없음"과 이유를 표시하며 가짜 값으로 채우지 않습니다. 다른 기종 사용자는 "원클릭 진단"으로 진단 패키지를 보내 지원 범위 확장에 참여할 수 있습니다.
+팬, 센서, 키보드 백라이트, 배터리, GPU 텔레메트리 등 읽기 값은 가능한 한 실제 하드웨어 채널에서 직접 가져오며 기종 지원 범위에 따라 제공됩니다. Alienware 실기 튜닝에서 출발해 현재 **48개 기종 프로필**(Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, 정품 Mac, 데스크톱)을 지원합니다. 기종마다 지원 범위가 다르며, 읽을 수 있는 값은 그대로 표시하고 읽을 수 없는 항목은 "사용 불가 / 해당 없음"과 이유를 표시하며 가짜 값으로 채우지 않습니다. 다른 기종 사용자는 "원클릭 진단"으로 진단 패키지를 보내 지원 범위 확장에 참여할 수 있습니다.
 
-**15**개 기능 페이지 · **47**개 기종 프로필 · **x86_64 + arm64** 유니버설 바이너리 · 전체 단위 테스트 통과
+**15**개 기능 페이지 · **48**개 기종 프로필 · **x86_64 + arm64** 유니버설 바이너리 · 전체 단위 테스트 통과
 
 > **설치 팁**: 첫 실행 시 Gatekeeper에 의해 차단되면 `Mac管家.app`을 마우스 오른쪽 버튼으로 클릭 → "열기"를 선택하세요. 빌드는 개발자 자체 서명이며 공증되지 않았습니다. 자세한 단계는 아래 "설치 및 첫 실행"을 참고하세요.
 
@@ -64,15 +64,14 @@ Mac管家(MacButler)는 Hackintosh와 정품 Mac(Intel / Apple Silicon)을 위�
 
 > **데이터 기준**: GPU 사용률 / VRAM / 인코딩·디코딩은 해당 드라이버 채널과 시스템 IOAccelerator 통계에 의존합니다. 채널을 사용할 수 없으면 "사용 불가 / 읽기 없음"과 이유를 표시하며 가짜 수치를 보여주지 않습니다.
 
-## 버전 2.3.483 업데이트
+## 버전 2.3.486 업데이트
 
-- **드라이버 업데이트**: XeGfx Intel 내장 GPU 드라이버 분기를 추가해 자동 인식, 업데이트 확인, 설치, 제거, 롤백을 지원하며 드라이버 업데이트 페이지 로딩과 센서 상태 읽기 속도를 개선했습니다.
-- **센서 드라이버**: MacButlerEC로 이름을 변경하고 이전 드라이버 사용자를 위한 원클릭 마이그레이션과 설치·업데이트 시 이전 설정 및 기록 백업 잔여물 자동 정리를 지원합니다.
-- **메뉴 막대와 Dynamic Island**: Dynamic Island를 켜고 '숫자' 스타일을 사용하면 숫자가 섬 왼쪽에 표시되어 가려지지 않습니다. 아이콘 스타일은 기본 위치를 유지합니다. 최대 12개 항목을 표시하며 신규 사용자는 Alienware 브리딩 라이트 스타일이 기본이고, 설정 페이지 하단 작업 막대가 항상 표시됩니다.
-- **제어판**: 저장 후 다른 페이지로 이동했다가 돌아와도 마지막으로 조정한 하위 페이지를 유지합니다. 사용 중지된 '시스템', '전원' 스위치를 제거했습니다.
-- **다국어와 호환성**: 18개 언어 인터페이스 즉시 전환, 저해상도 화면을 위한 창 자동 조정, 47개 기종 프로필(읽기 전용 ASUS K555L / X555L, TERRANS S5 등 추가)을 지원합니다.
-- **환경 개선 및 수정**: 소원함과 앱 메뉴의 '진단 패키지 생성'을 추가했습니다. XeGfx 오인식과 버전 버튼 오류를 수정했습니다. 종료 단축키를 ⌥⌘Q로 변경해 시스템 스크린샷 ⌘Q를 확보했고, 백그라운드 애니메이션과 샘플링을 일시 중지해 자원 사용을 줄였습니다.
-- **알려진 문제**: 실기 쓰기 검증이 완료되지 않은 기종은 팬 제어가 계속 읽기 전용입니다. 일부 긴 문장과 전문 용어 번역이 다소 딱딱할 수 있습니다.
+- **AirDrop(AWDL) 원클릭 설치**: 고급 기능에 'AirDrop'을 추가하고 호환 드라이버와 설치 / 복원 스크립트를 내장했습니다. Intel BE200 / BE201 + OpenCore, macOS 15.4 이상 26 미만이 대상입니다. 부팅 설정을 백업하고 쓰기 후 읽기 검증과 실패 시 자동 롤백을 수행하며 활성 상태를 실시간으로 표시합니다.
+- **메뉴 막대와 팝오버**: 숫자 스타일은 각 지표의 최대값 템플릿으로 폭을 측정해 캐시하므로 값이 변해도 메뉴 막대가 흔들리지 않습니다. 모든 지표를 선택할 수 있고 상태 막대는 최대 12개, 팝오버는 선택한 전체 지표를 표시합니다. 제어판은 기본적으로 도구 목록 홈으로 돌아갑니다.
+- **드라이버 페이지와 성능**: 드라이버 업데이트 페이지를 지연 로딩하고 짧은 캐시와 백그라운드 예열을 적용해 스크롤과 화면 전환이 부드러워졌습니다. XeGfx 설치 후 미로드로 오인되던 문제를 수정해 기능 카운트를 36/36으로 복구했습니다.
+- **기종과 호환성**: Lenovo Legion Y7000 2019 기종 프로필 추가(총 48개), Pascal MX350 분기 인식, ASUS Aura 메인보드 조명, macOS 13 호환성 개선.
+- **데이터 수집과 팬**: 167개 SMC 알려진 키와 범위 검증을 정리했습니다. 가상 팬 채널은 실제 존재하는 채널만 노출해 미러 또는 범위 밖 가짜 회전수를 제거했습니다. GPU 팬 텔레메트리 소스를 통일하고 배터리 읽기는 백그라운드 비동기 갱신으로 변경했습니다.
+- **알려진 문제**: 실기 쓰기 검증이 완료되지 않은 기종은 팬 제어가 읽기 전용으로 유지됩니다. AirDrop 원클릭 설치는 위 네트워크 카드, 부트로더, macOS 범위에서만 지원됩니다.
 
 ## 기능 상세
 

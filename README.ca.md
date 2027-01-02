@@ -8,7 +8,7 @@
 
 Monitor del sistema · Control de ventiladors · Il·luminació AlienFX · Gestor de controladors · Connexió amb el telèfon
 
-![version](https://img.shields.io/badge/version-2.3.483-green)
+![version](https://img.shields.io/badge/version-2.3.486-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -18,7 +18,7 @@ Monitor del sistema · Control de ventiladors · Il·luminació AlienFX · Gesto
 [简体中文](README.md) · [繁體中文（台灣）](README.zh-TW.md) · [繁體中文（香港）](README.zh-HK.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Català](README.ca.md) · [Türkçe](README.tr.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Čeština](README.cs.md) · [Slovenčina](README.sk.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ Descarrega 2.3.483 2.3.483**](https://github.com/yimaochem/MacButler/releases/download/v2.3.483/MacButler-2.3.483.dmg) · [Notes de la versió](https://github.com/yimaochem/MacButler/releases/tag/v2.3.483) · [Registre de canvis](CHANGELOG.md)
+[**⬇️ Descarrega 2.3.486**](https://github.com/yimaochem/MacButler/releases/download/v2.3.486/MacButler-2.3.486.dmg) · [Notes de la versió](https://github.com/yimaochem/MacButler/releases/tag/v2.3.486) · [Registre de canvis](CHANGELOG.md)
 
 </div>
 
@@ -26,7 +26,7 @@ Monitor del sistema · Control de ventiladors · Il·luminació AlienFX · Gesto
 
 ## Visió general
 
-MacButler (Mac管家) és una eina nativa en SwiftUI per a macOS que reuneix monitoratge en temps real, modes de rendiment, control de ventiladors, il·luminació AlienFX, actualització de controladors, diagnòstic, còpia de seguretat de l’EFI i connexió amb el telèfon en 15 pàgines. Les dades provenen de canals reals del maquinari; el que no està disponible s’indica amb el motiu en lloc de xifres inventades. Inclou 47 perfils de model.
+MacButler (Mac管家) és una eina nativa en SwiftUI per a macOS que reuneix monitoratge en temps real, modes de rendiment, control de ventiladors, il·luminació AlienFX, actualització de controladors, diagnòstic, còpia de seguretat de l’EFI i connexió amb el telèfon en 15 pàgines. Les dades provenen de canals reals del maquinari; el que no està disponible s’indica amb el motiu en lloc de xifres inventades. Inclou 48 perfils de model.
 
 - **Monitorar**: resum del sistema, corbes de 15 minuts, xarxa en directe, discs i rànquing de processos.
 - **Ajustar**: cinc modes de rendiment/ventilació, control manual, il·luminació, barra de menús i privadesa.

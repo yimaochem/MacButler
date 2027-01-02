@@ -8,7 +8,7 @@
 
 系統監控 · 效能與風扇 · AlienFX 燈效 · 驅動程式更新 · 手機互聯
 
-![version](https://img.shields.io/badge/version-2.3.483-green)
+![version](https://img.shields.io/badge/version-2.3.486-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -18,7 +18,7 @@
 [简体中文](README.md) · [繁體中文（台灣）](README.zh-TW.md) · [繁體中文（香港）](README.zh-HK.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Català](README.ca.md) · [Türkçe](README.tr.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Čeština](README.cs.md) · [Slovenčina](README.sk.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下載最新版 2.3.483**](https://github.com/yimaochem/MacButler/releases/download/v2.3.483/MacButler-2.3.483.dmg) · [更新說明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.483) · [更新日誌](CHANGELOG.md) · [QQ 群內下載](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下載最新版 2.3.486**](https://github.com/yimaochem/MacButler/releases/download/v2.3.486/MacButler-2.3.486.dmg) · [更新說明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.486) · [更新日誌](CHANGELOG.md) · [QQ 群內下載](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -26,9 +26,9 @@
 
 Mac管家（MacButler）是一款面向黑蘋果與原裝 Mac（Intel / Apple Silicon）的 macOS 系統管理與硬體控制工具。它將常用系統能力整合進一個原生 SwiftUI 應用：**即時監控、效能模式與風扇調速、燈光控制、驅動程式更新、一鍵診斷、EFI 備份、手機互聯**，共 15 個功能頁，側邊欄可自訂顯示項目。
 
-各項讀數盡量直連真實硬體通道：風扇、感測器、鍵盤背光、電池與顯示卡遙測均依機型能力提供。專案從 Alienware 實機調校起步，現已涵蓋 **47 個機型檔案**（Alienware、聯想拯救者、Dell、榮耀、華碩天選、原裝 Mac 與桌上型電腦）。不同機型能力不同——能讀取就如實顯示，讀不到就標示「不可用 / 不適用」並說明原因，不偽造、不填入假資料。歡迎其他機型使用者透過「一鍵診斷」匯出診斷包，一起完善適配。
+各項讀數盡量直連真實硬體通道：風扇、感測器、鍵盤背光、電池與顯示卡遙測均依機型能力提供。專案從 Alienware 實機調校起步，現已涵蓋 **48 個機型檔案**（Alienware、聯想拯救者、Dell、榮耀、華碩天選、原裝 Mac 與桌上型電腦）。不同機型能力不同——能讀取就如實顯示，讀不到就標示「不可用 / 不適用」並說明原因，不偽造、不填入假資料。歡迎其他機型使用者透過「一鍵診斷」匯出診斷包，一起完善適配。
 
-**15** 個功能頁 · **47** 個機型檔案 · **x86_64 + arm64** 通用二進位 · 全套單元測試通過
+**15** 個功能頁 · **48** 個機型檔案 · **x86_64 + arm64** 通用二進位 · 全套單元測試通過
 
 > **安裝提示**：首次開啟若被 Gatekeeper 攔截，請右鍵 `Mac管家.app` →「開啟」即可；安裝包為開發者自簽章、未公證。詳細步驟見下方「安裝與首次使用」。
 
@@ -64,15 +64,14 @@ Mac管家（MacButler）是一款面向黑蘋果與原裝 Mac（Intel / Apple Si
 
 > **資料口徑**：GPU 使用率 / 顯示記憶體 / 編解碼依賴對應驅動通道與系統 IOAccelerator；通道不可用時介面標示「不可用 / 無讀數」並說明原因，不顯示假數值。
 
-## 本版更新 · 2.3.483
+## 本版更新 · 2.3.486
 
-- **驅動程式更新**：新增 XeGfx Intel 核顯驅動分支，支援自動識別、檢查更新、安裝、卸載與回滾；驅動程式更新頁載入與感測器狀態讀取提速。
-- **感測器驅動**：更名為 MacButlerEC，支援舊版使用者一鍵遷移，並在安裝或更新時自動清理舊版驅動設定與歷史備份殘留。
-- **選單列與靈動島**：開啟靈動島且使用「數值」樣式時，數值顯示在靈動島左側，不再被遮擋；圖示樣式保持預設位置；最多顯示 12 項，新使用者預設外星人呼吸燈樣式；設定頁底部操作列常駐。
-- **控制面板與選單列設定**：儲存後切換頁面再返回仍停留在上次偵錯的子頁面；移除已退役的「系統」「電源」開關項。
-- **多語言與適配**：介面支援 18 種語言並即時切換；新增低解析度視窗自適應；機型檔案擴充至 47 個（新增華碩 K555L / X555L、未來人類 S5 等唯讀檔案）。
-- **體驗與修復**：新增許願池與選單列「生成診斷包」入口；修復 XeGfx 識別誤報與版本按鈕錯誤；結束快捷鍵改為 ⌥⌘Q，避免佔用系統截圖 ⌘Q；背景動畫與取樣暫停，降低資源佔用。
-- **已知問題**：未完成實機寫入驗證的機型繼續保持風扇唯讀；少數長句與專業術語的譯文可能偏生硬。
+- **隔空投送一鍵安裝**：進階功能新增「隔空投送」，內建相容驅動與安裝 / 還原腳本，適用於 Intel BE200 / BE201 網路卡 + OpenCore、macOS 15.4 以上且 26 以下系統；自動備份設定、回讀驗證、失敗復原，並即時顯示生效狀態。
+- **選單列與彈窗**：數值樣式依最大讀數測寬並快取，讀數波動不再跳動；可勾選全部指標，狀態列最多顯示 12 項，展開彈窗顯示全部已選指標；控制面板預設回到工具目錄首頁。
+- **驅動頁與效能**：驅動更新頁改為延遲載入、探測快取與背景預熱，捲動更流暢；頁面切換更跟手；修復 XeGfx 已安裝卻誤報未載入的問題，能力計數恢復 36/36。
+- **機型與適配**：新增聯想拯救者 Y7000 2019 機型檔案（共 48 個）、Pascal MX350 分支識別、華碩 Aura 主機板燈控與 macOS 13 相容性改進。
+- **資料擷取與風扇**：167 項 SMC 已知鍵與量程校驗；風扇虛擬通道僅保留真實在位通道，不再出現鏡像或越界假轉速；統一 GPU 風扇遙測來源；電池讀取改為背景非同步刷新。
+- **已知問題**：未完成實機寫入驗證的機型繼續保持風扇唯讀；隔空投送一鍵安裝僅適用於上述網路卡、引導與系統範圍。
 
 ## 功能詳解
 

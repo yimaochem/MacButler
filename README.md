@@ -8,7 +8,7 @@
 
 系统监控 · 性能与风扇 · AlienFX 灯效 · 驱动更新 · 手机互联
 
-![version](https://img.shields.io/badge/version-2.3.483-green)
+![version](https://img.shields.io/badge/version-2.3.486-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -18,7 +18,7 @@
 [简体中文](README.md) · [繁體中文（台灣）](README.zh-TW.md) · [繁體中文（香港）](README.zh-HK.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Català](README.ca.md) · [Türkçe](README.tr.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Čeština](README.cs.md) · [Slovenčina](README.sk.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ 下载最新版 2.3.483**](https://github.com/yimaochem/MacButler/releases/download/v2.3.483/MacButler-2.3.483.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.483) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ 下载最新版 2.3.486**](https://github.com/yimaochem/MacButler/releases/download/v2.3.486/MacButler-2.3.486.dmg) · [更新说明](https://github.com/yimaochem/MacButler/releases/tag/v2.3.486) · [更新日志](CHANGELOG.md) · [QQ 群内下载](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -26,9 +26,9 @@
 
 Mac 管家（MacButler）是一款面向黑苹果与原装 Mac（Intel / Apple Silicon）的 macOS 系统管理与硬件控制工具。它把常用系统能力收进一个原生 SwiftUI 应用：**实时监控、性能模式与风扇调速、灯光控制、驱动更新、一键诊断、EFI 备份、手机互联**，共 15 个功能页，侧栏可自定义显隐。
 
-各项读数尽量直连真实硬件通道：风扇、传感器、键盘背光、电池与显卡遥测均按机型能力提供。项目从 Alienware 实机调校起步，现已覆盖 **47 个机型档案**（Alienware、联想拯救者、戴尔、荣耀、华硕天选、原装 Mac 及台式机）。不同机型能力不同——能读就如实显示，读不到就标「不可用 / 不适用」并说明原因，不伪装、不填假数据。欢迎其他机型用户通过「一键诊断」导出诊断包，一起把适配做全。
+各项读数尽量直连真实硬件通道：风扇、传感器、键盘背光、电池与显卡遥测均按机型能力提供。项目从 Alienware 实机调校起步，现已覆盖 **48 个机型档案**（Alienware、联想拯救者、戴尔、荣耀、华硕天选、原装 Mac 及台式机）。不同机型能力不同——能读就如实显示，读不到就标「不可用 / 不适用」并说明原因，不伪装、不填假数据。欢迎其他机型用户通过「一键诊断」导出诊断包，一起把适配做全。
 
-**15** 个功能页 · **47** 个机型档案 · **x86_64 + arm64** 通用二进制 · 全量单元测试通过
+**15** 个功能页 · **48** 个机型档案 · **x86_64 + arm64** 通用二进制 · 全量单元测试通过
 
 > **安装提示**：首次打开若被 Gatekeeper 拦截，右键 `Mac管家.app` →「打开」即可；安装包为开发者自签名、未公证。详细步骤见下方「安装与首次使用」。
 
@@ -64,15 +64,14 @@ Mac 管家（MacButler）是一款面向黑苹果与原装 Mac（Intel / Apple S
 
 > **数据口径**：GPU 占用率 / 显存 / 编解码依赖对应驱动通道与系统 IOAccelerator；通道不可用时界面标「不可用 / 无读数」并说明原因，不显示假数值。
 
-## 本版更新 · 2.3.483
+## 本版更新 · 2.3.486
 
-- **驱动更新**：新增 XeGfx Intel 核显驱动分支，支持自动识别、检查更新、安装、卸载与回滚；驱动更新页加载与传感器状态读取提速。
-- **传感器驱动**：更名为 MacButlerEC，支持旧版用户一键迁移，并在安装或更新时自动清理旧版驱动配置与历史备份残留。
-- **菜单栏与灵动岛**：开启灵动岛且使用「数值」样式时，数值显示在灵动岛左侧，不再被遮挡；图标样式保持默认位置；最多显示 12 项，新用户默认外星人呼吸灯样式；设置页底部操作条常驻。
-- **控制面板与菜单栏设置**：保存后切换页面再返回仍停留在上次调试的子页面；移除已退役的「系统」「电源」开关项。
-- **多语言与适配**：界面支持 18 种语言并即时切换；新增低分辨率窗口自适应；机型档案扩充至 47 个（新增华硕 K555L / X555L、未来人类 S5 等只读档案）。
-- **体验与修复**：新增许愿池与菜单栏「生成诊断包」入口；修复 XeGfx 识别误报与版本按钮错误；退出快捷键改为 ⌥⌘Q，避免占用系统截图 ⌘Q；后台动画与采样暂停，降低资源占用。
-- **已知问题**：未完成实机写入验证的机型继续保持风扇只读；少数长句与专业术语的译文可能偏生硬。
+- **隔空投送一键安装**：高级功能新增「隔空投送」，内置兼容驱动与安装 / 还原脚本，适用于 Intel BE200 / BE201 网卡 + OpenCore、macOS 15.4 及以上且 26 以下系统；自动备份配置、回读校验、失败回滚，并实时显示生效状态。
+- **菜单栏与弹窗**：数值样式测宽缓存，读数波动不再跳动；可勾选全部指标，状态栏最多显示 12 项，展开弹窗显示全部已选指标；控制面板默认回到工具目录首页。
+- **驱动页与性能**：驱动更新页改为懒加载、探测缓存与后台预热，滚动更流畅；页面切换更跟手；修复 XeGfx 已安装却误报未加载的问题，能力计数恢复 36/36。
+- **机型与适配**：新增联想拯救者 Y7000 2019 机型档案（共 48 个）、Pascal MX350 分支识别、华硕 Aura 主板灯控与 macOS 13 兼容性改进。
+- **数据采集与风扇**：167 项 SMC 已知键与量程校验；风扇虚拟通道仅保留真实在位通道，不再出现镜像或越界假转速；统一 GPU 风扇遥测来源；电池读取改为后台异步刷新。
+- **已知问题**：未完成实机写入验证的机型继续保持风扇只读；隔空投送一键安装仅适用于上述网卡、引导与系统范围。
 
 ## 功能详解
 

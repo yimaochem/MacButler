@@ -8,7 +8,7 @@
 
 System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Connection
 
-![version](https://img.shields.io/badge/version-2.3.483-green)
+![version](https://img.shields.io/badge/version-2.3.486-green)
 ![macOS](https://img.shields.io/badge/macOS-13.0+-9cf)
 ![arch](https://img.shields.io/badge/arch-universal%20x86__64%20%2B%20arm64-blue)
 ![UI](https://img.shields.io/badge/UI-SwiftUI-orange)
@@ -18,7 +18,7 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 [简体中文](README.md) · [繁體中文（台灣）](README.zh-TW.md) · [繁體中文（香港）](README.zh-HK.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md)
 [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Português (Brasil)](README.pt-BR.md) · [Italiano](README.it.md) · [Nederlands](README.nl.md) · [Català](README.ca.md) · [Türkçe](README.tr.md) · [Русский](README.ru.md) · [Українська](README.uk.md) · [Čeština](README.cs.md) · [Slovenčina](README.sk.md) · [Releases](https://github.com/yimaochem/MacButler/releases) · [Issues](https://github.com/yimaochem/MacButler/issues)
 
-[**⬇️ Download 2.3.483**](https://github.com/yimaochem/MacButler/releases/download/v2.3.483/MacButler-2.3.483.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.483) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
+[**⬇️ Download 2.3.486**](https://github.com/yimaochem/MacButler/releases/download/v2.3.486/MacButler-2.3.486.dmg) · [Release notes](https://github.com/yimaochem/MacButler/releases/tag/v2.3.486) · [Changelog](CHANGELOG.md) · [QQ group download](https://qm.qq.com/q/ruk08zQTZg)
 
 </div>
 
@@ -26,9 +26,9 @@ System Monitor · Fan Control · AlienFX Lighting · Driver Manager · Phone Con
 
 MacButler is a native macOS system management and hardware control toolkit for Hackintosh and genuine Macs (Intel / Apple Silicon). Fifteen focused pages bring **real-time monitoring, performance modes and fan control, AlienFX lighting, driver updates, one-click diagnosis, EFI backup and phone mirroring** into one SwiftUI app with a customizable sidebar.
 
-Readings come from real hardware channels wherever the machine supports them: fans, sensors, keyboard backlight, battery and GPU telemetry. What began as hands-on tuning on Alienware laptops now covers **47 model profiles** (Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, genuine Macs and desktops). Capabilities differ by model — supported readings are shown as-is, and unavailable items are labelled "Unavailable / Not applicable" with the reason instead of invented values. One-click diagnostic bundles from other models are welcome to extend coverage.
+Readings come from real hardware channels wherever the machine supports them: fans, sensors, keyboard backlight, battery and GPU telemetry. What began as hands-on tuning on Alienware laptops now covers **48 model profiles** (Alienware, Lenovo Legion, Dell, HONOR, ASUS TUF, genuine Macs and desktops). Capabilities differ by model — supported readings are shown as-is, and unavailable items are labelled "Unavailable / Not applicable" with the reason instead of invented values. One-click diagnostic bundles from other models are welcome to extend coverage.
 
-**15** feature pages · **47** model profiles · **x86_64 + arm64** universal binary · full unit test suite passing
+**15** feature pages · **48** model profiles · **x86_64 + arm64** universal binary · full unit test suite passing
 
 > **Install tip**: if Gatekeeper blocks the first launch, right-click `Mac管家.app` → Open. The build is developer self-signed and not notarized. Full steps are in "Installation & first run" below.
 
@@ -64,15 +64,14 @@ Readings come from real hardware channels wherever the machine supports them: fa
 
 > **Data note**: GPU utilization / VRAM / encode-decode metrics depend on the corresponding driver channel and system IOAccelerator statistics. When unavailable, the UI marks "Unavailable / No reading" with the reason instead of showing invented numbers.
 
-## What's new in 2.3.483
+## What's new in 2.3.486
 
-- **Driver updates**: added the XeGfx Intel iGPU driver branch with auto-detection, update checks, install, uninstall and rollback; faster Driver Updates page loading and sensor status reads.
-- **Sensor driver**: renamed to MacButlerEC, with one-click migration for users of the previous driver and automatic cleanup of legacy driver settings and historical backup leftovers on install or update.
-- **Menu bar & Dynamic Island**: with Dynamic Island enabled and the numeric style selected, values now appear to the left of the island and are no longer hidden; the icon style keeps its default position; up to 12 metrics are shown, new users default to the Alienware breathing-light style, and the settings page action bar stays fixed at the bottom.
-- **Control Panel**: returning to the Control Panel after saving now restores the last subpage; retired System and Power toggles are removed.
-- **Languages & compatibility**: 18 interface languages with instant switching; adaptive window layout for low-resolution displays; 47 model profiles, including read-only ASUS K555L / X555L and TERRANS S5 profiles.
-- **Experience & fixes**: added the Wish Pool and a Generate Diagnostics entry in the app menu; fixed XeGfx misdetection and incorrect version buttons; moved Exit to ⌥⌘Q so ⌘Q stays available for screenshots; background animations and sampling pause to reduce resource use.
-- **Known issues**: models without on-device write verification remain read-only for fan control; a few long sentences and technical terms may still read awkwardly in some translations.
+- **One-click AirDrop (AWDL) setup**: Advanced Features now includes AirDrop with compatible drivers and install / restore scripts for Intel BE200 / BE201 with OpenCore on macOS 15.4 or later and below 26. It backs up the boot configuration, verifies writes by read-back, rolls back on failure and shows live activation status.
+- **Menu bar & popover**: numeric-style widths are measured from each metric's maximum template and cached, so values no longer make the menu bar jump; every metric can be selected, the status bar shows up to 12 and the popover lists all selected metrics; Control Panel returns to the tool directory home by default.
+- **Driver page & performance**: the Driver Updates page is lazy-loaded with cached probes and background warm-up, scrolling is smoother and page switching is snappier; fixed XeGfx being reported as not loaded when installed, restoring the capability count to 36/36.
+- **Models & compatibility**: added the Lenovo Legion Y7000 2019 profile (48 profiles total), Pascal MX350 branch detection, ASUS Aura motherboard lighting and macOS 13 compatibility improvements.
+- **Data collection & fans**: 167 known SMC keys with range validation; virtual fan channels now expose only physically present channels, removing mirrored or out-of-range fake readings; unified GPU fan telemetry sources; battery reads moved to async background refresh.
+- **Known issues**: models without on-device write verification remain read-only for fan control; one-click AirDrop setup applies only to the network cards, bootloader and macOS range above.
 
 ## Feature guide
 
